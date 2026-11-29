@@ -1,0 +1,199 @@
+{
+  "timestamp": "2026-11-29T10:49:20.297241+09:00",
+  "time_slot": "朝",
+  "summary": {
+    "headline": "AI自律実行の現場が直面するガバナンスとインフラのボトルネック",
+    "thesis": "AIの開発競争はモデル単体の性能向上から、自律型エージェントの運用制御、クラウド基盤の接続統制、そして物理的なインフラ制約の調整へと主戦場を移している。",
+    "opening": "【結論】AIの主戦場は、単なるモデルの賢さを示すベンチマークから、実務プロセスに組み込まれるエージェントの運用統制とインフラの物理的制約の克服へとシフトした。本稿では、Anthropicによるコードレビュー・修正エージェントの発表、MicrosoftのAIゲートウェイの一般提供開始、そして米国におけるデータセンター建設の人手不足という一見バラバラに見える動向を束ねる。これらは、AIが「実験室の知性」から「企業の業務執行者」へ脱皮するフェーズにおいて、いかにガバナンスと物理的資源がボトルネックになり始めているかを示している。ビジネスパーソンは、単なるモデル選択を超えた運用・インフラ全体のコスト構造の見直しを迫られている。",
+    "what_happened": "【事実】今回の変化の根拠として注目すべきは、実運用におけるエージェントの自律性と統制、そしてインフラ・法的摩擦をめぐる具体的な動きである。まず開発・運用の現場では、AnthropicがClaude TeamおよびEnterpriseプラン向けに「Claude Ship」を導入した。これはAIエージェントがGitHubのプルリクエストのレビュー、修正、さらにポリシーに応じた変更の承認までを自律的に行う機能である。また、オープンソースおよび開発者ツール周辺では、Qwenがコード生成デスクトップやホステッドハーネスのブローカー耐障害性を強化するバージョン0.29.0をリリースし、エージェント環境の安定化を進めている。インフラとガバナンスの接続面では、Microsoftが「Azure AI Gateway」をスタンドアロンサービスとして一般提供（GA）を開始した。これは複数プロバイダーにまたがるAIモデルやModel Context Protocol（MCP）ツールのアクセス統制を目的としており、2027年1月からの有料化を予定している。さらに物理・資本の制約として、CNBCの報道によれば、テキサス州アビリーンをはじめとする米国各地でAIデータセンターの建設ブームが深刻な建設労働者不足に直面している。加えて、AxiosはAIによる数学的ブレイクスルーが暗号技術に与える影響の噂を報じ、TechCrunchはOpenAIがAppleに対してベンダーへの不当な圧力を理由とする countersuit（反訴）を提起したことを伝えている。これらは、ソフトウェアの高度化がそのまま実社会のインフラや法・組織の壁に突き当たっている現実を浮き彫りにしている。",
+    "why_now": "【解釈】なぜ今、この統制とインフラの課題が表面化しているのか。その理由は、AIの利用形態が「人間が指示し、テキストを出力させるチャット型」から「AIが直接コードを書き、プルリクエストを承認し、システム間を連携する自律エージェント型」へ移行したことにある。エージェントが実務の川上に深く入り込むほど、企業側には「誰がその変更を許可したのか」「どのモデルやMCPツールを経由しているのか」というガバナンスの欠如が致命的なリスクとなる。MicrosoftがAzure AI Gatewayを一般提供したタイミングは、まさに複数モデルの混在利用が常態化した企業に対し、単なるAPI中継ではなくセキュリティと統制の主導権を握るための布石と読める。一方で、AnthropicのClaude Shipのようなツールが普及することは、開発の高速化をもたらす一方で、もしエージェントの挙動に不備があった際の責任分界点を曖昧にする。さらに、データセンター建設の労働者不足や法廷闘争は、AI産業のスケール拡大がデジタル空間だけでなく、現実の物理的・資本的リソースの限界という巨大な摩擦係数に囚われ始めたことを意味している。つまり、現在の競争は、純粋なアルゴリズムの優劣以上に、統制可能なインフラとコスト効率よく拡張できる調達力の勝負に変質している。",
+    "counterpoint": "【反証・留保】この見立てを過大評価しないための条件として留意すべき点がある。もし、企業における自律型エージェントの導入がセキュリティやコンプライアンスの壁に阻まれ、想定ほど急速に普及しなかった場合、ガバナンスツールやゲートウェイの需要は一時的なものにとどまる可能性がある。また、データセンターの建設遅延が一時的なサプライチェーンの歪みに過ぎず、自動化や省人化技術によって急速に解消された場合、物理的インフラの制約論は求心力を失う。さらに、大手テック企業間の法廷闘争や規制の枠組みが、オープンソース陣営や新興プレイヤーの自由なエコシステム形成を大きく損なわないシナリオであれば、分散型の技術革新が中央集権的なゲートウェイの統制を迂回して進むことも十分に考えられる。したがって、「統制とインフラが最大のボトルネックである」という見立ては、企業が自律エージェントの本格運用に舵を切るスピードが鈍化した場合には崩れる。",
+    "japan_impact": "【日本の実務への示唆】日本の事業会社やIT部門が今週直面する実務において、見直すべきは「単体のLLMの性能比較」ではなく、導入済み・計画中のAIツール群に対する「ガバナンスとトラフィックの統制設計」である。第一に、社内開発や業務プロセスに複数のAIモデルやMCPツールを導入している場合、どのエンドポイントを経由し、どのようなポリシーでアクセス権を管理しているかの棚卸しが必要である。MicrosoftのAzure AI Gatewayのような統制レイヤーの一般化は、マルチモデル運用における必須インフラとなりつつある。第二に、AnthropicのClaude Shipに代表されるような「コード修正・承認を自律実行するエージェント」を実務に組み込む際は、人間の承認プロセス（Human-in-the-loop）の設計をどう担保するか、セキュリティポリシーの再定義が急務となる。単に効率化のツールとして丸投げするのではなく、監査可能なログとポリシー統制が組み込まれた環境選定にリソースを割くべきである。",
+    "company_positions": [
+      {
+        "company": "Anthropic",
+        "status": "TeamおよびEnterpriseプラン向けに、プルリクエストのレビュー・修正・ポリシー承認を行う「Claude Ship」を投入。また、Claudeを巡る誤解や批判に対して公式に否定・説明を行うなど、実務のコア業務への浸透を狙う。",
+        "implication": "単なる対話型AIから、企業のソフトウェア開発パイプラインの川上に入り込む自律エージェントとしての実用性を高めており、開発現場における主導権を握る強力な武器となる。"
+      },
+      {
+        "company": "Microsoft",
+        "status": "「Azure AI Gateway」をスタンドアロンサービスとして一般提供（GA）開始。複数プロバイダーのモデルやMCPツールへのアクセス統制、ガバナンス機能を提供する。",
+        "implication": "多様なAIモデルが乱立する市場において、企業向けトラフィックとセキュリティのハブとしての地位を固め、エコシステム全体の統制を握るインフラとしての優位性を築こうとしている。"
+      },
+      {
+        "company": "Qwen (Alibaba)",
+        "status": "コード生成デスクトップやホステッドハーネスの耐障害性を強化するバージョン0.29.0をリリースし、エージェント環境の安定稼働を進める。",
+        "implication": "オープン・エコシステムにおける開発者向けの信頼性を着実に高め、実務で耐えうる開発支援環境としてのプレゼンスを維持・拡大している。"
+      }
+    ],
+    "next_signals": [
+      "Azure AI Gateway等のガバナンスツールに対する企業側の採用規模と、有料化移行後の利用継続率",
+      "AnthropicのClaude Shipをはじめとする自律型コードレビュー・修正エージェントの企業導入におけるセキュリティインシデントや監査上のトラブルの有無",
+      "AIデータセンター建設における労働者不足とインフラコストの上昇が、大手クラウド企業のCAPEX計画やモデルの価格競争に与える影響"
+    ],
+    "sources": [
+      {
+        "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+        "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+      },
+      {
+        "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+        "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+      },
+      {
+        "title": "AI data center boom strains construction labor across the U.S.",
+        "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html"
+      },
+      {
+        "title": "Qwen GitHub｜Release v0.29.0",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0"
+      }
+    ],
+    "news_summary": "AIの開発競争はモデル単体の性能向上から、自律型エージェントの運用制御、クラウド基盤の接続統制、そして物理的なインフラ制約の調整へと主戦場を移している。\n\n【事実】今回の変化の根拠として注目すべきは、実運用におけるエージェントの自律性と統制、そしてインフラ・法的摩擦をめぐる具体的な動きである。まず開発・運用の現場では、AnthropicがClaude TeamおよびEnterpriseプラン向けに「Claude Ship」を導入した。これはAIエージェントがGitHubのプルリクエストのレビュー、修正、さらにポリシーに応じた変更の承認までを自律的に行う機能である。また、オープンソースおよび開発者ツール周辺では、Qwenがコード生成デスクトップやホステッドハーネスのブローカー耐障害性を強化するバージョン0.29.0をリリースし、エージェント環境の安定化を進めている。インフラとガバナンスの接続面では、Microsoftが「Azure AI Gateway」をスタンドアロンサービスとして一般提供（GA）を開始した。これは複数プロバイダーにまたがるAIモデルやModel Context Protocol（MCP）ツールのアクセス統制を目的としており、2027年1月からの有料化を予定している。さらに物理・資本の制約として、CNBCの報道によれば、テキサス州アビリーンをはじめとする米国各地でAIデータセンターの建設ブームが深刻な建設労働者不足に直面している。加えて、AxiosはAIによる数学的ブレイクスルーが暗号技術に与える影響の噂を報じ、TechCrunchはOpenAIがAppleに対してベンダーへの不当な圧力を理由とする countersuit（反訴）を提起したことを伝えている。これらは、ソフトウェアの高度化がそのまま実社会のインフラや法・組織の壁に突き当たっている現実を浮き彫りにしている。",
+    "opinion_summary": "【解釈】なぜ今、この統制とインフラの課題が表面化しているのか。その理由は、AIの利用形態が「人間が指示し、テキストを出力させるチャット型」から「AIが直接コードを書き、プルリクエストを承認し、システム間を連携する自律エージェント型」へ移行したことにある。エージェントが実務の川上に深く入り込むほど、企業側には「誰がその変更を許可したのか」「どのモデルやMCPツールを経由しているのか」というガバナンスの欠如が致命的なリスクとなる。MicrosoftがAzure AI Gatewayを一般提供したタイミングは、まさに複数モデルの混在利用が常態化した企業に対し、単なるAPI中継ではなくセキュリティと統制の主導権を握るための布石と読める。一方で、AnthropicのClaude Shipのようなツールが普及することは、開発の高速化をもたらす一方で、もしエージェントの挙動に不備があった際の責任分界点を曖昧にする。さらに、データセンター建設の労働者不足や法廷闘争は、AI産業のスケール拡大がデジタル空間だけでなく、現実の物理的・資本的リソースの限界という巨大な摩擦係数に囚われ始めたことを意味している。つまり、現在の競争は、純粋なアルゴリズムの優劣以上に、統制可能なインフラとコスト効率よく拡張できる調達力の勝負に変質している。",
+    "sentiment": {
+      "positive": "",
+      "negative": "【反証・留保】この見立てを過大評価しないための条件として留意すべき点がある。もし、企業における自律型エージェントの導入がセキュリティやコンプライアンスの壁に阻まれ、想定ほど急速に普及しなかった場合、ガバナンスツールやゲートウェイの需要は一時的なものにとどまる可能性がある。また、データセンターの建設遅延が一時的なサプライチェーンの歪みに過ぎず、自動化や省人化技術によって急速に解消された場合、物理的インフラの制約論は求心力を失う。さらに、大手テック企業間の法廷闘争や規制の枠組みが、オープンソース陣営や新興プレイヤーの自由なエコシステム形成を大きく損なわないシナリオであれば、分散型の技術革新が中央集権的なゲートウェイの統制を迂回して進むことも十分に考えられる。したがって、「統制とインフラが最大のボトルネックである」という見立ては、企業が自律エージェントの本格運用に舵を切るスピードが鈍化した場合には崩れる。",
+      "neutral": "事実と分析を分けて掲載しています。"
+    },
+    "top_articles": [
+      {
+        "rank": 1,
+        "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+        "source": "InfoQ AI/ML",
+        "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "point": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the "
+      },
+      {
+        "rank": 2,
+        "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+        "source": "InfoQ AI/ML",
+        "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "point": "Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models "
+      },
+      {
+        "rank": 3,
+        "title": "AI data center boom strains construction labor across the U.S.",
+        "source": "CNBC Tech",
+        "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+        "point": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both p"
+      },
+      {
+        "rank": 4,
+        "title": "Qwen GitHub｜Release v0.29.0",
+        "source": "Qwen GitHub",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+        "point": "Highlights\n\nHosted Harness now recovers interrupted Turns after Broker failover, resuming the original Turn once its res"
+      }
+    ],
+    "joho_picks": [
+      {
+        "headline": "AI自律実行の現場が直面するガバナンスとインフラのボトルネック",
+        "source_title": "中心テーマ型編集記事",
+        "source_url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "source_name": "AI News Daily編集部",
+        "body": "【結論】AIの主戦場は、単なるモデルの賢さを示すベンチマークから、実務プロセスに組み込まれるエージェントの運用統制とインフラの物理的制約の克服へとシフトした。本稿では、Anthropicによるコードレビュー・修正エージェントの発表、MicrosoftのAIゲートウェイの一般提供開始、そして米国におけるデータセンター建設の人手不足という一見バラバラに見える動向を束ねる。これらは、AIが「実験室の知性」から「企業の業務執行者」へ脱皮するフェーズにおいて、いかにガバナンスと物理的資源がボトルネックになり始めているかを示している。ビジネスパーソンは、単なるモデル選択を超えた運用・インフラ全体のコスト構造の見直しを迫られている。\n\n【事実】今回の変化の根拠として注目すべきは、実運用におけるエージェントの自律性と統制、そしてインフラ・法的摩擦をめぐる具体的な動きである。まず開発・運用の現場では、AnthropicがClaude TeamおよびEnterpriseプラン向けに「Claude Ship」を導入した。これはAIエージェントがGitHubのプルリクエストのレビュー、修正、さらにポリシーに応じた変更の承認までを自律的に行う機能である。また、オープンソースおよび開発者ツール周辺では、Qwenがコード生成デスクトップやホステッドハーネスのブローカー耐障害性を強化するバージョン0.29.0をリリースし、エージェント環境の安定化を進めている。インフラとガバナンスの接続面では、Microsoftが「Azure AI Gateway」をスタンドアロンサービスとして一般提供（GA）を開始した。これは複数プロバイダーにまたがるAIモデルやModel Context Protocol（MCP）ツールのアクセス統制を目的としており、2027年1月からの有料化を予定している。さらに物理・資本の制約として、CNBCの報道によれば、テキサス州アビリーンをはじめとする米国各地でAIデータセンターの建設ブームが深刻な建設労働者不足に直面している。加えて、AxiosはAIによる数学的ブレイクスルーが暗号技術に与える影響の噂を報じ、TechCrunchはOpenAIがAppleに対してベンダーへの不当な圧力を理由とする countersuit（反訴）を提起したことを伝えている。これらは、ソフトウェアの高度化がそのまま実社会のインフラや法・組織の壁に突き当たっている現実を浮き彫りにしている。\n\n【解釈】なぜ今、この統制とインフラの課題が表面化しているのか。その理由は、AIの利用形態が「人間が指示し、テキストを出力させるチャット型」から「AIが直接コードを書き、プルリクエストを承認し、システム間を連携する自律エージェント型」へ移行したことにある。エージェントが実務の川上に深く入り込むほど、企業側には「誰がその変更を許可したのか」「どのモデルやMCPツールを経由しているのか」というガバナンスの欠如が致命的なリスクとなる。MicrosoftがAzure AI Gatewayを一般提供したタイミングは、まさに複数モデルの混在利用が常態化した企業に対し、単なるAPI中継ではなくセキュリティと統制の主導権を握るための布石と読める。一方で、AnthropicのClaude Shipのようなツールが普及することは、開発の高速化をもたらす一方で、もしエージェントの挙動に不備があった際の責任分界点を曖昧にする。さらに、データセンター建設の労働者不足や法廷闘争は、AI産業のスケール拡大がデジタル空間だけでなく、現実の物理的・資本的リソースの限界という巨大な摩擦係数に囚われ始めたことを意味している。つまり、現在の競争は、純粋なアルゴリズムの優劣以上に、統制可能なインフラとコスト効率よく拡張できる調達力の勝負に変質している。\n\n【競争の構図】\n【Anthropic】\nTeamおよびEnterpriseプラン向けに、プルリクエストのレビュー・修正・ポリシー承認を行う「Claude Ship」を投入。また、Claudeを巡る誤解や批判に対して公式に否定・説明を行うなど、実務のコア業務への浸透を狙う。\n→ 単なる対話型AIから、企業のソフトウェア開発パイプラインの川上に入り込む自律エージェントとしての実用性を高めており、開発現場における主導権を握る強力な武器となる。\n\n【Microsoft】\n「Azure AI Gateway」をスタンドアロンサービスとして一般提供（GA）開始。複数プロバイダーのモデルやMCPツールへのアクセス統制、ガバナンス機能を提供する。\n→ 多様なAIモデルが乱立する市場において、企業向けトラフィックとセキュリティのハブとしての地位を固め、エコシステム全体の統制を握るインフラとしての優位性を築こうとしている。\n\n【Qwen (Alibaba)】\nコード生成デスクトップやホステッドハーネスの耐障害性を強化するバージョン0.29.0をリリースし、エージェント環境の安定稼働を進める。\n→ オープン・エコシステムにおける開発者向けの信頼性を着実に高め、実務で耐えうる開発支援環境としてのプレゼンスを維持・拡大している。",
+        "why_matters": "【日本の実務への示唆】日本の事業会社やIT部門が今週直面する実務において、見直すべきは「単体のLLMの性能比較」ではなく、導入済み・計画中のAIツール群に対する「ガバナンスとトラフィックの統制設計」である。第一に、社内開発や業務プロセスに複数のAIモデルやMCPツールを導入している場合、どのエンドポイントを経由し、どのようなポリシーでアクセス権を管理しているかの棚卸しが必要である。MicrosoftのAzure AI Gatewayのような統制レイヤーの一般化は、マルチモデル運用における必須インフラとなりつつある。第二に、AnthropicのClaude Shipに代表されるような「コード修正・承認を自律実行するエージェント」を実務に組み込む際は、人間の承認プロセス（Human-in-the-loop）の設計をどう担保するか、セキュリティポリシーの再定義が急務となる。単に効率化のツールとして丸投げするのではなく、監査可能なログとポリシー統制が組み込まれた環境選定にリソースを割くべきである。\n\n【反証・留保】この見立てを過大評価しないための条件として留意すべき点がある。もし、企業における自律型エージェントの導入がセキュリティやコンプライアンスの壁に阻まれ、想定ほど急速に普及しなかった場合、ガバナンスツールやゲートウェイの需要は一時的なものにとどまる可能性がある。また、データセンターの建設遅延が一時的なサプライチェーンの歪みに過ぎず、自動化や省人化技術によって急速に解消された場合、物理的インフラの制約論は求心力を失う。さらに、大手テック企業間の法廷闘争や規制の枠組みが、オープンソース陣営や新興プレイヤーの自由なエコシステム形成を大きく損なわないシナリオであれば、分散型の技術革新が中央集権的なゲートウェイの統制を迂回して進むことも十分に考えられる。したがって、「統制とインフラが最大のボトルネックである」という見立ては、企業が自律エージェントの本格運用に舵を切るスピードが鈍化した場合には崩れる。",
+        "context": "【次の観測点】\n・Azure AI Gateway等のガバナンスツールに対する企業側の採用規模と、有料化移行後の利用継続率\n・AnthropicのClaude Shipをはじめとする自律型コードレビュー・修正エージェントの企業導入におけるセキュリティインシデントや監査上のトラブルの有無\n・AIデータセンター建設における労働者不足とインフラコストの上昇が、大手クラウド企業のCAPEX計画やモデルの価格競争に与える影響"
+      }
+    ]
+  },
+  "raw_articles": [
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.11.11",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.11",
+      "summary": "OpenClaw v2026.11.11\n134 commits · 100 pull requests · 40 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nThanks\n@aatreya @ai-zen-future @Blooshoo @daniel-lxs @deepujain @ederign @EnesKartal @ericcurtin @erusev @erywim @fuller-stack-dev @gitprogam @hannesrudolph @hehuang139 @Israel-Kli @jalehman @jjjhenriksen @jredbeard @khe",
+      "published": "2026-11-29 00:51 UTC",
+      "pub_dt": "2026-11-29T00:51:40+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "published": "2026-11-28 20:45 UTC",
+      "pub_dt": "2026-11-28T20:45:00+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "v2026.12.1-beta.2",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.2",
+      "summary": "OpenClaw 2026.12.1-beta.2",
+      "published": "2026-11-28 19:32 UTC",
+      "pub_dt": "2026-11-28T19:32:24+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "published": "2026-11-28 17:46 UTC",
+      "pub_dt": "2026-11-28T17:46:47+00:00"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+      "url": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training framework, enabling LLM training with context lengths up to 14 million tokens on Cloud TPUs. By Sergio De Simone",
+      "published": "2026-11-28 16:00 UTC",
+      "pub_dt": "2026-11-28T16:00:00+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "AI data center boom strains construction labor across the U.S.",
+      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "summary": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
+      "published": "2026-11-28 14:00 UTC",
+      "pub_dt": "2026-11-28T14:00:01+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "published": "2026-11-28 14:00 UTC",
+      "pub_dt": "2026-11-28T14:00:00+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "Rumors swirl that AI models have already cracked math secrets too dangerous to publish",
+      "url": "https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np",
+      "summary": "AI's rampage through the frontiers of mathematics is stoking exhilaration — and dread — at the prospect of machines solving the most consequential problem in the history of computer science.Why it matters: Much of modern encryption, which safeguards everything from global financial transactions to nuclear secrets, hinges on certain math problems being extraordinarily difficult to solve.If AI were to prove that \"P=NP\" — settling a question that has confounded scientists for 55 years — it could yi",
+      "published": "2026-11-28 13:34 UTC",
+      "pub_dt": "2026-11-28T13:34:50+00:00"
+    },
+    {
+      "source": "Qwen GitHub",
+      "title": "Qwen Code Desktop v0.29.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.0",
+      "summary": "What's Changed\n\ntest(channels): correct two DingTalk witness descriptions that read against the code by @wenshao in #18046\ndocs(serve): align transcript live-flush descriptions by @wenshao in #18094\nfeat(managed-agent): runtime-owned background observation with suspend-safe staging and drain (Phase 3b) by @doudouOUC in #17953\nfix(managed-agent): extract publication object key construction by @wenshao in #18083\ntest(cli): isolate web-templates builds asynchronously in HTML export test by @wenshao",
+      "published": "2026-11-28 11:24 UTC",
+      "pub_dt": "2026-11-28T11:24:42+00:00"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+      "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. By Daniel Dominguez",
+      "published": "2026-11-28 10:08 UTC",
+      "pub_dt": "2026-11-28T10:08:00+00:00"
+    },
+    {
+      "source": "Qwen GitHub",
+      "title": "Release v0.29.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+      "summary": "Highlights\n\nHosted Harness now recovers interrupted Turns after Broker failover, resuming the original Turn once its result and checkpoint are verified. (#18455, #18463, #18453)\nWeb Shell archived conversations gain instant local search, type and sort dropdowns, workspace filtering, and per-workspace cursor pagination. (#18338)\nCustom provider setup and reconnect in /auth now auto-fetch model candidates for OpenAI and Anthropic-compatible endpoints, with search, toggle, and manual entry. (#17692",
+      "published": "2026-11-28 10:02 UTC",
+      "pub_dt": "2026-11-28T10:02:10+00:00"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+      "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway per month; paid billing starts January 1, 2027; and private networking remains in preview. By Steef-Jan Wiggers",
+      "published": "2026-11-28 06:47 UTC",
+      "pub_dt": "2026-11-28T06:47:00+00:00"
+    }
+  ]
+}
