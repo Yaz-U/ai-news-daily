@@ -1,0 +1,181 @@
+{
+  "timestamp": "2026-11-30T11:23:35.898906+09:00",
+  "time_slot": "昼",
+  "summary": {
+    "headline": "米国の規制とエージェント実務の衝突が意味するもの",
+    "thesis": "対中半導体・蒸留規制が中国AIの追撃を揺さぶる一方、現場では自律エージェントのインフラ最適化が加速し、技術競争の軸が「モデルの単体性能」から「エージェントの運用制御と安定性」へシフトしている。",
+    "opening": "【結論】AIの主導権争いは、基礎モデルのベンチマーク数値を競うフェーズから、実務環境でのエージェント運用と国家間の規制・半導体サプライチェーンの統制をめぐる攻防へと完全に軸足を移した。本稿では、米国の追加規制に関する報道と、オープンソース型エージェント基盤であるOpenClawおよびQwen Codeの開発動向を一つの文脈で読み解く。米国による半導体アクセス制限とモデルの蒸留（学習データの模倣）に対する網の目は、中国AIモデルの進化スピードに影を落とし始めている。その一方で、実務の現場ではエージェントが自律的に動作する際のコンテキスト管理やメモリ効率の最適化といった、地味ながら決定的なインフラ課題の解決が着実に進んでいる。この対比は、AI産業が「どのモデルが賢いか」ではなく「誰が実務システムの統制を握るか」という冷徹な実用主義の時代に入ったことを示している。",
+    "what_happened": "【事実】今回の見立ての根拠として、CNBCによる米国の対中AI規制に関する報道、およびOpenClawとQwen CodeのGitHubリリースログという、性質の異なる3つの一次情報から構造を浮き彫りにする。第一に、CNBCの報道によれば、米国政府は先端チップへのアクセス制限に加え、モデルの蒸留に対する取り締まりを強化しており、これが2027年にかけて米国と中国の主要AIモデル間のギャップを広げる可能性がある。第二に、エージェント開発基盤であるOpenClawは、v2026.12.1-beta.2などの一連のリリースにおいて、AIエージェントと人間をつなぐ実務的な通信・制御の改善を重ねている。具体的には、メールトリガーにおける送信者メールボックスの厳格な照合によるセキュリティ向上、長文チャットの履歴をGatewayのメモリ全体にロードせず信頼性高く圧縮する機能、ダッシュボードの手動ペアリング後の停止・復旧処理の安定化といった、実運用で不可欠なガードレールとメモリ管理のアップデートが行われている。第三に、Qwen Code Desktop v0.29.1では、Managed Agent（管理されたエージェント）におけるハーネスのクレーム予約やセッションリソースのガベージコレクション、Webシェルにおけるゼロデーモンバンドルガードの導入といった、安全かつ予測可能な自律エージェントの実行環境の構築が進んでいる。これらの事実は、国家レベルでの半導体・モデルの供給網制限と、開発現場でのエージェント制御インフラの厳格化という2つの方向性が、同時並行で進行していることを示している。",
+    "why_now": "【解釈】今回の変化は、AIの収益化と導入のボトルネックが「推論コストの高さ」や「モデルの頭の良さ」から、「エージェントを現場に安全に定常配備するためのシステム統制」へ移行したことを意味する。CNBCが伝える米国の対中規制と蒸留対策は、中国のAIエコシステムがオープンソースや効率的なモデル圧縮を通じて米国勢を猛追するルートに物理的な制限をかける試みである。しかし、仮にモデル開発のスピードが抑制されたとしても、現場のエンジニアリング側ではOpenClawやQwen Codeが示す通り、エージェントの暴走を防ぎ、長時間のセッションを安定稼働させるための仕組みづくりが自律的に進んでいる。これは、AIの価値が「一発の賢い応答」ではなく、「業務プロセスに組み込まれて破綻しないこと」にシフトしている証左である。企業がAIを導入する際、単にAPIを叩くだけの実験段階を終え、マルチステップのエージェントをどう監視・制御するかというインフラの覇権争いが水面下で始まっていると読める。",
+    "counterpoint": "【反証・留保】この見立てを過大評価しないための条件として、米国の規制強化が中国勢のオープンソース展開を完全に鈍らせるという前提は、蒸留手法の巧妙化や規制逃れの分散型インフラによって容易に迂回される可能性がある。また、OpenClawなどのエージェント基盤における細かな安定化パッチの連続は、まだ自律エージェントが「本番環境で自律的に利益を生まれている」ことを意味せず、単に初期のバグ取りフェーズに過ぎないかもしれない。もし今後、米国議会での半導体・企業への公聴会や規制の枠組みが具体的な輸出管理の抜け穴を塞げず、中国側が低コストな独自推論インフラでスケールし続けた場合、「米国による規制がギャップを広げる」という前提は崩れ、再びモデルの性能と価格の消耗戦へと引き戻されることになる。",
+    "japan_impact": "【日本の実務への示唆】日本企業は、生成AIの「モデル選定」の議論から、エージェントを自社システムに安全に接続・制御するための「ガバナンスとインフラ基盤の整備」へ直ちに判断を移行すべきである。今回のオープンソースエージェントの更新履歴が示す通り、実務で問題になるのはモデルの賢さそのものではなく、長時間のセッション管理、セキュリティの厳格化、予期せぬ停止からのリカバリーといった運用面の信頼性である。情報システム部門や調達担当者は、単一のクローズドなAPIサービスに依存するリスクを見直し、セッションの孤立化やメモリ肥大化を防ぐエージェントの実行環境を自社でどう管理・監視するかというアーキテクチャの検証にリソースを割くべきタイミングにきている。",
+    "company_positions": [
+      {
+        "company": "OpenClaw（オープンソース・エージェント陣営）",
+        "status": "長文チャットの効率的な圧縮、メールトリガーのセキュリティ検証、停止・復旧処理の安定化など、エージェントの運用信頼性を高めるアップデートを継続している。",
+        "implication": "実務の現場でエージェントを長期間稼働させるためのインフラとしての信頼性を高めており、単なるチャットボットを超えたシステム連携の主導権を握るポテンシャルを持つ。"
+      },
+      {
+        "company": "Qwen（アリババ陣営）",
+        "status": "Qwen Code Desktopなどの開発において、Managed Agentのセッションリソース管理やWebシェルのガード機構を実装し、開発者向けの安全なエージェント実行環境を固めている。",
+        "implication": "米国の規制強化という逆風の中でも、開発者エコシステムに密着した自律エージェントのインフラを整備することで、実務への浸透力を維持・防衛しようとしている。"
+      }
+    ],
+    "next_signals": [
+      "米国の対中半導体規制およびモデル蒸留に対する具体的な罰則・施行細則の確定",
+      "OpenClawやQwen Codeなどのエージェント基盤における、エンタープライズ向け権限管理・監視機能の実装度合い",
+      "Nvidiaのジェン・スン・フアン氏をはじめとする米議会公聴会での発言が示す、次世代半導体供給と規制のトーンの変化"
+    ],
+    "sources": [
+      {
+        "title": "Qwen Code Desktop v0.29.1",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.1"
+      },
+      {
+        "title": "openclaw v2026.11.12",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.12"
+      },
+      {
+        "title": "openclaw v2026.12.1-beta.2",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.2"
+      },
+      {
+        "title": "openclaw release-publish/28be8a51ee15-1795922261",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/release-publish%2F28be8a51ee15-1795922261"
+      },
+      {
+        "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+        "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+      }
+    ],
+    "news_summary": "対中半導体・蒸留規制が中国AIの追撃を揺さぶる一方、現場では自律エージェントのインフラ最適化が加速し、技術競争の軸が「モデルの単体性能」から「エージェントの運用制御と安定性」へシフトしている。\n\n【事実】今回の見立ての根拠として、CNBCによる米国の対中AI規制に関する報道、およびOpenClawとQwen CodeのGitHubリリースログという、性質の異なる3つの一次情報から構造を浮き彫りにする。第一に、CNBCの報道によれば、米国政府は先端チップへのアクセス制限に加え、モデルの蒸留に対する取り締まりを強化しており、これが2027年にかけて米国と中国の主要AIモデル間のギャップを広げる可能性がある。第二に、エージェント開発基盤であるOpenClawは、v2026.12.1-beta.2などの一連のリリースにおいて、AIエージェントと人間をつなぐ実務的な通信・制御の改善を重ねている。具体的には、メールトリガーにおける送信者メールボックスの厳格な照合によるセキュリティ向上、長文チャットの履歴をGatewayのメモリ全体にロードせず信頼性高く圧縮する機能、ダッシュボードの手動ペアリング後の停止・復旧処理の安定化といった、実運用で不可欠なガードレールとメモリ管理のアップデートが行われている。第三に、Qwen Code Desktop v0.29.1では、Managed Agent（管理されたエージェント）におけるハーネスのクレーム予約やセッションリソースのガベージコレクション、Webシェルにおけるゼロデーモンバンドルガードの導入といった、安全かつ予測可能な自律エージェントの実行環境の構築が進んでいる。これらの事実は、国家レベルでの半導体・モデルの供給網制限と、開発現場でのエージェント制御インフラの厳格化という2つの方向性が、同時並行で進行していることを示している。",
+    "opinion_summary": "【解釈】今回の変化は、AIの収益化と導入のボトルネックが「推論コストの高さ」や「モデルの頭の良さ」から、「エージェントを現場に安全に定常配備するためのシステム統制」へ移行したことを意味する。CNBCが伝える米国の対中規制と蒸留対策は、中国のAIエコシステムがオープンソースや効率的なモデル圧縮を通じて米国勢を猛追するルートに物理的な制限をかける試みである。しかし、仮にモデル開発のスピードが抑制されたとしても、現場のエンジニアリング側ではOpenClawやQwen Codeが示す通り、エージェントの暴走を防ぎ、長時間のセッションを安定稼働させるための仕組みづくりが自律的に進んでいる。これは、AIの価値が「一発の賢い応答」ではなく、「業務プロセスに組み込まれて破綻しないこと」にシフトしている証左である。企業がAIを導入する際、単にAPIを叩くだけの実験段階を終え、マルチステップのエージェントをどう監視・制御するかというインフラの覇権争いが水面下で始まっていると読める。",
+    "sentiment": {
+      "positive": "",
+      "negative": "【反証・留保】この見立てを過大評価しないための条件として、米国の規制強化が中国勢のオープンソース展開を完全に鈍らせるという前提は、蒸留手法の巧妙化や規制逃れの分散型インフラによって容易に迂回される可能性がある。また、OpenClawなどのエージェント基盤における細かな安定化パッチの連続は、まだ自律エージェントが「本番環境で自律的に利益を生まれている」ことを意味せず、単に初期のバグ取りフェーズに過ぎないかもしれない。もし今後、米国議会での半導体・企業への公聴会や規制の枠組みが具体的な輸出管理の抜け穴を塞げず、中国側が低コストな独自推論インフラでスケールし続けた場合、「米国による規制がギャップを広げる」という前提は崩れ、再びモデルの性能と価格の消耗戦へと引き戻されることになる。",
+      "neutral": "事実と分析を分けて掲載しています。"
+    },
+    "top_articles": [
+      {
+        "rank": 1,
+        "title": "Qwen Code Desktop v0.29.1",
+        "source": "Qwen GitHub",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.1",
+        "point": "What's Changed\n\ndocs(design): mark verify-pr adversarial &amp; guard gates merged (#18549) and align zh-CN wording by @w"
+      },
+      {
+        "rank": 2,
+        "title": "openclaw v2026.11.12",
+        "source": "OpenClaw GitHub",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.12",
+        "point": "OpenClaw v2026.11.12\n122 commits · 89 pull requests · 38 contributors\nChanges included in this release\nThe release notes"
+      },
+      {
+        "rank": 3,
+        "title": "openclaw v2026.12.1-beta.2",
+        "source": "OpenClaw GitHub",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.2",
+        "point": "2026.12.1-beta.2\nHighlights\n\nEmail triggers now require the authenticated sender mailbox to match the allowlisted addres"
+      },
+      {
+        "rank": 4,
+        "title": "openclaw release-publish/28be8a51ee15-1795922261",
+        "source": "OpenClaw GitHub",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/release-publish%2F28be8a51ee15-1795922261",
+        "point": "Require the dashboard's bootstrap and device handshakes before the Stop scenario starts. Keep the connection count fixed"
+      },
+      {
+        "rank": 5,
+        "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+        "source": "CNBC Tech",
+        "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+        "point": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI "
+      }
+    ],
+    "joho_picks": [
+      {
+        "headline": "米国の規制とエージェント実務の衝突が意味するもの",
+        "source_title": "中心テーマ型編集記事",
+        "source_url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.1",
+        "source_name": "AI News Daily編集部",
+        "body": "【結論】AIの主導権争いは、基礎モデルのベンチマーク数値を競うフェーズから、実務環境でのエージェント運用と国家間の規制・半導体サプライチェーンの統制をめぐる攻防へと完全に軸足を移した。本稿では、米国の追加規制に関する報道と、オープンソース型エージェント基盤であるOpenClawおよびQwen Codeの開発動向を一つの文脈で読み解く。米国による半導体アクセス制限とモデルの蒸留（学習データの模倣）に対する網の目は、中国AIモデルの進化スピードに影を落とし始めている。その一方で、実務の現場ではエージェントが自律的に動作する際のコンテキスト管理やメモリ効率の最適化といった、地味ながら決定的なインフラ課題の解決が着実に進んでいる。この対比は、AI産業が「どのモデルが賢いか」ではなく「誰が実務システムの統制を握るか」という冷徹な実用主義の時代に入ったことを示している。\n\n【事実】今回の見立ての根拠として、CNBCによる米国の対中AI規制に関する報道、およびOpenClawとQwen CodeのGitHubリリースログという、性質の異なる3つの一次情報から構造を浮き彫りにする。第一に、CNBCの報道によれば、米国政府は先端チップへのアクセス制限に加え、モデルの蒸留に対する取り締まりを強化しており、これが2027年にかけて米国と中国の主要AIモデル間のギャップを広げる可能性がある。第二に、エージェント開発基盤であるOpenClawは、v2026.12.1-beta.2などの一連のリリースにおいて、AIエージェントと人間をつなぐ実務的な通信・制御の改善を重ねている。具体的には、メールトリガーにおける送信者メールボックスの厳格な照合によるセキュリティ向上、長文チャットの履歴をGatewayのメモリ全体にロードせず信頼性高く圧縮する機能、ダッシュボードの手動ペアリング後の停止・復旧処理の安定化といった、実運用で不可欠なガードレールとメモリ管理のアップデートが行われている。第三に、Qwen Code Desktop v0.29.1では、Managed Agent（管理されたエージェント）におけるハーネスのクレーム予約やセッションリソースのガベージコレクション、Webシェルにおけるゼロデーモンバンドルガードの導入といった、安全かつ予測可能な自律エージェントの実行環境の構築が進んでいる。これらの事実は、国家レベルでの半導体・モデルの供給網制限と、開発現場でのエージェント制御インフラの厳格化という2つの方向性が、同時並行で進行していることを示している。\n\n【解釈】今回の変化は、AIの収益化と導入のボトルネックが「推論コストの高さ」や「モデルの頭の良さ」から、「エージェントを現場に安全に定常配備するためのシステム統制」へ移行したことを意味する。CNBCが伝える米国の対中規制と蒸留対策は、中国のAIエコシステムがオープンソースや効率的なモデル圧縮を通じて米国勢を猛追するルートに物理的な制限をかける試みである。しかし、仮にモデル開発のスピードが抑制されたとしても、現場のエンジニアリング側ではOpenClawやQwen Codeが示す通り、エージェントの暴走を防ぎ、長時間のセッションを安定稼働させるための仕組みづくりが自律的に進んでいる。これは、AIの価値が「一発の賢い応答」ではなく、「業務プロセスに組み込まれて破綻しないこと」にシフトしている証左である。企業がAIを導入する際、単にAPIを叩くだけの実験段階を終え、マルチステップのエージェントをどう監視・制御するかというインフラの覇権争いが水面下で始まっていると読める。\n\n【競争の構図】\n【OpenClaw（オープンソース・エージェント陣営）】\n長文チャットの効率的な圧縮、メールトリガーのセキュリティ検証、停止・復旧処理の安定化など、エージェントの運用信頼性を高めるアップデートを継続している。\n→ 実務の現場でエージェントを長期間稼働させるためのインフラとしての信頼性を高めており、単なるチャットボットを超えたシステム連携の主導権を握るポテンシャルを持つ。\n\n【Qwen（アリババ陣営）】\nQwen Code Desktopなどの開発において、Managed Agentのセッションリソース管理やWebシェルのガード機構を実装し、開発者向けの安全なエージェント実行環境を固めている。\n→ 米国の規制強化という逆風の中でも、開発者エコシステムに密着した自律エージェントのインフラを整備することで、実務への浸透力を維持・防衛しようとしている。",
+        "why_matters": "【日本の実務への示唆】日本企業は、生成AIの「モデル選定」の議論から、エージェントを自社システムに安全に接続・制御するための「ガバナンスとインフラ基盤の整備」へ直ちに判断を移行すべきである。今回のオープンソースエージェントの更新履歴が示す通り、実務で問題になるのはモデルの賢さそのものではなく、長時間のセッション管理、セキュリティの厳格化、予期せぬ停止からのリカバリーといった運用面の信頼性である。情報システム部門や調達担当者は、単一のクローズドなAPIサービスに依存するリスクを見直し、セッションの孤立化やメモリ肥大化を防ぐエージェントの実行環境を自社でどう管理・監視するかというアーキテクチャの検証にリソースを割くべきタイミングにきている。\n\n【反証・留保】この見立てを過大評価しないための条件として、米国の規制強化が中国勢のオープンソース展開を完全に鈍らせるという前提は、蒸留手法の巧妙化や規制逃れの分散型インフラによって容易に迂回される可能性がある。また、OpenClawなどのエージェント基盤における細かな安定化パッチの連続は、まだ自律エージェントが「本番環境で自律的に利益を生まれている」ことを意味せず、単に初期のバグ取りフェーズに過ぎないかもしれない。もし今後、米国議会での半導体・企業への公聴会や規制の枠組みが具体的な輸出管理の抜け穴を塞げず、中国側が低コストな独自推論インフラでスケールし続けた場合、「米国による規制がギャップを広げる」という前提は崩れ、再びモデルの性能と価格の消耗戦へと引き戻されることになる。",
+        "context": "【次の観測点】\n・米国の対中半導体規制およびモデル蒸留に対する具体的な罰則・施行細則の確定\n・OpenClawやQwen Codeなどのエージェント基盤における、エンタープライズ向け権限管理・監視機能の実装度合い\n・Nvidiaのジェン・スン・フアン氏をはじめとする米議会公聴会での発言が示す、次世代半導体供給と規制のトーンの変化"
+      }
+    ]
+  },
+  "raw_articles": [
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.11.12",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.12",
+      "summary": "OpenClaw v2026.11.12\n122 commits · 89 pull requests · 38 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nThanks\n@1052326311 @ArcueidMP @Baumus @daniel-lxs @DonnieFi @e-jung @freeqaz-openai @fuller-stack-dev @hannnnn-l @harjothkhara @jalehman @JGSphaela @kramerc @kybrcore @leggetter @LiuwqGit @MertBasar0 @mmaps @moonbow0407 @",
+      "published": "2026-11-29 23:25 UTC",
+      "pub_dt": "2026-11-29T23:25:18+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+      "published": "2026-11-29 23:03 UTC",
+      "pub_dt": "2026-11-29T23:03:44+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down [&#8230;]",
+      "published": "2026-11-29 21:43 UTC",
+      "pub_dt": "2026-11-29T21:43:48+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "published": "2026-11-29 21:29 UTC",
+      "pub_dt": "2026-11-29T21:29:31+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.1-beta.2",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.2",
+      "summary": "2026.12.1-beta.2\nHighlights\n\nEmail triggers now require the authenticated sender mailbox to match the allowlisted address. (#206758) Thanks @daniel-lxs.\nRecover the end of oversized tool results instead of losing details that were cut off in the chat transcript. (#206880, #201795) Thanks @obviyus and @jacobtomlinson.\nLong chats compact reliably again, including after provider compaction and without loading the entire history into Gateway memory. (#206918, #205783, #201304, #149462) Related #2057",
+      "published": "2026-11-29 18:58 UTC",
+      "pub_dt": "2026-11-29T18:58:37+00:00"
+    },
+    {
+      "source": "Qwen GitHub",
+      "title": "Qwen Code Desktop v0.29.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.1",
+      "summary": "What's Changed\n\ndocs(design): mark verify-pr adversarial &amp; guard gates merged (#18549) and align zh-CN wording by @wenshao in #18591\nfeat(web-shell): clear final 16 managed-host daemon imports and add CI zero-daemon bundle guard (slice 6c) by @wenshao in #18582\nfeat(managed-agent): Reserve a Harness claim until its writer acquires by @doudouOUC in #18589\nci(managed-agent): Require the Session resource GC MQ test by @doudouOUC in #18594\nfeat(web-shell): converge ChatPane cancel and responding",
+      "published": "2026-11-29 18:57 UTC",
+      "pub_dt": "2026-11-29T18:57:14+00:00"
+    },
+    {
+      "source": "ZDNet AI",
+      "title": "AI is creating a ‘future shock’ for businesses: 5 ways to adapt today",
+      "url": "https://www.zdnet.com/innovation/ai-future-shock-how-businesses-can-adapt/",
+      "summary": "Rapid AI advancements are disrupting careers, businesses, and traditional technology planning. But all is not lost.",
+      "published": "2026-11-29 15:00 UTC",
+      "pub_dt": "2026-11-29T15:00:00+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+      "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "summary": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
+      "published": "2026-11-29 06:00 UTC",
+      "pub_dt": "2026-11-29T06:00:02+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "release-publish/28be8a51ee15-1795922261: fix: verify chat Stop recovery after dashboard pairing (#207888)",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/release-publish%2F28be8a51ee15-1795922261",
+      "summary": "Require the dashboard's bootstrap and device handshakes before the Stop scenario starts. Keep the connection count fixed while Stop restores the completed reply and Send through Gateway history.\nCo-authored-by: daniel-lxs 57051444+daniel-lxs@users.noreply.github.com\nOpenClaw-Publication: ecbc9017-952c-4867-9b3f-8987364d445d",
+      "published": "2026-11-29 02:45 UTC",
+      "pub_dt": "2026-11-29T02:45:05+00:00"
+    }
+  ]
+}
