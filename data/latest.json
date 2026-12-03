@@ -1,229 +1,242 @@
 {
-  "timestamp": "2026-12-03T01:33:19.101538+09:00",
-  "time_slot": "夜",
+  "timestamp": "2026-12-04T05:49:55.472262+09:00",
+  "time_slot": "朝",
   "summary": {
-    "headline": "エヌビディアの地政学的失速と物理AIの二面性",
-    "thesis": "AI競争の軸は単なる半導体供給から、物理・宇宙インフラへの拡張と国家安全保障による統制へ急激にシフトしている。",
-    "opening": "【結論】AIの主導権争いは、純粋なソフトウェアや生成モデルの性能勝負から、ハードウェアの供給経路、国家安全保障、そして物理インフラの配備をめぐる攻防へと完全にステージを変えた。本稿では、米GTCでのエヌビディアによる次世代インフラおよび宇宙・物理AIの発表と、同社CEOジェンスン・フアン氏の米議会公聴会における中国向け半導体密輸をめぐる事実上の認 அவன்を一つの論点として読み解く。テクノロジーの進化が国家の防衛網や規制と直結する中、AI産業のルールは「どれだけ速く計算資源を増やすか」から「誰がその流通と安全保障のガバナンスを握るか」へと変質し始めている。",
-    "what_happened": "【事実】米ワシントンD.C.で開催されたNVIDIA GTCにおいて、同社は数々の新しいインフラ戦略を打ち出した。バイスプレジデントのジャスティン・ボイタノ氏は、エージェントを企業活動に組み込むための安全で信頼性の高いインフラ構築の必要性を強調し、リヴ・レバレディアン氏は人型ロボット向けのオープンモデルや安全認証済みロボットチップを発表した。さらに、アイアン・バック氏は、スペースX社と共同で次世代スーパーコンピュータ「Vera Rubin」をベースにした軌道上コンピューティングシステム「NVIDIA Kyber Galaxy」を2027年に打ち上げると発表し、Amazon EC2でもVera Rubinプラットフォームが一般提供（GA）が開始された。一方で、こうした技術的拡張の裏で、政治・規制の圧力が急激に高まっている。Axiosやニューヨーク・タイムズ等の報道によると、エヌビディアのジェンスン・フアンCEOは米下院での12時間に及ぶ公聴会において、従来否定していた中国への半導体密輸や流用が存在したことを認め、共和党議員から安全保障上のリスクについて厳しい追及を受けた。ニューヨーク・タイムズの調査では、高性能AIチップを搭載した約400台のサーバーが特定の一族に関連する中国企業に渡っていたことも判明しており、同社の法務トップであるティム・テテ氏も非公開での証言に直面している。",
-    "why_now": "【解釈】この一連の動きは、AIインフラの拡大スピードと、国家安全保障に基づく供給網の管理という二大トレンドが、ついに正面衝突したことを示している。エヌビディアは宇宙空間（軌道上コンピューティング）や物理AI（人型ロボット・自動化工場）へと急速にフロンティアを広げ、AWSを通じた最新チップの一般提供でクラウドと物理の双方で囲い込みを急ぐ。しかし、その商業的拡大の基盤であるグローバルなサプライチェーンが、米国の対中輸出規制という政治的障壁によってほころびを見せ始めた。フアン氏が中国へのチップ流用を公に認めざるを得なくなったことは、これまで「技術革新の自由な流通」を前提としてきた半導体・AI業界のビジネスモデルが、国家の輸出管理と地政学的リスクの厳格な統制下に完全に組み込まれたことを意味する。収益化の主導権は技術の優劣だけでなく、規制をいかにクリアし、安全保障の基準を満たしたインフラを国家主導で構築できるかに移行しつつある。",
-    "counterpoint": "【反証・留保】この見立てを過大評価しないための条件として、米国の政治的圧力がエヌビディアのビジネスモデルを根本から破壊するほどには至らない可能性を考慮する必要がある。もし米議会の追及が一時的な政治的パフォーマンスに終わり、輸出管理の抜け穴が実質的に放置されるか、あるいは宇宙・物理AI分野での圧倒的な技術的優位（Vera Rubinの普及など）が地政学的リスクを上回るスピードで収益化された場合、エヌビディアの主導権は揺るがない。また、競合クラウド事業者や他国政府が独自のインフラ調達を加速させ、米国の規制枠外で独自のAIエコシステムを構築する動きが鈍ければ、今回の公聴会の影響は限定的なものに留まるだろう。",
-    "japan_impact": "【日本の実務への示唆】日本企業は、生成AIの単なる利用やモデル選定の議論から、インフラの調達およびコンプライアンス（安全保障・輸出管理）の再点検へと軸足を移す必要がある。エヌビディアがVera Rubinのクラウド提供や宇宙・物理AIへの展開を急ぐ中、日本国内の製造業やデータセンター事業者は、次世代の計算資源をいかに確保するかという調達戦略の再設計を迫られている。同時に、米国の対中規制の網が厳格化する中で、グローバルなサプライチェーンや提携先が意図せず制裁や規制の対象とならないよう、技術導入時のデューデリジェンスをより厳格化することが実務上の急務となる。",
+    "headline": "米中半導体摩擦と実用化の現実が映すAI競争の現在地",
+    "thesis": "AI競争の主戦場は単なるモデルの性能向上から、安全保障と厳格なインフラ統制、そして実業での特化型エージェント実装フェーズへと完全に移行した。",
+    "opening": "【結論】AI産業の競争軸は、もはや汎用的な機能の優劣ではなく、高度な演算インフラの国家間管理と、実務特化型のシステム実装力へと重心を移している。本稿では、米議会証言で表面化したNVIDIAを巡る地政学的リスクと、オープンソースやAPI領域での実用的なアップデート、さらにサイバーセキュリティや法務といった特定領域での企業導入事例を一つの文脈で読み解く。AIブームが熱狂から現実の統制と実利の検証期間に入る中、資本と流通の主導権がどこに移動しているのかを明らかにする。",
+    "what_happened": "【事実】足元の動向として、米議会においてNVIDIAのジェンスン・フアンCEOが証言を行い、マレーシアのデータセンター事業者メガスピードへの出荷停止措置や、中国への不正輸出に関する安全保障上の懸念について追及を受けた。政治・規制面での摩擦が激化する一方、インフラの指標となるGPUレンタル価格は安定を維持している。プロダクトおよび開発者向けの実装領域では、GoogleがGemini APIにおける会話中のインストラクション変更機能を発表し、QwenがWeb Shellのローカライズやストリーミング機能の改善版（v0.29.3）を公開した。また、OpenClawもアップデート（2026.12.2）を行い、ディスク容量やゲートウェイの安定性を向上させている。企業導入においては、OpenAIがIntuitと共同でサイバーセキュリティ向けのエージェント「NightFalcon」を発表し、法律事務所Pillsburyが法務ナレッジの活用にOpenAIの技術を組み込むなど、特定業務に深く接続した実証と実装が進んでいる。他方で、米国の小売におけるAIショッピングエージェントの利用はブラックフライデー商戦で一部にとどまるなど、消費者向け市場での実需はまだ限定的である。",
+    "why_now": "【解釈】今回の動きは、AI産業が「拡大期」から「統制と実需の選別期」に入ったことを示している。NVIDIAを巡る議会での追及や出荷管理の厳格化は、AIハードウェアが単なる商用財ではなく、国家の安全保障資産として扱われている現実を浮き彫りにしている。サプライチェーンに対する米国の監視が強まることで、チップの流通ルートや非米圏のAI開発スピードに構造的な制約がかかり始めている。同時に、インフラの基盤価格が横ばいであることは、過剰な設備投資の懸念がいったん落ち着き、投資の目が「モデルの巨大化」から「企業システムへの確実な組み込み」へとシフトしたためと読める。IntuitやPillsburyの事例に見るように、汎用的なチャットボットではなく、企業のサイバー防衛や法務といった深いコンテキストを持つ領域でのみ、AIは確実な収益化の道筋を得つつある。ただし、この見立ては、ハードウェアの供給制約がさらなる規制強化によって突如として深刻化した場合や、B2Bでの実利証明が頓挫した場合には、全体の投資マインドが急速に冷え込むリスクを孕んでいる。",
+    "counterpoint": "【反証・留保】この見立てを過大評価しないための条件として、地政学的リスクがハードウェアの物理的な供給網を決定的に破壊するかどうかが挙げられる。もし米国の対中輸出規制や議会の追及がNVIDIAの業績やサプライチェーンに実際の打撃を与えず、単なる政治的ショーに終わった場合、インフラの寡占構造は揺るがず、ハードウェア主導の成長シナリオが持続することになる。また、企業向けのエージェント実装が一部の先行事例にとどまり、全社的なROI（投資利益率）の証明に失敗すれば、B2B市場におけるAI導入の波も一過性のもので終わる可能性がある。これらの事象が観測された場合、本稿が指摘する「実用・統制への移行」という結論は修正を迫られる。",
+    "japan_impact": "【日本の実務への示唆】日本企業は、機能の新しさを追う実証実験フェーズを早急に終え、自社のコア業務やセキュリティ要件に直結するインフラ・APIの調達見直しに踏み切るべきである。特に、米国の半導体規制やサプライチェーンの透明化が調達コストやリードタイムに与える影響を前提に、複数のモデルやオープンソース（Qwen等）の活用を含めたリスクヘッジ型のシステム設計が求められる。また、IntuitやPillsburyの事例のように、汎用AIの導入ではなく、自社の法務やセキュリティといった独自データと結びついた領域に特化したエージェントの垂直統合を進めることが、投資対効果を示す上で不可欠な判断となる。",
     "company_positions": [
       {
         "company": "NVIDIA",
-        "status": "Vera Rubinのクラウド一般提供や宇宙・物理AIインフラの発表で技術的優位を示す一方、中国へのチップ密輸を巡り米議会で厳しい追及を受け事実を認めた。",
-        "implication": "ハードウェアの圧倒的な開発力と市場支配力を持つ一方で、地政学的リスクと国家安全保障の圧力により、グローバルな供給戦略の修正と法的リスクへの対応が急務となっている。"
+        "status": "米議会での公聴会で中国向け出荷管理や安全保障を巡る厳しい追及を受けつつも、GPUレンタル価格やアクセラレーテッド・コンピューティングの基盤供給では市場の主導権を維持している。",
+        "implication": "地政学的リスクと規制強化によるサプライチェーンの透明化圧力が強まる中、ハードウェアの流通統制が同社の成長スピードや政治的立場を制約する弱点になり始めている。"
       },
       {
-        "company": "AWS",
-        "status": "エヌビディアの最新プラットフォーム「Vera Rubin」を搭載したEC2インスタンスおよびUltraServersの一般提供を開始した。",
-        "implication": "最先端のエージェント型AIや物理AIの開発に向けた計算資源の流通において、プラットフォームとしての主導権を固めつつある。"
+        "company": "OpenAI",
+        "status": "Intuitとのサイバー防衛エージェント「NightFalcon」やPillsburyでの法務ナレッジ活用など、高度なセキュリティと専門知を要するエンタープライズ領域への深く特化した実装を進めている。",
+        "implication": "一般消費者向けの伸び悩みが指摘される中、企業固有の業務プロセスに深く食い込むことで、高単価なB2B市場における主導権を確固たるものにする優位性を持っている。"
+      },
+      {
+        "company": "Google / Gemini",
+        "status": "Gemini APIにおける会話中のインストラクション変更機能のプレビュー提供など、開発者が柔軟に制御できるツールチェーンの拡張を継続している。",
+        "implication": "APIの細かな利便性を高めることで、開発者エコシステムにおけるスイッチングコストを維持し、プラットフォームとしての優位性を固める狙いがある。"
       }
     ],
     "next_signals": [
-      "米議会および規制当局によるエヌビディアの輸出管理体制に対する具体的な追加制裁や罰則の有無",
-      "「Vera Rubin」および宇宙・物理AI向けインフラの実際の導入企業数とエコシステムの拡大速度",
-      "中国国内における独自AIチップおよび代替サプライチェーンの調達・開発進捗"
+      "米議会および当局によるNVIDIAへの追加の召喚や、半導体輸出管理の法制化に向けた具体的な動き",
+      "主要パブリッククラウドおよびGPUレンタル市場における価格動向の変動",
+      "金融・法務・サイバーセキュリティ以外の主要産業における大規模な特化型AIエージェントの導入発表"
     ],
     "sources": [
       {
-        "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-        "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/"
+        "title": "Qwen GitHub｜Release v0.29.3",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3"
       },
       {
-        "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-        "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+        "title": "Google AI Blog｜Introducing mid-conversation instructions in the Gemini API",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
       },
       {
-        "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-        "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+        "title": "OpenAI News｜Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "url": "https://openai.com/business/customer-stories/intuit"
       },
       {
-        "title": "Willful blindness: GOP chair rips Nvidia CEO Jensen Huang after 12-hour House grilling",
-        "url": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling"
+        "title": "OpenAI News｜Pillsbury is rethinking access to its collective legal knowledge",
+        "url": "https://openai.com/business/customer-stories/pillsbury"
       },
       {
-        "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
-        "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html"
+        "title": "TechCrunch AI｜The most important indicator in AI hasn’t turned red yet",
+        "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+      },
+      {
+        "title": "OpenClaw GitHub｜openclaw 2026.12.2",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.2"
+      },
+      {
+        "title": "Axios｜Jensen Huang testimony: \"Possible\" chips were diverted to China",
+        "url": "https://www.axios.com/2026/12/03/jensen-huang-hearing"
       }
     ],
-    "news_summary": "AI競争の軸は単なる半導体供給から、物理・宇宙インフラへの拡張と国家安全保障による統制へ急激にシフトしている。\n\n【事実】米ワシントンD.C.で開催されたNVIDIA GTCにおいて、同社は数々の新しいインフラ戦略を打ち出した。バイスプレジデントのジャスティン・ボイタノ氏は、エージェントを企業活動に組み込むための安全で信頼性の高いインフラ構築の必要性を強調し、リヴ・レバレディアン氏は人型ロボット向けのオープンモデルや安全認証済みロボットチップを発表した。さらに、アイアン・バック氏は、スペースX社と共同で次世代スーパーコンピュータ「Vera Rubin」をベースにした軌道上コンピューティングシステム「NVIDIA Kyber Galaxy」を2027年に打ち上げると発表し、Amazon EC2でもVera Rubinプラットフォームが一般提供（GA）が開始された。一方で、こうした技術的拡張の裏で、政治・規制の圧力が急激に高まっている。Axiosやニューヨーク・タイムズ等の報道によると、エヌビディアのジェンスン・フアンCEOは米下院での12時間に及ぶ公聴会において、従来否定していた中国への半導体密輸や流用が存在したことを認め、共和党議員から安全保障上のリスクについて厳しい追及を受けた。ニューヨーク・タイムズの調査では、高性能AIチップを搭載した約400台のサーバーが特定の一族に関連する中国企業に渡っていたことも判明しており、同社の法務トップであるティム・テテ氏も非公開での証言に直面している。",
-    "opinion_summary": "【解釈】この一連の動きは、AIインフラの拡大スピードと、国家安全保障に基づく供給網の管理という二大トレンドが、ついに正面衝突したことを示している。エヌビディアは宇宙空間（軌道上コンピューティング）や物理AI（人型ロボット・自動化工場）へと急速にフロンティアを広げ、AWSを通じた最新チップの一般提供でクラウドと物理の双方で囲い込みを急ぐ。しかし、その商業的拡大の基盤であるグローバルなサプライチェーンが、米国の対中輸出規制という政治的障壁によってほころびを見せ始めた。フアン氏が中国へのチップ流用を公に認めざるを得なくなったことは、これまで「技術革新の自由な流通」を前提としてきた半導体・AI業界のビジネスモデルが、国家の輸出管理と地政学的リスクの厳格な統制下に完全に組み込まれたことを意味する。収益化の主導権は技術の優劣だけでなく、規制をいかにクリアし、安全保障の基準を満たしたインフラを国家主導で構築できるかに移行しつつある。",
+    "news_summary": "AI競争の主戦場は単なるモデルの性能向上から、安全保障と厳格なインフラ統制、そして実業での特化型エージェント実装フェーズへと完全に移行した。\n\n【事実】足元の動向として、米議会においてNVIDIAのジェンスン・フアンCEOが証言を行い、マレーシアのデータセンター事業者メガスピードへの出荷停止措置や、中国への不正輸出に関する安全保障上の懸念について追及を受けた。政治・規制面での摩擦が激化する一方、インフラの指標となるGPUレンタル価格は安定を維持している。プロダクトおよび開発者向けの実装領域では、GoogleがGemini APIにおける会話中のインストラクション変更機能を発表し、QwenがWeb Shellのローカライズやストリーミング機能の改善版（v0.29.3）を公開した。また、OpenClawもアップデート（2026.12.2）を行い、ディスク容量やゲートウェイの安定性を向上させている。企業導入においては、OpenAIがIntuitと共同でサイバーセキュリティ向けのエージェント「NightFalcon」を発表し、法律事務所Pillsburyが法務ナレッジの活用にOpenAIの技術を組み込むなど、特定業務に深く接続した実証と実装が進んでいる。他方で、米国の小売におけるAIショッピングエージェントの利用はブラックフライデー商戦で一部にとどまるなど、消費者向け市場での実需はまだ限定的である。",
+    "opinion_summary": "【解釈】今回の動きは、AI産業が「拡大期」から「統制と実需の選別期」に入ったことを示している。NVIDIAを巡る議会での追及や出荷管理の厳格化は、AIハードウェアが単なる商用財ではなく、国家の安全保障資産として扱われている現実を浮き彫りにしている。サプライチェーンに対する米国の監視が強まることで、チップの流通ルートや非米圏のAI開発スピードに構造的な制約がかかり始めている。同時に、インフラの基盤価格が横ばいであることは、過剰な設備投資の懸念がいったん落ち着き、投資の目が「モデルの巨大化」から「企業システムへの確実な組み込み」へとシフトしたためと読める。IntuitやPillsburyの事例に見るように、汎用的なチャットボットではなく、企業のサイバー防衛や法務といった深いコンテキストを持つ領域でのみ、AIは確実な収益化の道筋を得つつある。ただし、この見立ては、ハードウェアの供給制約がさらなる規制強化によって突如として深刻化した場合や、B2Bでの実利証明が頓挫した場合には、全体の投資マインドが急速に冷え込むリスクを孕んでいる。",
     "sentiment": {
       "positive": "",
-      "negative": "【反証・留保】この見立てを過大評価しないための条件として、米国の政治的圧力がエヌビディアのビジネスモデルを根本から破壊するほどには至らない可能性を考慮する必要がある。もし米議会の追及が一時的な政治的パフォーマンスに終わり、輸出管理の抜け穴が実質的に放置されるか、あるいは宇宙・物理AI分野での圧倒的な技術的優位（Vera Rubinの普及など）が地政学的リスクを上回るスピードで収益化された場合、エヌビディアの主導権は揺るがない。また、競合クラウド事業者や他国政府が独自のインフラ調達を加速させ、米国の規制枠外で独自のAIエコシステムを構築する動きが鈍ければ、今回の公聴会の影響は限定的なものに留まるだろう。",
+      "negative": "【反証・留保】この見立てを過大評価しないための条件として、地政学的リスクがハードウェアの物理的な供給網を決定的に破壊するかどうかが挙げられる。もし米国の対中輸出規制や議会の追及がNVIDIAの業績やサプライチェーンに実際の打撃を与えず、単なる政治的ショーに終わった場合、インフラの寡占構造は揺るがず、ハードウェア主導の成長シナリオが持続することになる。また、企業向けのエージェント実装が一部の先行事例にとどまり、全社的なROI（投資利益率）の証明に失敗すれば、B2B市場におけるAI導入の波も一過性のもので終わる可能性がある。これらの事象が観測された場合、本稿が指摘する「実用・統制への移行」という結論は修正を迫られる。",
       "neutral": "事実と分析を分けて掲載しています。"
     },
     "top_articles": [
       {
         "rank": 1,
-        "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-        "source": "NVIDIA Blog",
-        "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-        "point": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build "
+        "title": "Qwen GitHub｜Release v0.29.3",
+        "source": "Qwen GitHub",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3",
+        "point": "Highlights\n\nWeb Shell streaming status line adds an estimate tooltip, clickable stop button, clearer Esc cancel hints, a"
       },
       {
         "rank": 2,
-        "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-        "source": "NVIDIA Blog",
-        "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-        "point": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D."
+        "title": "Google AI Blog｜Introducing mid-conversation instructions in the Gemini API",
+        "source": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "point": "Mid-conversation instruction and tool changes preview"
       },
       {
         "rank": 3,
-        "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-        "source": "NVIDIA Blog",
-        "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-        "point": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, "
+        "title": "OpenAI News｜Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "source": "OpenAI News",
+        "url": "https://openai.com/business/customer-stories/intuit",
+        "point": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide rem"
       },
       {
         "rank": 4,
-        "title": "Willful blindness: GOP chair rips Nvidia CEO Jensen Huang after 12-hour House grilling",
-        "source": "Axios",
-        "url": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling",
-        "point": "Nvidia CEO Jensen Huang recanted his position that there had been little to no chip smuggling into China during a marath"
+        "title": "OpenAI News｜Pillsbury is rethinking access to its collective legal knowledge",
+        "source": "OpenAI News",
+        "url": "https://openai.com/business/customer-stories/pillsbury",
+        "point": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgme"
       },
       {
         "rank": 5,
-        "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
-        "source": "NYTimes Technology",
-        "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
-        "point": "The Silicon Valley A.I. chip maker favored business as usual over U.S. policies designed to limit China, according to an"
+        "title": "TechCrunch AI｜The most important indicator in AI hasn’t turned red yet",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+        "point": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
       }
     ],
     "joho_picks": [
       {
-        "headline": "エヌビディアの地政学的失速と物理AIの二面性",
+        "headline": "米中半導体摩擦と実用化の現実が映すAI競争の現在地",
         "source_title": "中心テーマ型編集記事",
-        "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+        "source_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3",
         "source_name": "AI News Daily編集部",
-        "body": "【結論】AIの主導権争いは、純粋なソフトウェアや生成モデルの性能勝負から、ハードウェアの供給経路、国家安全保障、そして物理インフラの配備をめぐる攻防へと完全にステージを変えた。本稿では、米GTCでのエヌビディアによる次世代インフラおよび宇宙・物理AIの発表と、同社CEOジェンスン・フアン氏の米議会公聴会における中国向け半導体密輸をめぐる事実上の認 அவன்を一つの論点として読み解く。テクノロジーの進化が国家の防衛網や規制と直結する中、AI産業のルールは「どれだけ速く計算資源を増やすか」から「誰がその流通と安全保障のガバナンスを握るか」へと変質し始めている。\n\n【事実】米ワシントンD.C.で開催されたNVIDIA GTCにおいて、同社は数々の新しいインフラ戦略を打ち出した。バイスプレジデントのジャスティン・ボイタノ氏は、エージェントを企業活動に組み込むための安全で信頼性の高いインフラ構築の必要性を強調し、リヴ・レバレディアン氏は人型ロボット向けのオープンモデルや安全認証済みロボットチップを発表した。さらに、アイアン・バック氏は、スペースX社と共同で次世代スーパーコンピュータ「Vera Rubin」をベースにした軌道上コンピューティングシステム「NVIDIA Kyber Galaxy」を2027年に打ち上げると発表し、Amazon EC2でもVera Rubinプラットフォームが一般提供（GA）が開始された。一方で、こうした技術的拡張の裏で、政治・規制の圧力が急激に高まっている。Axiosやニューヨーク・タイムズ等の報道によると、エヌビディアのジェンスン・フアンCEOは米下院での12時間に及ぶ公聴会において、従来否定していた中国への半導体密輸や流用が存在したことを認め、共和党議員から安全保障上のリスクについて厳しい追及を受けた。ニューヨーク・タイムズの調査では、高性能AIチップを搭載した約400台のサーバーが特定の一族に関連する中国企業に渡っていたことも判明しており、同社の法務トップであるティム・テテ氏も非公開での証言に直面している。\n\n【解釈】この一連の動きは、AIインフラの拡大スピードと、国家安全保障に基づく供給網の管理という二大トレンドが、ついに正面衝突したことを示している。エヌビディアは宇宙空間（軌道上コンピューティング）や物理AI（人型ロボット・自動化工場）へと急速にフロンティアを広げ、AWSを通じた最新チップの一般提供でクラウドと物理の双方で囲い込みを急ぐ。しかし、その商業的拡大の基盤であるグローバルなサプライチェーンが、米国の対中輸出規制という政治的障壁によってほころびを見せ始めた。フアン氏が中国へのチップ流用を公に認めざるを得なくなったことは、これまで「技術革新の自由な流通」を前提としてきた半導体・AI業界のビジネスモデルが、国家の輸出管理と地政学的リスクの厳格な統制下に完全に組み込まれたことを意味する。収益化の主導権は技術の優劣だけでなく、規制をいかにクリアし、安全保障の基準を満たしたインフラを国家主導で構築できるかに移行しつつある。\n\n【競争の構図】\n【NVIDIA】\nVera Rubinのクラウド一般提供や宇宙・物理AIインフラの発表で技術的優位を示す一方、中国へのチップ密輸を巡り米議会で厳しい追及を受け事実を認めた。\n→ ハードウェアの圧倒的な開発力と市場支配力を持つ一方で、地政学的リスクと国家安全保障の圧力により、グローバルな供給戦略の修正と法的リスクへの対応が急務となっている。\n\n【AWS】\nエヌビディアの最新プラットフォーム「Vera Rubin」を搭載したEC2インスタンスおよびUltraServersの一般提供を開始した。\n→ 最先端のエージェント型AIや物理AIの開発に向けた計算資源の流通において、プラットフォームとしての主導権を固めつつある。",
-        "why_matters": "【日本の実務への示唆】日本企業は、生成AIの単なる利用やモデル選定の議論から、インフラの調達およびコンプライアンス（安全保障・輸出管理）の再点検へと軸足を移す必要がある。エヌビディアがVera Rubinのクラウド提供や宇宙・物理AIへの展開を急ぐ中、日本国内の製造業やデータセンター事業者は、次世代の計算資源をいかに確保するかという調達戦略の再設計を迫られている。同時に、米国の対中規制の網が厳格化する中で、グローバルなサプライチェーンや提携先が意図せず制裁や規制の対象とならないよう、技術導入時のデューデリジェンスをより厳格化することが実務上の急務となる。\n\n【反証・留保】この見立てを過大評価しないための条件として、米国の政治的圧力がエヌビディアのビジネスモデルを根本から破壊するほどには至らない可能性を考慮する必要がある。もし米議会の追及が一時的な政治的パフォーマンスに終わり、輸出管理の抜け穴が実質的に放置されるか、あるいは宇宙・物理AI分野での圧倒的な技術的優位（Vera Rubinの普及など）が地政学的リスクを上回るスピードで収益化された場合、エヌビディアの主導権は揺るがない。また、競合クラウド事業者や他国政府が独自のインフラ調達を加速させ、米国の規制枠外で独自のAIエコシステムを構築する動きが鈍ければ、今回の公聴会の影響は限定的なものに留まるだろう。",
-        "context": "【次の観測点】\n・米議会および規制当局によるエヌビディアの輸出管理体制に対する具体的な追加制裁や罰則の有無\n・「Vera Rubin」および宇宙・物理AI向けインフラの実際の導入企業数とエコシステムの拡大速度\n・中国国内における独自AIチップおよび代替サプライチェーンの調達・開発進捗"
+        "body": "【結論】AI産業の競争軸は、もはや汎用的な機能の優劣ではなく、高度な演算インフラの国家間管理と、実務特化型のシステム実装力へと重心を移している。本稿では、米議会証言で表面化したNVIDIAを巡る地政学的リスクと、オープンソースやAPI領域での実用的なアップデート、さらにサイバーセキュリティや法務といった特定領域での企業導入事例を一つの文脈で読み解く。AIブームが熱狂から現実の統制と実利の検証期間に入る中、資本と流通の主導権がどこに移動しているのかを明らかにする。\n\n【事実】足元の動向として、米議会においてNVIDIAのジェンスン・フアンCEOが証言を行い、マレーシアのデータセンター事業者メガスピードへの出荷停止措置や、中国への不正輸出に関する安全保障上の懸念について追及を受けた。政治・規制面での摩擦が激化する一方、インフラの指標となるGPUレンタル価格は安定を維持している。プロダクトおよび開発者向けの実装領域では、GoogleがGemini APIにおける会話中のインストラクション変更機能を発表し、QwenがWeb Shellのローカライズやストリーミング機能の改善版（v0.29.3）を公開した。また、OpenClawもアップデート（2026.12.2）を行い、ディスク容量やゲートウェイの安定性を向上させている。企業導入においては、OpenAIがIntuitと共同でサイバーセキュリティ向けのエージェント「NightFalcon」を発表し、法律事務所Pillsburyが法務ナレッジの活用にOpenAIの技術を組み込むなど、特定業務に深く接続した実証と実装が進んでいる。他方で、米国の小売におけるAIショッピングエージェントの利用はブラックフライデー商戦で一部にとどまるなど、消費者向け市場での実需はまだ限定的である。\n\n【解釈】今回の動きは、AI産業が「拡大期」から「統制と実需の選別期」に入ったことを示している。NVIDIAを巡る議会での追及や出荷管理の厳格化は、AIハードウェアが単なる商用財ではなく、国家の安全保障資産として扱われている現実を浮き彫りにしている。サプライチェーンに対する米国の監視が強まることで、チップの流通ルートや非米圏のAI開発スピードに構造的な制約がかかり始めている。同時に、インフラの基盤価格が横ばいであることは、過剰な設備投資の懸念がいったん落ち着き、投資の目が「モデルの巨大化」から「企業システムへの確実な組み込み」へとシフトしたためと読める。IntuitやPillsburyの事例に見るように、汎用的なチャットボットではなく、企業のサイバー防衛や法務といった深いコンテキストを持つ領域でのみ、AIは確実な収益化の道筋を得つつある。ただし、この見立ては、ハードウェアの供給制約がさらなる規制強化によって突如として深刻化した場合や、B2Bでの実利証明が頓挫した場合には、全体の投資マインドが急速に冷え込むリスクを孕んでいる。\n\n【競争の構図】\n【NVIDIA】\n米議会での公聴会で中国向け出荷管理や安全保障を巡る厳しい追及を受けつつも、GPUレンタル価格やアクセラレーテッド・コンピューティングの基盤供給では市場の主導権を維持している。\n→ 地政学的リスクと規制強化によるサプライチェーンの透明化圧力が強まる中、ハードウェアの流通統制が同社の成長スピードや政治的立場を制約する弱点になり始めている。\n\n【OpenAI】\nIntuitとのサイバー防衛エージェント「NightFalcon」やPillsburyでの法務ナレッジ活用など、高度なセキュリティと専門知を要するエンタープライズ領域への深く特化した実装を進めている。\n→ 一般消費者向けの伸び悩みが指摘される中、企業固有の業務プロセスに深く食い込むことで、高単価なB2B市場における主導権を確固たるものにする優位性を持っている。\n\n【Google / Gemini】\nGemini APIにおける会話中のインストラクション変更機能のプレビュー提供など、開発者が柔軟に制御できるツールチェーンの拡張を継続している。\n→ APIの細かな利便性を高めることで、開発者エコシステムにおけるスイッチングコストを維持し、プラットフォームとしての優位性を固める狙いがある。",
+        "why_matters": "【日本の実務への示唆】日本企業は、機能の新しさを追う実証実験フェーズを早急に終え、自社のコア業務やセキュリティ要件に直結するインフラ・APIの調達見直しに踏み切るべきである。特に、米国の半導体規制やサプライチェーンの透明化が調達コストやリードタイムに与える影響を前提に、複数のモデルやオープンソース（Qwen等）の活用を含めたリスクヘッジ型のシステム設計が求められる。また、IntuitやPillsburyの事例のように、汎用AIの導入ではなく、自社の法務やセキュリティといった独自データと結びついた領域に特化したエージェントの垂直統合を進めることが、投資対効果を示す上で不可欠な判断となる。\n\n【反証・留保】この見立てを過大評価しないための条件として、地政学的リスクがハードウェアの物理的な供給網を決定的に破壊するかどうかが挙げられる。もし米国の対中輸出規制や議会の追及がNVIDIAの業績やサプライチェーンに実際の打撃を与えず、単なる政治的ショーに終わった場合、インフラの寡占構造は揺るがず、ハードウェア主導の成長シナリオが持続することになる。また、企業向けのエージェント実装が一部の先行事例にとどまり、全社的なROI（投資利益率）の証明に失敗すれば、B2B市場におけるAI導入の波も一過性のもので終わる可能性がある。これらの事象が観測された場合、本稿が指摘する「実用・統制への移行」という結論は修正を迫られる。",
+        "context": "【次の観測点】\n・米議会および当局によるNVIDIAへの追加の召喚や、半導体輸出管理の法制化に向けた具体的な動き\n・主要パブリッククラウドおよびGPUレンタル市場における価格動向の変動\n・金融・法務・サイバーセキュリティ以外の主要産業における大規模な特化型AIエージェントの導入発表"
       }
     ]
   },
   "raw_articles": [
     {
       "source": "CNBC Tech",
-      "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-      "summary": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
-      "published": "2026-12-02 16:23 UTC",
-      "pub_dt": "2026-12-02T16:23:26+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-      "published": "2026-12-02 16:00 UTC",
-      "pub_dt": "2026-12-02T16:00:00+00:00"
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
-      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
-      "summary": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.",
-      "published": "2026-12-02 15:53 UTC",
-      "pub_dt": "2026-12-02T15:53:38+00:00"
+      "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+      "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+      "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+      "published": "2026-12-03 20:49 UTC",
+      "pub_dt": "2026-12-03T20:49:14+00:00"
     },
     {
       "source": "OpenClaw GitHub",
-      "title": "openclaw 2026.12.1",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1",
-      "summary": "OpenClaw v2026.12.1\n3,466 commits · 3,184 pull requests · 180 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nThanks\n@1052326311 @555aaditya @aatreya @ai-zen-future @alfredjbclaw @Alix-007 @alkor2000 @amittell @anmol0b @Anurag-5ingh @arcabotai @ArcueidMP @arifrhm @Avi974 @ayaangazali @AyhamJo7 @Ayushdevo @Baumus @bdjben @ber",
-      "published": "2026-12-02 15:41 UTC",
-      "pub_dt": "2026-12-02T15:41:50+00:00"
-    },
-    {
-      "source": "OpenClaw GitHub",
-      "title": "openclaw 2026.12.1-beta.4",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.4",
-      "summary": "2026.12.1-beta.4\nHighlights\n\nGateway restarts and reconnects: Accepted messages stay queued across graceful restarts, retry notices warn when earlier work may already have run, and channel turns can continue after a scheduled account reconnect. (#204848, #208406, #208736) Thanks @obviyus and @freeqaz-openai.\nReadable chat history: An oversized message no longer makes the rest of a session or its incognito artifacts unreadable, and forks of long chats keep searchable history. (#203444, #209095, #",
-      "published": "2026-12-02 15:33 UTC",
-      "pub_dt": "2026-12-02T15:33:33+00:00"
+      "title": "openclaw 2026.12.2",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.2",
+      "summary": "2026.12.2\nHighlights\n\nUpdates finish on tight disks and service installs. In-place updates no longer demand a full copy of your state, plugin advisories can no longer stall update finalization, and service-account installs get safe ownership guidance. (#207448, #207563, #207640, #210253) Thanks @obviyus.\nThe Gateway stays responsive. Long provider error messages, missing-file reads in very large folders, and a full worktree cap no longer stall the Gateway or hang new sessions. (#197547, #210181,",
+      "published": "2026-12-03 20:44 UTC",
+      "pub_dt": "2026-12-03T20:44:28+00:00"
     },
     {
       "source": "NYTimes Technology",
-      "title": "Tim Teter, Nvidia’s Top Lawyer, to Testify to Congress Behind Closed Doors",
-      "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
-      "summary": "Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company.",
-      "published": "2026-12-02 15:32 UTC",
-      "pub_dt": "2026-12-02T15:32:59+00:00"
+      "title": "How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time",
+      "url": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
+      "summary": "The debate over how to balance national security, innovation and business opportunity has taken on new urgency as the United States tries to protect its narrow lead over China in artificial intelligence.",
+      "published": "2026-12-03 20:42 UTC",
+      "pub_dt": "2026-12-03T20:42:09+00:00"
     },
     {
-      "source": "OpenClaw GitHub",
-      "title": "openclaw 2026.11.13",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.13",
-      "summary": "OpenClaw v2026.11.13\n706 commits · 511 pull requests · 54 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nThanks\n@alfredjbclaw @alkor2000 @Anurag-5ingh @Ayushdevo @brandon-julio-t @coletebou @Companion @daniel-lxs @DasX @DonnieFi @etzelm @fonchaves @freeqaz-openai @fuller-stack-dev @Fuma2013 @hannesrudolph @hartmark @he-yufe",
-      "published": "2026-12-02 15:32 UTC",
-      "pub_dt": "2026-12-02T15:32:20+00:00"
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
-      "summary": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
-      "published": "2026-12-02 14:53 UTC",
-      "pub_dt": "2026-12-02T14:53:41+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
-      "published": "2026-12-02 14:35 UTC",
-      "pub_dt": "2026-12-02T14:35:00+00:00"
+      "source": "NYTimes Technology",
+      "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+      "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+      "summary": "Even as some leading experts sought to temper the rising concern, the warnings prompted a slide in Bitcoin and other cryptocurrencies.",
+      "published": "2026-12-03 20:29 UTC",
+      "pub_dt": "2026-12-03T20:29:08+00:00"
     },
     {
       "source": "The Verge AI",
-      "title": "OpenAI just dropped the cost of Dots by $80 a month",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-      "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the [&#8230;]",
-      "published": "2026-12-02 14:30 UTC",
-      "pub_dt": "2026-12-02T14:30:00+00:00"
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to [&#8230;]",
+      "published": "2026-12-03 20:22 UTC",
+      "pub_dt": "2026-12-03T20:22:46+00:00"
     },
     {
-      "source": "TechCrunch AI",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-      "published": "2026-12-02 14:00 UTC",
-      "pub_dt": "2026-12-02T14:00:00+00:00"
-    },
-    {
-      "source": "MIT Tech Review",
-      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that&#8230;",
-      "published": "2026-12-02 13:10 UTC",
-      "pub_dt": "2026-12-02T13:10:00+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-      "published": "2026-12-02 13:01 UTC",
-      "pub_dt": "2026-12-02T13:01:50+00:00"
+      "source": "CNBC Tech",
+      "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+      "url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
+      "summary": "Data from Black Friday shows that AI agent purchases accounted for just \"a sliver\" of total sales.",
+      "published": "2026-12-03 20:11 UTC",
+      "pub_dt": "2026-12-03T20:11:59+00:00"
     },
     {
       "source": "NYTimes Technology",
-      "title": "Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas",
-      "url": "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
-      "summary": "Autonomous transportation is becoming commonplace, at least in cities that don’t have severe winters like Las Vegas, which will now have three such services.",
-      "published": "2026-12-02 13:00 UTC",
-      "pub_dt": "2026-12-02T13:00:06+00:00"
+      "title": "Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing",
+      "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html",
+      "summary": "Nvidia’s Jensen Huang arrived on Capitol Hill in a chauffeured Mercedes-Maybach. His appearance in a Senate hearing was not nearly so polished.",
+      "published": "2026-12-03 20:10 UTC",
+      "pub_dt": "2026-12-03T20:10:31+00:00"
     },
     {
       "source": "TechCrunch AI",
-      "title": "Motional goes driverless in Las Vegas",
-      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-      "published": "2026-12-02 13:00 UTC",
-      "pub_dt": "2026-12-02T13:00:00+00:00"
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "published": "2026-12-03 19:59 UTC",
+      "pub_dt": "2026-12-03T19:59:55+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "published": "2026-12-03 19:52 UTC",
+      "pub_dt": "2026-12-03T19:52:11+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker",
+      "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html",
+      "summary": "Mr. Huang, who is expected to testify in a Senate hearing on Thursday, has made himself the linchpin of the tech industry’s artificial intelligence boom.",
+      "published": "2026-12-03 19:40 UTC",
+      "pub_dt": "2026-12-03T19:40:56+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
+      "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
+      "summary": "European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”",
+      "published": "2026-12-03 19:11 UTC",
+      "pub_dt": "2026-12-03T19:11:33+00:00"
+    },
+    {
+      "source": "Wired",
+      "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+      "url": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
+      "summary": "Don’t panic. But if you work in tech, you’ll need to accelerate the transition to post-quantum—or rather, “post-AI”—encryption.",
+      "published": "2026-12-03 19:07 UTC",
+      "pub_dt": "2026-12-03T19:07:46+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer [&#8230;]",
+      "published": "2026-12-03 18:00 UTC",
+      "pub_dt": "2026-12-03T18:00:00+00:00"
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "summary": "Mid-conversation instruction and tool changes preview",
+      "published": "2026-12-03 18:00 UTC",
+      "pub_dt": "2026-12-03T18:00:00+00:00"
+    },
+    {
+      "source": "ZDNet AI",
+      "title": "42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself",
+      "url": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
+      "summary": "The popular AI detection tool scanned Facebook, X, Reddit and YouTube, too. Here’s how to have GPTZero’s Chrome tool scan content as you scroll.",
+      "published": "2026-12-03 17:46 UTC",
+      "pub_dt": "2026-12-03T17:46:26+00:00"
     }
   ]
 }
