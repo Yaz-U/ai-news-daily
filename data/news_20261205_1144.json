@@ -1,0 +1,223 @@
+{
+  "timestamp": "2026-12-05T11:44:50.968031+09:00",
+  "time_slot": "昼",
+  "summary": {
+    "headline": "AIのインフラ供給網と政治安全保障の衝突",
+    "thesis": "AIの競争軸はモデルの性能から、地政学と結びついたハードウェアの供給網および公的機関への特恵的な囲い込みへと移行している。",
+    "opening": "【結論】AI産業の競争軸は単なるモデルの賢さや機能の拡張から、国家安全保障の網のなかで半導体供給網と公的セクターの需要をどう押さえるかという「政治・インフラの支配権」へと完全に移り変わった。本日の材料は、TSMCによるアリゾナへの巨額投資と米国政治を揺るがすNVIDIAを巡る安全保障スキャンダル、そしてOpenAIによるカリフォルニア州政府への大規模なプラットフォーム無償・半額提供という一見バラバラに見える動きを一つの緊張感で束ねている。いまやAIの勝敗は、半導体の製造・流通網を国家レベルで握り、かつ公共需要を独占するプレイヤーがどこであるかという構造的な条件で決まり始めている。",
+    "what_happened": "【事実】今回の動向を支える根拠として、ハードウェアインフラ、政治的リスク、そしてソフトウェアと公共市場の動きが交錯している。まずハードウェアと供給網の面では、台湾積体電路製造（TSMC）がアリゾナ州の製造拠点への投資を1,000億ドル追加し、総額2,650億ドル規模へと拡大する方針を打ち出し、トランプ大統領や商務長官ハワード・ラトニックが現地を訪問した。同時に報じられた米メディアの報道では、NVIDIAのジェンスン・フアン最高経営責任者（CEO）の証言が議員らを納得させず、同社が四半期報告書の提出遅延や内部統制の「重大な弱点」を認めたこと、さらに中国金融市場のグレーゾーンに関与した人物とNVIDIAのデータセンター構築のつながりが浮上したことで、米政界では対中輸出規制やトランプ政権の責任論を巡る激しい内紛に発展している。ソフトウェアおよび市場開拓の側面では、OpenAIがカリフォルニア州の州および地方の適格な公共機関に対し、ChatGPT Enterpriseの月額プラットフォーム利用料を無料化し、利用料も50%オフで提供するプログラムを発表した。また、オープンソースのAIエージェント基盤であるOpenClawはバージョン2026.12.3などを相次ぎリリースし、AIエージェント向けのプレーンなMarkdownによるチェンジログの提供やプラグインインストールの安全性を強化している。さらに、テック業界の財務動向として、OpenAIの年間換算売上高が約500億ドルに達していると報じられているが、四半期の売上高は停滞気味であり、新フロンティアモデルの請求トラブルなども抱えている。",
+    "why_now": "【解釈】今回の変化は、AI産業が「技術の実験場」から「国家のインフラおよび公共調達の基盤」へ完全に脱皮したことに起因する。第一に、半導体サプライチェーンの地政学リスクがピークに達している。NVIDIAを巡る安全保障上の不祥事や政治闘争は、AIチップがもはや単なる商用製品ではなく、国家安全保障の核であることを示しており、TSMCへの巨額投資は、米国国内での半導体自給とサプライチェーンの囲い込みがいかに急務であるかを物語っている。第二に、BtoBや一般消費者向け市場の収益成長が踊り場を迎える中、OpenAIがカリフォルニア州政府への無償・低価格提供に踏み切ったのは、公共調達という極めて安定した巨大市場をロックインし、競合に対する参入障壁を築くための定石である。つまり、現在の競争は、チップの調達網を握るハードウェアレイヤーの政治的信用と、公共・行政という独占的需要を抑えるプラットフォームの囲い込みという二つのフロントで同時に進行していると読める。",
+    "counterpoint": "【反証・留保】この見立てを過大評価しないための条件として、まず米政界の混乱によって輸出規制や半導体補助金政策が混乱した場合、TSMCのアリゾナ投資計画やサプライチェーンのスケジュール自体が遅延・修正されるリスクがある。また、OpenAIの公共セクターへの大型アプローチが、セキュリティやデータ主権の懸念から他州や連邦レベル、あるいは欧州市場へ波及せず、単発の地域的な営業施策にとどまる可能性もある。もし、NVIDIAを巡る政治スキャンダルが鎮静化し、かつ他社がオープンモデルや独自の半導体調達ルートを急速に確立した場合、特定のハードウェアやプラットフォームへの依存構造は崩れ、再び価格と性能のオープンな競争へと回帰するだろう。",
+    "japan_impact": "【日本の実務への示唆】日本企業は、生成AIの導入や調達において、「単体のモデルの性能比較」から「サプライチェーンのレジリエンスとパブリッククラウド・ガバメントクラウドの調達条件」への見直しを急ぐべきである。米国の半導体規制やサプライチェーンの再編（TSMCへの依存と米国回帰）の動向は、日本国内のデータセンター投資や次世代半導体の調達コストに直接跳ね返る。また、OpenAIが州政府レベルで行っているような特恵的な公共・自治体向けライセンスの動きは、日本の自治体や官公庁、インフラ企業におけるAI調達基準やセキュリティ要件（政府統一基準など）の策定において、どのプラットフォームを標準基盤として選定すべきかという戦略的判断に大きな影響を与える。調達担当者は、単なる機能評価ではなく、地政学的リスクとコスト構造の変化を見据えた長期ベンダーロックインの回避策を再点検する必要がある。",
+    "company_positions": [
+      {
+        "company": "OpenAI",
+        "status": "カリフォルニア州の公共機関向けにChatGPT Enterpriseの月額基本料無料化と利用料半額化を展開し、年間売上高は約500億ドル規模に達する一方、請求トラブルや売上の四半期停滞も抱える。",
+        "implication": "モデル単体の性能競争だけでなく、公共セクターや政府調達のインフラを囲い込むことで、安定した収益基盤と高いスイッチングコストを構築する優位性を持つが、請求管理や収益の伸び悩みは財務上の弱点となり得る。"
+      },
+      {
+        "company": "TSMC",
+        "status": "アリゾナ州の製造拠点への投資を1,000億ドル追加し、総額2,650億ドル規模へと拡大。米国の政治的要請に応えつつ、最先端チップの供給インフラとしての地位を固めている。",
+        "implication": "AIチップの物理的供給を握る絶対的なボトルネックとして主導権を握る一方、米国の政治的圧力や地政学的対立の最前線に置かれるため、経営・セキュリティ上のリスク管理が厳しく問われる。"
+      },
+      {
+        "company": "NVIDIA",
+        "status": "CEOの議会証言が不調に終わり、四半期報告書の提出遅延や内部統制の「重大な弱点」を公表。さらに中国市場のグレーゾーンとのつながりを巡るスキャンダルで米政界の激しい内紛の渦中にある。",
+        "implication": "圧倒的なGPUの市場優位性は揺るがぬものの、国家安全保障と輸出規制を巡る政治的・法的な包囲網が狭まっており、米国政府との関係性やコンプライアンス体制が致命的な弱点として顕在化しつつある。"
+      }
+    ],
+    "next_signals": [
+      "米政界におけるNVIDIAおよび商務省を巡る調査や法的手続きの進展度合い",
+      "TSMCのアリゾナ工場における追加投資の執行状況と米政府補助金の着地",
+      "OpenAIの公共セクター向け無償・割引プログラムが他州や連邦政府、さらにはグローバル市場へ波及するかどうか"
+    ],
+    "sources": [
+      {
+        "title": "OpenAI News｜Expanding AI access for California’s public servants",
+        "url": "https://openai.com/index/expanding-ai-access-california-government"
+      },
+      {
+        "title": "OpenClaw GitHub｜openclaw 2026.12.3",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.3"
+      },
+      {
+        "title": "NYTimes Technology｜Nvidia Lays Out Internal Failures in Communications and Controls",
+        "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html"
+      },
+      {
+        "title": "CNBC Tech｜TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+        "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+      }
+    ],
+    "news_summary": "AIの競争軸はモデルの性能から、地政学と結びついたハードウェアの供給網および公的機関への特恵的な囲い込みへと移行している。\n\n【事実】今回の動向を支える根拠として、ハードウェアインフラ、政治的リスク、そしてソフトウェアと公共市場の動きが交錯している。まずハードウェアと供給網の面では、台湾積体電路製造（TSMC）がアリゾナ州の製造拠点への投資を1,000億ドル追加し、総額2,650億ドル規模へと拡大する方針を打ち出し、トランプ大統領や商務長官ハワード・ラトニックが現地を訪問した。同時に報じられた米メディアの報道では、NVIDIAのジェンスン・フアン最高経営責任者（CEO）の証言が議員らを納得させず、同社が四半期報告書の提出遅延や内部統制の「重大な弱点」を認めたこと、さらに中国金融市場のグレーゾーンに関与した人物とNVIDIAのデータセンター構築のつながりが浮上したことで、米政界では対中輸出規制やトランプ政権の責任論を巡る激しい内紛に発展している。ソフトウェアおよび市場開拓の側面では、OpenAIがカリフォルニア州の州および地方の適格な公共機関に対し、ChatGPT Enterpriseの月額プラットフォーム利用料を無料化し、利用料も50%オフで提供するプログラムを発表した。また、オープンソースのAIエージェント基盤であるOpenClawはバージョン2026.12.3などを相次ぎリリースし、AIエージェント向けのプレーンなMarkdownによるチェンジログの提供やプラグインインストールの安全性を強化している。さらに、テック業界の財務動向として、OpenAIの年間換算売上高が約500億ドルに達していると報じられているが、四半期の売上高は停滞気味であり、新フロンティアモデルの請求トラブルなども抱えている。",
+    "opinion_summary": "【解釈】今回の変化は、AI産業が「技術の実験場」から「国家のインフラおよび公共調達の基盤」へ完全に脱皮したことに起因する。第一に、半導体サプライチェーンの地政学リスクがピークに達している。NVIDIAを巡る安全保障上の不祥事や政治闘争は、AIチップがもはや単なる商用製品ではなく、国家安全保障の核であることを示しており、TSMCへの巨額投資は、米国国内での半導体自給とサプライチェーンの囲い込みがいかに急務であるかを物語っている。第二に、BtoBや一般消費者向け市場の収益成長が踊り場を迎える中、OpenAIがカリフォルニア州政府への無償・低価格提供に踏み切ったのは、公共調達という極めて安定した巨大市場をロックインし、競合に対する参入障壁を築くための定石である。つまり、現在の競争は、チップの調達網を握るハードウェアレイヤーの政治的信用と、公共・行政という独占的需要を抑えるプラットフォームの囲い込みという二つのフロントで同時に進行していると読める。",
+    "sentiment": {
+      "positive": "",
+      "negative": "【反証・留保】この見立てを過大評価しないための条件として、まず米政界の混乱によって輸出規制や半導体補助金政策が混乱した場合、TSMCのアリゾナ投資計画やサプライチェーンのスケジュール自体が遅延・修正されるリスクがある。また、OpenAIの公共セクターへの大型アプローチが、セキュリティやデータ主権の懸念から他州や連邦レベル、あるいは欧州市場へ波及せず、単発の地域的な営業施策にとどまる可能性もある。もし、NVIDIAを巡る政治スキャンダルが鎮静化し、かつ他社がオープンモデルや独自の半導体調達ルートを急速に確立した場合、特定のハードウェアやプラットフォームへの依存構造は崩れ、再び価格と性能のオープンな競争へと回帰するだろう。",
+      "neutral": "事実と分析を分けて掲載しています。"
+    },
+    "top_articles": [
+      {
+        "rank": 1,
+        "title": "OpenAI News｜Expanding AI access for California’s public servants",
+        "source": "OpenAI News",
+        "url": "https://openai.com/index/expanding-ai-access-california-government",
+        "point": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% of"
+      },
+      {
+        "rank": 2,
+        "title": "OpenClaw GitHub｜openclaw 2026.12.3",
+        "source": "OpenClaw GitHub",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.3",
+        "point": "2026.12.3\nHighlights\n\nPlugin install safety. A plugin from an interrupted install cannot load until its capabilities hav"
+      },
+      {
+        "rank": 3,
+        "title": "NYTimes Technology｜Nvidia Lays Out Internal Failures in Communications and Controls",
+        "source": "NYTimes Technology",
+        "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+        "point": "In a corporate filing, the chip maker said it would miss a deadline to file a quarterly report because it had identified"
+      },
+      {
+        "rank": 4,
+        "title": "CNBC Tech｜TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+        "source": "CNBC Tech",
+        "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+        "point": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increase"
+      }
+    ],
+    "joho_picks": [
+      {
+        "headline": "AIのインフラ供給網と政治安全保障の衝突",
+        "source_title": "中心テーマ型編集記事",
+        "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+        "source_name": "AI News Daily編集部",
+        "body": "【結論】AI産業の競争軸は単なるモデルの賢さや機能の拡張から、国家安全保障の網のなかで半導体供給網と公的セクターの需要をどう押さえるかという「政治・インフラの支配権」へと完全に移り変わった。本日の材料は、TSMCによるアリゾナへの巨額投資と米国政治を揺るがすNVIDIAを巡る安全保障スキャンダル、そしてOpenAIによるカリフォルニア州政府への大規模なプラットフォーム無償・半額提供という一見バラバラに見える動きを一つの緊張感で束ねている。いまやAIの勝敗は、半導体の製造・流通網を国家レベルで握り、かつ公共需要を独占するプレイヤーがどこであるかという構造的な条件で決まり始めている。\n\n【事実】今回の動向を支える根拠として、ハードウェアインフラ、政治的リスク、そしてソフトウェアと公共市場の動きが交錯している。まずハードウェアと供給網の面では、台湾積体電路製造（TSMC）がアリゾナ州の製造拠点への投資を1,000億ドル追加し、総額2,650億ドル規模へと拡大する方針を打ち出し、トランプ大統領や商務長官ハワード・ラトニックが現地を訪問した。同時に報じられた米メディアの報道では、NVIDIAのジェンスン・フアン最高経営責任者（CEO）の証言が議員らを納得させず、同社が四半期報告書の提出遅延や内部統制の「重大な弱点」を認めたこと、さらに中国金融市場のグレーゾーンに関与した人物とNVIDIAのデータセンター構築のつながりが浮上したことで、米政界では対中輸出規制やトランプ政権の責任論を巡る激しい内紛に発展している。ソフトウェアおよび市場開拓の側面では、OpenAIがカリフォルニア州の州および地方の適格な公共機関に対し、ChatGPT Enterpriseの月額プラットフォーム利用料を無料化し、利用料も50%オフで提供するプログラムを発表した。また、オープンソースのAIエージェント基盤であるOpenClawはバージョン2026.12.3などを相次ぎリリースし、AIエージェント向けのプレーンなMarkdownによるチェンジログの提供やプラグインインストールの安全性を強化している。さらに、テック業界の財務動向として、OpenAIの年間換算売上高が約500億ドルに達していると報じられているが、四半期の売上高は停滞気味であり、新フロンティアモデルの請求トラブルなども抱えている。\n\n【解釈】今回の変化は、AI産業が「技術の実験場」から「国家のインフラおよび公共調達の基盤」へ完全に脱皮したことに起因する。第一に、半導体サプライチェーンの地政学リスクがピークに達している。NVIDIAを巡る安全保障上の不祥事や政治闘争は、AIチップがもはや単なる商用製品ではなく、国家安全保障の核であることを示しており、TSMCへの巨額投資は、米国国内での半導体自給とサプライチェーンの囲い込みがいかに急務であるかを物語っている。第二に、BtoBや一般消費者向け市場の収益成長が踊り場を迎える中、OpenAIがカリフォルニア州政府への無償・低価格提供に踏み切ったのは、公共調達という極めて安定した巨大市場をロックインし、競合に対する参入障壁を築くための定石である。つまり、現在の競争は、チップの調達網を握るハードウェアレイヤーの政治的信用と、公共・行政という独占的需要を抑えるプラットフォームの囲い込みという二つのフロントで同時に進行していると読める。\n\n【競争の構図】\n【OpenAI】\nカリフォルニア州の公共機関向けにChatGPT Enterpriseの月額基本料無料化と利用料半額化を展開し、年間売上高は約500億ドル規模に達する一方、請求トラブルや売上の四半期停滞も抱える。\n→ モデル単体の性能競争だけでなく、公共セクターや政府調達のインフラを囲い込むことで、安定した収益基盤と高いスイッチングコストを構築する優位性を持つが、請求管理や収益の伸び悩みは財務上の弱点となり得る。\n\n【TSMC】\nアリゾナ州の製造拠点への投資を1,000億ドル追加し、総額2,650億ドル規模へと拡大。米国の政治的要請に応えつつ、最先端チップの供給インフラとしての地位を固めている。\n→ AIチップの物理的供給を握る絶対的なボトルネックとして主導権を握る一方、米国の政治的圧力や地政学的対立の最前線に置かれるため、経営・セキュリティ上のリスク管理が厳しく問われる。\n\n【NVIDIA】\nCEOの議会証言が不調に終わり、四半期報告書の提出遅延や内部統制の「重大な弱点」を公表。さらに中国市場のグレーゾーンとのつながりを巡るスキャンダルで米政界の激しい内紛の渦中にある。\n→ 圧倒的なGPUの市場優位性は揺るがぬものの、国家安全保障と輸出規制を巡る政治的・法的な包囲網が狭まっており、米国政府との関係性やコンプライアンス体制が致命的な弱点として顕在化しつつある。",
+        "why_matters": "【日本の実務への示唆】日本企業は、生成AIの導入や調達において、「単体のモデルの性能比較」から「サプライチェーンのレジリエンスとパブリッククラウド・ガバメントクラウドの調達条件」への見直しを急ぐべきである。米国の半導体規制やサプライチェーンの再編（TSMCへの依存と米国回帰）の動向は、日本国内のデータセンター投資や次世代半導体の調達コストに直接跳ね返る。また、OpenAIが州政府レベルで行っているような特恵的な公共・自治体向けライセンスの動きは、日本の自治体や官公庁、インフラ企業におけるAI調達基準やセキュリティ要件（政府統一基準など）の策定において、どのプラットフォームを標準基盤として選定すべきかという戦略的判断に大きな影響を与える。調達担当者は、単なる機能評価ではなく、地政学的リスクとコスト構造の変化を見据えた長期ベンダーロックインの回避策を再点検する必要がある。\n\n【反証・留保】この見立てを過大評価しないための条件として、まず米政界の混乱によって輸出規制や半導体補助金政策が混乱した場合、TSMCのアリゾナ投資計画やサプライチェーンのスケジュール自体が遅延・修正されるリスクがある。また、OpenAIの公共セクターへの大型アプローチが、セキュリティやデータ主権の懸念から他州や連邦レベル、あるいは欧州市場へ波及せず、単発の地域的な営業施策にとどまる可能性もある。もし、NVIDIAを巡る政治スキャンダルが鎮静化し、かつ他社がオープンモデルや独自の半導体調達ルートを急速に確立した場合、特定のハードウェアやプラットフォームへの依存構造は崩れ、再び価格と性能のオープンな競争へと回帰するだろう。",
+        "context": "【次の観測点】\n・米政界におけるNVIDIAおよび商務省を巡る調査や法的手続きの進展度合い\n・TSMCのアリゾナ工場における追加投資の執行状況と米政府補助金の着地\n・OpenAIの公共セクター向け無償・割引プログラムが他州や連邦政府、さらにはグローバル市場へ波及するかどうか"
+      }
+    ]
+  },
+  "raw_articles": [
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.3",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.3",
+      "summary": "2026.12.3\nHighlights\n\nPlugin install safety. A plugin from an interrupted install cannot load until its capabilities have been approved. (#211376) Thanks @obviyus.\nMessaging access rules: WhatsApp and Matrix deny messages when an allowlist has no usable entries, and linked senders keep their role when forwarding large batches. (#207441, #146433, #210083, #211304) Thanks @ericcurtin, @jalehman, @aniruddhaadak80, @eleqtrizit, and @obviyus.\nModel fallback without duplicate commands: OpenClaw can re",
+      "published": "2026-12-05 02:39 UTC",
+      "pub_dt": "2026-12-05T02:39:46+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "published": "2026-12-05 01:29 UTC",
+      "pub_dt": "2026-12-05T01:29:08+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "v2026.10.35",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.10.35",
+      "summary": "OpenClaw 2026.10.35 (extended-stable)",
+      "published": "2026-12-05 01:26 UTC",
+      "pub_dt": "2026-12-05T01:26:16+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
+      "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
+      "summary": "Jensen Huang’s testimony did not satisfy lawmakers, who said they would keep focusing on his company’s role in national security.",
+      "published": "2026-12-05 00:58 UTC",
+      "pub_dt": "2026-12-05T00:58:32+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "published": "2026-12-05 00:14 UTC",
+      "pub_dt": "2026-12-05T00:14:47+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+      "summary": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
+      "published": "2026-12-05 00:09 UTC",
+      "pub_dt": "2026-12-05T00:09:30+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "Nvidia Lays Out Internal Failures in Communications and Controls",
+      "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+      "summary": "In a corporate filing, the chip maker said it would miss a deadline to file a quarterly report because it had identified a series of “material weaknesses” within the company.",
+      "published": "2026-12-04 23:56 UTC",
+      "pub_dt": "2026-12-04T23:56:41+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "v2026.12.6-beta.1",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1",
+      "summary": "openclaw 2026.12.6-beta.1",
+      "published": "2026-12-04 22:59 UTC",
+      "pub_dt": "2026-12-04T22:59:26+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+      "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+      "published": "2026-12-04 22:49 UTC",
+      "pub_dt": "2026-12-04T22:49:55+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+      "published": "2026-12-04 22:07 UTC",
+      "pub_dt": "2026-12-04T22:07:35+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "summary": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
+      "published": "2026-12-04 22:03 UTC",
+      "pub_dt": "2026-12-04T22:03:36+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Business leaders warn AI boom could be leaving Black Americans behind",
+      "url": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+      "summary": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities.",
+      "published": "2026-12-04 21:24 UTC",
+      "pub_dt": "2026-12-04T21:24:04+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "Trump Visits TSMC Chip-Making Plant in Phoenix",
+      "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+      "summary": "President Trump visited the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world’s leading producer of advanced chips, on Friday.",
+      "published": "2026-12-04 21:06 UTC",
+      "pub_dt": "2026-12-04T21:06:07+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "published": "2026-12-04 21:02 UTC",
+      "pub_dt": "2026-12-04T21:02:42+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+      "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+      "summary": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
+      "published": "2026-12-04 20:51 UTC",
+      "pub_dt": "2026-12-04T20:51:32+00:00"
+    }
+  ]
+}
