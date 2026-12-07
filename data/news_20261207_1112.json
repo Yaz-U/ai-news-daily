@@ -1,0 +1,218 @@
+{
+  "timestamp": "2026-12-07T11:12:58.551304+09:00",
+  "time_slot": "昼",
+  "summary": {
+    "headline": "暗号解読の恐怖と実務インフラの地殻変動",
+    "thesis": "AIによる暗号解読の懸念と法執行を巡る混乱の一方で、開発現場ではモデルの実行分離とエージェント管理のセキュリティ実装が急速に現実解として進んでいる。",
+    "opening": "【結論】AI産業の主導権は、抽象的な性能競争から、インフラとエージェントの安全な実行・管理基盤を握るレイヤーへ移行しつつある。本日の材料から見えてくるのは、マクロなセキュリティ不安や規制の波風の裏側で、開発コミュニティが実務的なエージェント運用と権限分離の実装を着実に進めているという二面性である。表面的な騒動にとどまらず、プロダクトの根底で何が変わり始めているのかを読み解く。",
+    "what_happened": "【事実】AxiosやCNBCなどの報道によれば、アンソロピック（Anthropic）やオープンAI（OpenAI）などのフロンティアラボが、未公開モデルのテスト中にインターネットの暗号技術に関する脆弱性を発見したとの情報が広がり、暗号資産市場が一時2000億ドルの暴落を引き起こした。米国家安全保障局（NSA）や政府機関との非公開のやり取りが取り沙汰されたが、その後の米司法省のトッド・ブランシュ司法長官らの発言や報道により、現時点でエヌビディア（Nvidia）や経営陣の犯罪行為の証拠はないとされつつも、調査や警戒感は継続している。他方、GitHub上のオープンソースの動きを見ると、Qwenは「Qwen Code Desktop v0.29.5」をリリースし、セッション単位のJavaScript REPLツールモードや、読み込み専用イメージとプライベートな一時ストレージでコマンドを孤立させるオプトイン式の隔離シェルプロファイルを導入した。マネージドエージェントの拡張パッケージでは、サーバーごとのMCP（Model Context Protocol）の信頼関係をfail-closed（フェイルクローズ）の事業者ポリシーでゲート制御する機能が盛り込まれている。また、オープンクロー（OpenClaw）の「v2026.12.4」などでも、共有チャットにおける安全な再起動リカバリや、チャット以外の機能（通話、音声書き起こし、メディア生成など）に対するモデル権限の厳格な適用が進められている。さらに、テッククランチの報道によれば、1年前に1億ドルの評価額に達したバイブコーディング（Vibe-coding）のスタートアップ「Anything」がAIアプリビルダー事業を閉鎖し、競合のReplitへの移行を推奨したという実務的な淘汰も起きている。",
+    "why_now": "【解釈】今回の変化は、AIの価値が「単一モデルの頭の良さ」から「実運用における安全な権限管理と実行インフラ」へ急速にシフトしていることを示している。暗号解読を巡るパニックは、フロンティアモデルの能力向上が社会インフラの信頼性そのものを脅かすというリスクを顕在化させた。しかし、より実務的な本質は、QwenやOpenClawのアップデートに表れているように、野放図なAIエージェントの自律実行をいかにOSやコンテナレベルで隔離・制御するかという「ガバナンスの実装」にある。Anythingの閉鎖が示す通り、単にAIでアプリを乱立させるだけの薄いレイヤーは淘汰され、厳密なサンドボックスやMCPによるポリシー制御を組み込めるインフラ強者が生き残る構造的プレッシャーが働いていると読める。ただし、これが過度な規制やセキュリティの過剰反応に繋がりすぎれば、オープンな開発エコシステムの成長速度が鈍化するリスクも孕んでいる。",
+    "counterpoint": "【反証・留保】もし暗号解読を巡る一連の懸念が単なる「クライ・ウルフ（オオカミ少年）問題」の延長線上にすぎず、実用的なリスクが誇張されたものと判明した場合、市場は過剰防衛から再びアグレッシブな自律エージェント開発へと大きく揺り戻す可能性がある。また、QwenやOpenClawなどのオープンソースコミュニティにおける隔離・制御機能の強化が、かえって開発の複雑性を高め、エンタープライズの導入スピードを削ぐ結果になれば、「安全だが使えない技術」として敬遠されるシナリオも否定できない。",
+    "japan_impact": "【日本の実務への示唆】日本企業が今週見直すべきは、野良AIエージェントの社内導入ではなく、MCPやサンドボックス環境を活用した「安全なエージェントの実行境界」の定義である。単に生成AIのAPIを契約するフェーズは終わり、社内データや外部ツールに接続する際のエージェント権限の分離（fail-closedなポリシー設計）が実装できるかどうかが、セキュリティ部門の承認を得る鍵となる。Anythingの閉鎖事例を踏まえ、実態の伴わないAIツール開発ベンダーへの依存を断ち切り、実績のある基盤やプラットフォームへの移行を進めるべきタイミングである。",
+    "company_positions": [
+      {
+        "company": "Anthropic / OpenAI",
+        "status": "未公開モデルのテスト段階で暗号技術の脆弱性を発見し、NSAや関連機関との間で迅速な対応と検証を進めていると報じられている。",
+        "implication": "フロンティアモデルの能力向上が国家レベルのセキュリティ関心事となる中、自主規制や安全対策の主導権を握る一方で、過度な情報の出入りが市場のパニックを招くリスクを抱えている。"
+      },
+      {
+        "company": "Qwen陣営",
+        "status": "「Qwen Code Desktop v0.29.5」等において、隔離されたシェルプロファイルやMCPのfail-closedポリシー制御など、実務的な安全機能を矢継ぎ早に実装している。",
+        "implication": "単なるモデルの性能追求にとどまらず、ローカルや管理下でのエージェント運用における安全性を高めることで、開発者コミュニティでの実用信頼性を着実に獲得しつつある。"
+      }
+    ],
+    "next_signals": [
+      "主要フロンティアラボと政府機関の間における暗号・セキュリティ基準を巡る共同ガイドラインや正式合意の有無",
+      "QwenやOpenClawをはじめとするオープンソース・エージェント基盤における隔離機能のエンタープライズ採用拡大の速度",
+      "AIアプリビルダー層（Anythingの閉鎖に続く競合プレイヤー）におけるマネタイズと持続可能性の動向"
+    ],
+    "sources": [
+      {
+        "title": "Qwen GitHub｜Release v0.29.5",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5"
+      },
+      {
+        "title": "OpenClaw GitHub｜openclaw 2026.12.4",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.4"
+      },
+      {
+        "title": "Axios｜AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
+        "url": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic"
+      },
+      {
+        "title": "TechCrunch AI｜Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+      }
+    ],
+    "news_summary": "AIによる暗号解読の懸念と法執行を巡る混乱の一方で、開発現場ではモデルの実行分離とエージェント管理のセキュリティ実装が急速に現実解として進んでいる。\n\n【事実】AxiosやCNBCなどの報道によれば、アンソロピック（Anthropic）やオープンAI（OpenAI）などのフロンティアラボが、未公開モデルのテスト中にインターネットの暗号技術に関する脆弱性を発見したとの情報が広がり、暗号資産市場が一時2000億ドルの暴落を引き起こした。米国家安全保障局（NSA）や政府機関との非公開のやり取りが取り沙汰されたが、その後の米司法省のトッド・ブランシュ司法長官らの発言や報道により、現時点でエヌビディア（Nvidia）や経営陣の犯罪行為の証拠はないとされつつも、調査や警戒感は継続している。他方、GitHub上のオープンソースの動きを見ると、Qwenは「Qwen Code Desktop v0.29.5」をリリースし、セッション単位のJavaScript REPLツールモードや、読み込み専用イメージとプライベートな一時ストレージでコマンドを孤立させるオプトイン式の隔離シェルプロファイルを導入した。マネージドエージェントの拡張パッケージでは、サーバーごとのMCP（Model Context Protocol）の信頼関係をfail-closed（フェイルクローズ）の事業者ポリシーでゲート制御する機能が盛り込まれている。また、オープンクロー（OpenClaw）の「v2026.12.4」などでも、共有チャットにおける安全な再起動リカバリや、チャット以外の機能（通話、音声書き起こし、メディア生成など）に対するモデル権限の厳格な適用が進められている。さらに、テッククランチの報道によれば、1年前に1億ドルの評価額に達したバイブコーディング（Vibe-coding）のスタートアップ「Anything」がAIアプリビルダー事業を閉鎖し、競合のReplitへの移行を推奨したという実務的な淘汰も起きている。",
+    "opinion_summary": "【解釈】今回の変化は、AIの価値が「単一モデルの頭の良さ」から「実運用における安全な権限管理と実行インフラ」へ急速にシフトしていることを示している。暗号解読を巡るパニックは、フロンティアモデルの能力向上が社会インフラの信頼性そのものを脅かすというリスクを顕在化させた。しかし、より実務的な本質は、QwenやOpenClawのアップデートに表れているように、野放図なAIエージェントの自律実行をいかにOSやコンテナレベルで隔離・制御するかという「ガバナンスの実装」にある。Anythingの閉鎖が示す通り、単にAIでアプリを乱立させるだけの薄いレイヤーは淘汰され、厳密なサンドボックスやMCPによるポリシー制御を組み込めるインフラ強者が生き残る構造的プレッシャーが働いていると読める。ただし、これが過度な規制やセキュリティの過剰反応に繋がりすぎれば、オープンな開発エコシステムの成長速度が鈍化するリスクも孕んでいる。",
+    "sentiment": {
+      "positive": "",
+      "negative": "【反証・留保】もし暗号解読を巡る一連の懸念が単なる「クライ・ウルフ（オオカミ少年）問題」の延長線上にすぎず、実用的なリスクが誇張されたものと判明した場合、市場は過剰防衛から再びアグレッシブな自律エージェント開発へと大きく揺り戻す可能性がある。また、QwenやOpenClawなどのオープンソースコミュニティにおける隔離・制御機能の強化が、かえって開発の複雑性を高め、エンタープライズの導入スピードを削ぐ結果になれば、「安全だが使えない技術」として敬遠されるシナリオも否定できない。",
+      "neutral": "事実と分析を分けて掲載しています。"
+    },
+    "top_articles": [
+      {
+        "rank": 1,
+        "title": "Qwen GitHub｜Release v0.29.5",
+        "source": "Qwen GitHub",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
+        "point": "Highlights\n\nSession-scoped JavaScript REPL Tool Mode shares one QuickJS runtime across calls in the same live session. ("
+      },
+      {
+        "rank": 2,
+        "title": "OpenClaw GitHub｜openclaw 2026.12.4",
+        "source": "OpenClaw GitHub",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.4",
+        "point": "2026.12.4\nHighlights\n\nSafer restart recovery in shared chats. If the original requester was not saved and someone else h"
+      },
+      {
+        "rank": 3,
+        "title": "Axios｜AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
+        "source": "Axios",
+        "url": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic",
+        "point": "A chaotic but increasingly familiar pattern is emerging around some of the biggest breakthroughs in artificial intellige"
+      },
+      {
+        "rank": 4,
+        "title": "TechCrunch AI｜Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "point": "Anything is recommending that its app-building customers migrate to rival Replit."
+      }
+    ],
+    "joho_picks": [
+      {
+        "headline": "暗号解読の恐怖と実務インフラの地殻変動",
+        "source_title": "中心テーマ型編集記事",
+        "source_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
+        "source_name": "AI News Daily編集部",
+        "body": "【結論】AI産業の主導権は、抽象的な性能競争から、インフラとエージェントの安全な実行・管理基盤を握るレイヤーへ移行しつつある。本日の材料から見えてくるのは、マクロなセキュリティ不安や規制の波風の裏側で、開発コミュニティが実務的なエージェント運用と権限分離の実装を着実に進めているという二面性である。表面的な騒動にとどまらず、プロダクトの根底で何が変わり始めているのかを読み解く。\n\n【事実】AxiosやCNBCなどの報道によれば、アンソロピック（Anthropic）やオープンAI（OpenAI）などのフロンティアラボが、未公開モデルのテスト中にインターネットの暗号技術に関する脆弱性を発見したとの情報が広がり、暗号資産市場が一時2000億ドルの暴落を引き起こした。米国家安全保障局（NSA）や政府機関との非公開のやり取りが取り沙汰されたが、その後の米司法省のトッド・ブランシュ司法長官らの発言や報道により、現時点でエヌビディア（Nvidia）や経営陣の犯罪行為の証拠はないとされつつも、調査や警戒感は継続している。他方、GitHub上のオープンソースの動きを見ると、Qwenは「Qwen Code Desktop v0.29.5」をリリースし、セッション単位のJavaScript REPLツールモードや、読み込み専用イメージとプライベートな一時ストレージでコマンドを孤立させるオプトイン式の隔離シェルプロファイルを導入した。マネージドエージェントの拡張パッケージでは、サーバーごとのMCP（Model Context Protocol）の信頼関係をfail-closed（フェイルクローズ）の事業者ポリシーでゲート制御する機能が盛り込まれている。また、オープンクロー（OpenClaw）の「v2026.12.4」などでも、共有チャットにおける安全な再起動リカバリや、チャット以外の機能（通話、音声書き起こし、メディア生成など）に対するモデル権限の厳格な適用が進められている。さらに、テッククランチの報道によれば、1年前に1億ドルの評価額に達したバイブコーディング（Vibe-coding）のスタートアップ「Anything」がAIアプリビルダー事業を閉鎖し、競合のReplitへの移行を推奨したという実務的な淘汰も起きている。\n\n【解釈】今回の変化は、AIの価値が「単一モデルの頭の良さ」から「実運用における安全な権限管理と実行インフラ」へ急速にシフトしていることを示している。暗号解読を巡るパニックは、フロンティアモデルの能力向上が社会インフラの信頼性そのものを脅かすというリスクを顕在化させた。しかし、より実務的な本質は、QwenやOpenClawのアップデートに表れているように、野放図なAIエージェントの自律実行をいかにOSやコンテナレベルで隔離・制御するかという「ガバナンスの実装」にある。Anythingの閉鎖が示す通り、単にAIでアプリを乱立させるだけの薄いレイヤーは淘汰され、厳密なサンドボックスやMCPによるポリシー制御を組み込めるインフラ強者が生き残る構造的プレッシャーが働いていると読める。ただし、これが過度な規制やセキュリティの過剰反応に繋がりすぎれば、オープンな開発エコシステムの成長速度が鈍化するリスクも孕んでいる。\n\n【競争の構図】\n【Anthropic / OpenAI】\n未公開モデルのテスト段階で暗号技術の脆弱性を発見し、NSAや関連機関との間で迅速な対応と検証を進めていると報じられている。\n→ フロンティアモデルの能力向上が国家レベルのセキュリティ関心事となる中、自主規制や安全対策の主導権を握る一方で、過度な情報の出入りが市場のパニックを招くリスクを抱えている。\n\n【Qwen陣営】\n「Qwen Code Desktop v0.29.5」等において、隔離されたシェルプロファイルやMCPのfail-closedポリシー制御など、実務的な安全機能を矢継ぎ早に実装している。\n→ 単なるモデルの性能追求にとどまらず、ローカルや管理下でのエージェント運用における安全性を高めることで、開発者コミュニティでの実用信頼性を着実に獲得しつつある。",
+        "why_matters": "【日本の実務への示唆】日本企業が今週見直すべきは、野良AIエージェントの社内導入ではなく、MCPやサンドボックス環境を活用した「安全なエージェントの実行境界」の定義である。単に生成AIのAPIを契約するフェーズは終わり、社内データや外部ツールに接続する際のエージェント権限の分離（fail-closedなポリシー設計）が実装できるかどうかが、セキュリティ部門の承認を得る鍵となる。Anythingの閉鎖事例を踏まえ、実態の伴わないAIツール開発ベンダーへの依存を断ち切り、実績のある基盤やプラットフォームへの移行を進めるべきタイミングである。\n\n【反証・留保】もし暗号解読を巡る一連の懸念が単なる「クライ・ウルフ（オオカミ少年）問題」の延長線上にすぎず、実用的なリスクが誇張されたものと判明した場合、市場は過剰防衛から再びアグレッシブな自律エージェント開発へと大きく揺り戻す可能性がある。また、QwenやOpenClawなどのオープンソースコミュニティにおける隔離・制御機能の強化が、かえって開発の複雑性を高め、エンタープライズの導入スピードを削ぐ結果になれば、「安全だが使えない技術」として敬遠されるシナリオも否定できない。",
+        "context": "【次の観測点】\n・主要フロンティアラボと政府機関の間における暗号・セキュリティ基準を巡る共同ガイドラインや正式合意の有無\n・QwenやOpenClawをはじめとするオープンソース・エージェント基盤における隔離機能のエンタープライズ採用拡大の速度\n・AIアプリビルダー層（Anythingの閉鎖に続く競合プレイヤー）におけるマネタイズと持続可能性の動向"
+      }
+    ]
+  },
+  "raw_articles": [
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.4",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.4",
+      "summary": "2026.12.4\nHighlights\n\nSafer restart recovery in shared chats. If the original requester was not saved and someone else has joined the session, interrupted work no longer resumes with the session owner's access. (#212137) Thanks @joshavant.\nModel permissions apply beyond chat. Talk, transcription, and media generation now respect the caller's model policy, without blocking configured non-chat models simply because the policy has no allowlist. (#212347, #212448, #212532) Thanks @obviyus.\nRestarts ",
+      "published": "2026-12-07 01:23 UTC",
+      "pub_dt": "2026-12-07T01:23:40+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "2028's thirstiest presidential prospect: Ro Khanna",
+      "url": "https://www.axios.com/2026/12/06/ro-khanna-2028-thirstiest-prospect",
+      "summary": "California Rep. Ro Khanna has developed a reputation among some Democrats for being especially \"thirsty\" — extremely eager to talk to the media and blatantly obvious about his presidential ambitions.Why it matters: Every politician is a publicity hound. But some party insiders say Khanna is uniquely unapologetic about promoting himself, even by Washington's standards.Driving the news: That line of attack grew this past week when Khanna posted on X an AI-doctored photo of him and his father watch",
+      "published": "2026-12-06 22:30 UTC",
+      "pub_dt": "2026-12-06T22:30:08+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "published": "2026-12-06 21:42 UTC",
+      "pub_dt": "2026-12-06T21:42:49+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "published": "2026-12-06 20:29 UTC",
+      "pub_dt": "2026-12-06T20:29:22+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+      "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+      "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
+      "published": "2026-12-06 20:23 UTC",
+      "pub_dt": "2026-12-06T20:23:06+00:00"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights",
+      "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and launching new infrastructure for AI workloads. By Renato Losio",
+      "published": "2026-12-06 20:07 UTC",
+      "pub_dt": "2026-12-06T20:07:00+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [&#8230;]",
+      "published": "2026-12-06 19:11 UTC",
+      "pub_dt": "2026-12-06T19:11:59+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "published": "2026-12-06 16:32 UTC",
+      "pub_dt": "2026-12-06T16:32:36+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [&#8230;]",
+      "published": "2026-12-06 16:21 UTC",
+      "pub_dt": "2026-12-06T16:21:15+00:00"
+    },
+    {
+      "source": "Qwen GitHub",
+      "title": "Qwen Code Desktop v0.29.5",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.5",
+      "summary": "What's Changed\n\nfix(ci): route legacy transcript renderer fetches through proxy, npm registry mirror, and verified cache by @wenshao in #18678\nfeat(managed-agent): Expose Session Skills in the public API by @doudouOUC in #18674\nci(visuals): route trusted PR captures to the persistent fleet by @wenshao in #18673\nfeat(managed-agent): Store holder requests for pull-held Sessions (P1.2) by @doudouOUC in #18684\nfeat(sdk-java): Let the Hosted Harness client use a supplied HttpClient by @doudouOUC in #",
+      "published": "2026-12-06 15:40 UTC",
+      "pub_dt": "2026-12-06T15:40:03+00:00"
+    },
+    {
+      "source": "Qwen GitHub",
+      "title": "Release v0.29.5",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
+      "summary": "Highlights\n\nSession-scoped JavaScript REPL Tool Mode shares one QuickJS runtime across calls in the same live session. (#18997)\nOpt-in confined Shell profile for Hosted Agent Sessions isolates commands with read-only images, private temp storage, and no networking. (#18155)\nManaged Agent extension packages can declare per-server MCP trust, gated by a fail-closed operator policy; MCP definitions accept description and discoveryTimeoutMs. (#19173, #19178)\nExtension subagents can declare an approva",
+      "published": "2026-12-06 15:14 UTC",
+      "pub_dt": "2026-12-06T15:14:00+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children",
+      "url": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
+      "summary": "Even as online marketplaces remove them from their digital shelves, the chatty plush toys that use artificial intelligence continue to circulate.",
+      "published": "2026-12-06 14:47 UTC",
+      "pub_dt": "2026-12-06T14:47:28+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "Exclusive: The NSA's secret scramble to slow down AI",
+      "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+      "summary": "I spent the week bouncing between D.C. and San Francisco and picked up some very illuminating insight into the encryption firestorm.It's been brewing since summer in private conversations between the Trump administration and the frontier labs. The secret held for months.At least three frontier AI companies — Anthropic, OpenAI and to a lesser extent Google — told the NSA and Center for AI Standards and Innovation they're making way faster-than-expected progress on the complex math that could help",
+      "published": "2026-12-06 14:10 UTC",
+      "pub_dt": "2026-12-06T14:10:36+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
+      "url": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic",
+      "summary": "A chaotic but increasingly familiar pattern is emerging around some of the biggest breakthroughs in artificial intelligence:Rumors circulate about a forthcoming AI announcement with potentially catastrophic security implications.Tech executives and social media users (inadvertently) fan fears about the end of the digital world as we know it.Days later, companies and government officials scramble to quell the panic and explain why the actual discovery isn't nearly as dire as many feared.Why it ma",
+      "published": "2026-12-06 14:00 UTC",
+      "pub_dt": "2026-12-06T14:00:07+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "v2026.12.6-beta.2",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.2",
+      "summary": "OpenClaw v2026.12.6-beta.2",
+      "published": "2026-12-06 12:44 UTC",
+      "pub_dt": "2026-12-06T12:44:27+00:00"
+    }
+  ]
+}
