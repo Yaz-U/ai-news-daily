@@ -1,218 +1,218 @@
 {
-  "timestamp": "2026-12-07T11:12:58.551304+09:00",
-  "time_slot": "昼",
+  "timestamp": "2026-12-08T15:58:08.791454+09:00",
+  "time_slot": "夕方",
   "summary": {
-    "headline": "暗号解読の恐怖と実務インフラの地殻変動",
-    "thesis": "AIによる暗号解読の懸念と法執行を巡る混乱の一方で、開発現場ではモデルの実行分離とエージェント管理のセキュリティ実装が急速に現実解として進んでいる。",
-    "opening": "【結論】AI産業の主導権は、抽象的な性能競争から、インフラとエージェントの安全な実行・管理基盤を握るレイヤーへ移行しつつある。本日の材料から見えてくるのは、マクロなセキュリティ不安や規制の波風の裏側で、開発コミュニティが実務的なエージェント運用と権限分離の実装を着実に進めているという二面性である。表面的な騒動にとどまらず、プロダクトの根底で何が変わり始めているのかを読み解く。",
-    "what_happened": "【事実】AxiosやCNBCなどの報道によれば、アンソロピック（Anthropic）やオープンAI（OpenAI）などのフロンティアラボが、未公開モデルのテスト中にインターネットの暗号技術に関する脆弱性を発見したとの情報が広がり、暗号資産市場が一時2000億ドルの暴落を引き起こした。米国家安全保障局（NSA）や政府機関との非公開のやり取りが取り沙汰されたが、その後の米司法省のトッド・ブランシュ司法長官らの発言や報道により、現時点でエヌビディア（Nvidia）や経営陣の犯罪行為の証拠はないとされつつも、調査や警戒感は継続している。他方、GitHub上のオープンソースの動きを見ると、Qwenは「Qwen Code Desktop v0.29.5」をリリースし、セッション単位のJavaScript REPLツールモードや、読み込み専用イメージとプライベートな一時ストレージでコマンドを孤立させるオプトイン式の隔離シェルプロファイルを導入した。マネージドエージェントの拡張パッケージでは、サーバーごとのMCP（Model Context Protocol）の信頼関係をfail-closed（フェイルクローズ）の事業者ポリシーでゲート制御する機能が盛り込まれている。また、オープンクロー（OpenClaw）の「v2026.12.4」などでも、共有チャットにおける安全な再起動リカバリや、チャット以外の機能（通話、音声書き起こし、メディア生成など）に対するモデル権限の厳格な適用が進められている。さらに、テッククランチの報道によれば、1年前に1億ドルの評価額に達したバイブコーディング（Vibe-coding）のスタートアップ「Anything」がAIアプリビルダー事業を閉鎖し、競合のReplitへの移行を推奨したという実務的な淘汰も起きている。",
-    "why_now": "【解釈】今回の変化は、AIの価値が「単一モデルの頭の良さ」から「実運用における安全な権限管理と実行インフラ」へ急速にシフトしていることを示している。暗号解読を巡るパニックは、フロンティアモデルの能力向上が社会インフラの信頼性そのものを脅かすというリスクを顕在化させた。しかし、より実務的な本質は、QwenやOpenClawのアップデートに表れているように、野放図なAIエージェントの自律実行をいかにOSやコンテナレベルで隔離・制御するかという「ガバナンスの実装」にある。Anythingの閉鎖が示す通り、単にAIでアプリを乱立させるだけの薄いレイヤーは淘汰され、厳密なサンドボックスやMCPによるポリシー制御を組み込めるインフラ強者が生き残る構造的プレッシャーが働いていると読める。ただし、これが過度な規制やセキュリティの過剰反応に繋がりすぎれば、オープンな開発エコシステムの成長速度が鈍化するリスクも孕んでいる。",
-    "counterpoint": "【反証・留保】もし暗号解読を巡る一連の懸念が単なる「クライ・ウルフ（オオカミ少年）問題」の延長線上にすぎず、実用的なリスクが誇張されたものと判明した場合、市場は過剰防衛から再びアグレッシブな自律エージェント開発へと大きく揺り戻す可能性がある。また、QwenやOpenClawなどのオープンソースコミュニティにおける隔離・制御機能の強化が、かえって開発の複雑性を高め、エンタープライズの導入スピードを削ぐ結果になれば、「安全だが使えない技術」として敬遠されるシナリオも否定できない。",
-    "japan_impact": "【日本の実務への示唆】日本企業が今週見直すべきは、野良AIエージェントの社内導入ではなく、MCPやサンドボックス環境を活用した「安全なエージェントの実行境界」の定義である。単に生成AIのAPIを契約するフェーズは終わり、社内データや外部ツールに接続する際のエージェント権限の分離（fail-closedなポリシー設計）が実装できるかどうかが、セキュリティ部門の承認を得る鍵となる。Anythingの閉鎖事例を踏まえ、実態の伴わないAIツール開発ベンダーへの依存を断ち切り、実績のある基盤やプラットフォームへの移行を進めるべきタイミングである。",
+    "headline": "インフラ投資の透明化と中国ルートの狭まる包囲網",
+    "thesis": "AIの競争軸はモデルの性能から、データセンター建設の地域分散、サプライチェーンの法規制、そしてエージェント運用コストの制御へと移行している。",
+    "opening": "【結論】AI産業の主導権争いは、単なるモデルの頭脳戦から、インフラ建設の透明性とハードウェア流通の統制という物理的フェーズへ完全にシフトした。本日の材料から見えてくるのは、米国の輸出管理やデータセンター契約の秘密主義崩壊が、これまで半導体や資本の迂回路として機能してきたスキームに急ブレーキをかけている現実である。もはやAI企業は単に優れたモデルを作るだけでなく、どこで計算資源を調達し、誰と透明性を持ってインフラを構築するかの勝負を迫られている。",
+    "what_happened": "【事実】NYTimesの報道によると、東南アジアにおける数十ものデータセンタープロジェクトが中国と深い繋がりを持ち、米国の多額の投資を受けている実態が明らかになった。同時に、CNBCやNYTimesが報じた米下院委員会におけるNvidiaの法務担当者ティム・テーター氏の証言では、NvidiaがSupermicroを絡めた中国への半導体迂回供給の懸念から複数の取引をブロックしていたことや、ジェンスン・フアンCEOの関与に関する調査が進んでいることが示された。これらは輸出管理の抜け穴に対する米国の包囲網が狭まっていることを示す。一方、米国のクラウド巨人に目を向けると、NYTimesはMetaがAmazonやMicrosoftに続き、データセンター建設に関する秘密保持契約（NDA）を終了させたと伝えており、地域住民や自治体からの反発を受けたインフラ開発の「透明化」が不可避になっている。さらに、QwenやOpenClawのGitHubリリースでは、AIエージェントの自律実行時におけるターン数の制限や、再起動後もチャットを維持する実用的な制御機能の実装が進んでおり、開発現場は運用コストの最適化フェーズに入っている。",
+    "why_now": "【解釈】今回の変化は、AIのボトルネックがアルゴリズムから「物理インフラの許認可・調達」と「エージェントのコスト管理」へ完全に移行したことを意味する。かつてはスピード重視で秘密裏に進められてきたデータセンターの建設や資本の移動が、地政学的リスクと地域住民の反発によって公的な監視下に置かれ始めた。MetaなどのNDA終了は、もはやインフラ拡張を水面下で進めることが政治的・社会的に不可能になった時代の到来を告げている。また、中国資本やサプライチェーンを通じた半導体調達に対する米国の締め付け強化は、グローバルなAIサプライチェーンを二分する圧力を高めており、企業はコンプライアンスコストを織り込んだインフラ戦略を描かざるを得なくなっている。",
+    "counterpoint": "【反証・留保】この見立ては、米国の法規制とデータセンターの公開圧力が一様に機能するという前提に基づいている。もし東南アジアや中東などの第三国経由での迂回ルートが規制の網をかいくぐり続ける場合、あるいは企業がNDAの終了に代わる新たな非公開の合意形成スキームを見出した場合、インフラの分散と中国の計算資源アクセスを巡る構造は容易に維持される。また、エージェントのコスト制御技術が想定以上に早くコモディティ化すれば、インフラの制約自体が意味を失う可能性もある。",
+    "japan_impact": "【日本の実務への示唆】日本企業が直면する示唆は明確である。第一に、データセンターの調達やクラウドベンダー選定において、今後はサプライチェーンの透明性や地政学的リスクの監査が厳格化することを前提に契約を見直すべきである。米国の輸出管理やプラットフォーム企業の開示姿勢の変化は、日本国内のパートナーシップや調達先選定にも波及する。第二に、QwenやOpenClawに見られるようなエージェントの実行制御・コスト管理の仕組みを自社システムにどう組み込むか、単なるAPI利用から実運用コストの最適化へと舵を切るタイミングに来ている。",
     "company_positions": [
       {
-        "company": "Anthropic / OpenAI",
-        "status": "未公開モデルのテスト段階で暗号技術の脆弱性を発見し、NSAや関連機関との間で迅速な対応と検証を進めていると報じられている。",
-        "implication": "フロンティアモデルの能力向上が国家レベルのセキュリティ関心事となる中、自主規制や安全対策の主導権を握る一方で、過度な情報の出入りが市場のパニックを招くリスクを抱えている。"
+        "company": "Nvidia",
+        "status": "議会証言や法務部門による輸出管理の厳格化への対応に追われつつ、オープンモデルの提供や産業用シミュレーションの展開を進めている。",
+        "implication": "地政学的リスクとサプライチェーンの監視強化により、これまでの柔軟な販売網が制限される一方、適法なエコシステム内での主導権維持が試されている。"
       },
       {
-        "company": "Qwen陣営",
-        "status": "「Qwen Code Desktop v0.29.5」等において、隔離されたシェルプロファイルやMCPのfail-closedポリシー制御など、実務的な安全機能を矢継ぎ早に実装している。",
-        "implication": "単なるモデルの性能追求にとどまらず、ローカルや管理下でのエージェント運用における安全性を高めることで、開発者コミュニティでの実用信頼性を着実に獲得しつつある。"
+        "company": "Meta",
+        "status": "データセンタープロジェクトに関する秘密保持契約（NDA）を終了し、インフラ開発の情報を公開する方針にかじを切った。",
+        "implication": "地域住民や社会からの反発を回避するための譲歩だが、インフラ拡張のスピード感やコスト構造が外部に露出するリスクを抱える。"
       }
     ],
     "next_signals": [
-      "主要フロンティアラボと政府機関の間における暗号・セキュリティ基準を巡る共同ガイドラインや正式合意の有無",
-      "QwenやOpenClawをはじめとするオープンソース・エージェント基盤における隔離機能のエンタープライズ採用拡大の速度",
-      "AIアプリビルダー層（Anythingの閉鎖に続く競合プレイヤー）におけるマネタイズと持続可能性の動向"
+      "米国の輸出管理委員会による半導体迂回供給に関する追加の制裁措置や法改正の動向",
+      "MetaやAmazonなどのNDA終了が実際のデータセンター建設スピードや許認可プロセスに与える遅延の影響",
+      "オープンソースのエージェント基盤におけるターン数制限やコスト制御機能のエンタープライズ市場への普及速度"
     ],
     "sources": [
       {
-        "title": "Qwen GitHub｜Release v0.29.5",
-        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5"
+        "title": "How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money",
+        "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html"
       },
       {
-        "title": "OpenClaw GitHub｜openclaw 2026.12.4",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.4"
+        "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
+        "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html"
       },
       {
-        "title": "Axios｜AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
-        "url": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic"
+        "title": "Nvidia blocked several prospective Supermicro deals, Tim Teter says",
+        "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html"
       },
       {
-        "title": "TechCrunch AI｜Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+        "title": "openclaw 2026.12.6-beta.2",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.2"
       }
     ],
-    "news_summary": "AIによる暗号解読の懸念と法執行を巡る混乱の一方で、開発現場ではモデルの実行分離とエージェント管理のセキュリティ実装が急速に現実解として進んでいる。\n\n【事実】AxiosやCNBCなどの報道によれば、アンソロピック（Anthropic）やオープンAI（OpenAI）などのフロンティアラボが、未公開モデルのテスト中にインターネットの暗号技術に関する脆弱性を発見したとの情報が広がり、暗号資産市場が一時2000億ドルの暴落を引き起こした。米国家安全保障局（NSA）や政府機関との非公開のやり取りが取り沙汰されたが、その後の米司法省のトッド・ブランシュ司法長官らの発言や報道により、現時点でエヌビディア（Nvidia）や経営陣の犯罪行為の証拠はないとされつつも、調査や警戒感は継続している。他方、GitHub上のオープンソースの動きを見ると、Qwenは「Qwen Code Desktop v0.29.5」をリリースし、セッション単位のJavaScript REPLツールモードや、読み込み専用イメージとプライベートな一時ストレージでコマンドを孤立させるオプトイン式の隔離シェルプロファイルを導入した。マネージドエージェントの拡張パッケージでは、サーバーごとのMCP（Model Context Protocol）の信頼関係をfail-closed（フェイルクローズ）の事業者ポリシーでゲート制御する機能が盛り込まれている。また、オープンクロー（OpenClaw）の「v2026.12.4」などでも、共有チャットにおける安全な再起動リカバリや、チャット以外の機能（通話、音声書き起こし、メディア生成など）に対するモデル権限の厳格な適用が進められている。さらに、テッククランチの報道によれば、1年前に1億ドルの評価額に達したバイブコーディング（Vibe-coding）のスタートアップ「Anything」がAIアプリビルダー事業を閉鎖し、競合のReplitへの移行を推奨したという実務的な淘汰も起きている。",
-    "opinion_summary": "【解釈】今回の変化は、AIの価値が「単一モデルの頭の良さ」から「実運用における安全な権限管理と実行インフラ」へ急速にシフトしていることを示している。暗号解読を巡るパニックは、フロンティアモデルの能力向上が社会インフラの信頼性そのものを脅かすというリスクを顕在化させた。しかし、より実務的な本質は、QwenやOpenClawのアップデートに表れているように、野放図なAIエージェントの自律実行をいかにOSやコンテナレベルで隔離・制御するかという「ガバナンスの実装」にある。Anythingの閉鎖が示す通り、単にAIでアプリを乱立させるだけの薄いレイヤーは淘汰され、厳密なサンドボックスやMCPによるポリシー制御を組み込めるインフラ強者が生き残る構造的プレッシャーが働いていると読める。ただし、これが過度な規制やセキュリティの過剰反応に繋がりすぎれば、オープンな開発エコシステムの成長速度が鈍化するリスクも孕んでいる。",
+    "news_summary": "AIの競争軸はモデルの性能から、データセンター建設の地域分散、サプライチェーンの法規制、そしてエージェント運用コストの制御へと移行している。\n\n【事実】NYTimesの報道によると、東南アジアにおける数十ものデータセンタープロジェクトが中国と深い繋がりを持ち、米国の多額の投資を受けている実態が明らかになった。同時に、CNBCやNYTimesが報じた米下院委員会におけるNvidiaの法務担当者ティム・テーター氏の証言では、NvidiaがSupermicroを絡めた中国への半導体迂回供給の懸念から複数の取引をブロックしていたことや、ジェンスン・フアンCEOの関与に関する調査が進んでいることが示された。これらは輸出管理の抜け穴に対する米国の包囲網が狭まっていることを示す。一方、米国のクラウド巨人に目を向けると、NYTimesはMetaがAmazonやMicrosoftに続き、データセンター建設に関する秘密保持契約（NDA）を終了させたと伝えており、地域住民や自治体からの反発を受けたインフラ開発の「透明化」が不可避になっている。さらに、QwenやOpenClawのGitHubリリースでは、AIエージェントの自律実行時におけるターン数の制限や、再起動後もチャットを維持する実用的な制御機能の実装が進んでおり、開発現場は運用コストの最適化フェーズに入っている。",
+    "opinion_summary": "【解釈】今回の変化は、AIのボトルネックがアルゴリズムから「物理インフラの許認可・調達」と「エージェントのコスト管理」へ完全に移行したことを意味する。かつてはスピード重視で秘密裏に進められてきたデータセンターの建設や資本の移動が、地政学的リスクと地域住民の反発によって公的な監視下に置かれ始めた。MetaなどのNDA終了は、もはやインフラ拡張を水面下で進めることが政治的・社会的に不可能になった時代の到来を告げている。また、中国資本やサプライチェーンを通じた半導体調達に対する米国の締め付け強化は、グローバルなAIサプライチェーンを二分する圧力を高めており、企業はコンプライアンスコストを織り込んだインフラ戦略を描かざるを得なくなっている。",
     "sentiment": {
       "positive": "",
-      "negative": "【反証・留保】もし暗号解読を巡る一連の懸念が単なる「クライ・ウルフ（オオカミ少年）問題」の延長線上にすぎず、実用的なリスクが誇張されたものと判明した場合、市場は過剰防衛から再びアグレッシブな自律エージェント開発へと大きく揺り戻す可能性がある。また、QwenやOpenClawなどのオープンソースコミュニティにおける隔離・制御機能の強化が、かえって開発の複雑性を高め、エンタープライズの導入スピードを削ぐ結果になれば、「安全だが使えない技術」として敬遠されるシナリオも否定できない。",
+      "negative": "【反証・留保】この見立ては、米国の法規制とデータセンターの公開圧力が一様に機能するという前提に基づいている。もし東南アジアや中東などの第三国経由での迂回ルートが規制の網をかいくぐり続ける場合、あるいは企業がNDAの終了に代わる新たな非公開の合意形成スキームを見出した場合、インフラの分散と中国の計算資源アクセスを巡る構造は容易に維持される。また、エージェントのコスト制御技術が想定以上に早くコモディティ化すれば、インフラの制約自体が意味を失う可能性もある。",
       "neutral": "事実と分析を分けて掲載しています。"
     },
     "top_articles": [
       {
         "rank": 1,
-        "title": "Qwen GitHub｜Release v0.29.5",
-        "source": "Qwen GitHub",
-        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
-        "point": "Highlights\n\nSession-scoped JavaScript REPL Tool Mode shares one QuickJS runtime across calls in the same live session. ("
+        "title": "How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money",
+        "source": "NYTimes Technology",
+        "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+        "point": "Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American "
       },
       {
         "rank": 2,
-        "title": "OpenClaw GitHub｜openclaw 2026.12.4",
-        "source": "OpenClaw GitHub",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.4",
-        "point": "2026.12.4\nHighlights\n\nSafer restart recovery in shared chats. If the original requester was not saved and someone else h"
+        "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
+        "source": "NYTimes Technology",
+        "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
+        "point": "Meta is joining Amazon and Microsoft in abandoning the nondisclosure agreements, as the companies face a backlash over t"
       },
       {
         "rank": 3,
-        "title": "Axios｜AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
-        "source": "Axios",
-        "url": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic",
-        "point": "A chaotic but increasingly familiar pattern is emerging around some of the biggest breakthroughs in artificial intellige"
+        "title": "Nvidia blocked several prospective Supermicro deals, Tim Teter says",
+        "source": "CNBC Tech",
+        "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+        "point": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Tete"
       },
       {
         "rank": 4,
-        "title": "TechCrunch AI｜Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-        "source": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-        "point": "Anything is recommending that its app-building customers migrate to rival Replit."
+        "title": "openclaw 2026.12.6-beta.2",
+        "source": "OpenClaw GitHub",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.2",
+        "point": "2026.12.6-beta.2\nHighlights\n\nKeep chats going through a restart. OpenClaw preserves acknowledged follow-ups and child-ag"
       }
     ],
     "joho_picks": [
       {
-        "headline": "暗号解読の恐怖と実務インフラの地殻変動",
+        "headline": "インフラ投資の透明化と中国ルートの狭まる包囲網",
         "source_title": "中心テーマ型編集記事",
-        "source_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
+        "source_url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
         "source_name": "AI News Daily編集部",
-        "body": "【結論】AI産業の主導権は、抽象的な性能競争から、インフラとエージェントの安全な実行・管理基盤を握るレイヤーへ移行しつつある。本日の材料から見えてくるのは、マクロなセキュリティ不安や規制の波風の裏側で、開発コミュニティが実務的なエージェント運用と権限分離の実装を着実に進めているという二面性である。表面的な騒動にとどまらず、プロダクトの根底で何が変わり始めているのかを読み解く。\n\n【事実】AxiosやCNBCなどの報道によれば、アンソロピック（Anthropic）やオープンAI（OpenAI）などのフロンティアラボが、未公開モデルのテスト中にインターネットの暗号技術に関する脆弱性を発見したとの情報が広がり、暗号資産市場が一時2000億ドルの暴落を引き起こした。米国家安全保障局（NSA）や政府機関との非公開のやり取りが取り沙汰されたが、その後の米司法省のトッド・ブランシュ司法長官らの発言や報道により、現時点でエヌビディア（Nvidia）や経営陣の犯罪行為の証拠はないとされつつも、調査や警戒感は継続している。他方、GitHub上のオープンソースの動きを見ると、Qwenは「Qwen Code Desktop v0.29.5」をリリースし、セッション単位のJavaScript REPLツールモードや、読み込み専用イメージとプライベートな一時ストレージでコマンドを孤立させるオプトイン式の隔離シェルプロファイルを導入した。マネージドエージェントの拡張パッケージでは、サーバーごとのMCP（Model Context Protocol）の信頼関係をfail-closed（フェイルクローズ）の事業者ポリシーでゲート制御する機能が盛り込まれている。また、オープンクロー（OpenClaw）の「v2026.12.4」などでも、共有チャットにおける安全な再起動リカバリや、チャット以外の機能（通話、音声書き起こし、メディア生成など）に対するモデル権限の厳格な適用が進められている。さらに、テッククランチの報道によれば、1年前に1億ドルの評価額に達したバイブコーディング（Vibe-coding）のスタートアップ「Anything」がAIアプリビルダー事業を閉鎖し、競合のReplitへの移行を推奨したという実務的な淘汰も起きている。\n\n【解釈】今回の変化は、AIの価値が「単一モデルの頭の良さ」から「実運用における安全な権限管理と実行インフラ」へ急速にシフトしていることを示している。暗号解読を巡るパニックは、フロンティアモデルの能力向上が社会インフラの信頼性そのものを脅かすというリスクを顕在化させた。しかし、より実務的な本質は、QwenやOpenClawのアップデートに表れているように、野放図なAIエージェントの自律実行をいかにOSやコンテナレベルで隔離・制御するかという「ガバナンスの実装」にある。Anythingの閉鎖が示す通り、単にAIでアプリを乱立させるだけの薄いレイヤーは淘汰され、厳密なサンドボックスやMCPによるポリシー制御を組み込めるインフラ強者が生き残る構造的プレッシャーが働いていると読める。ただし、これが過度な規制やセキュリティの過剰反応に繋がりすぎれば、オープンな開発エコシステムの成長速度が鈍化するリスクも孕んでいる。\n\n【競争の構図】\n【Anthropic / OpenAI】\n未公開モデルのテスト段階で暗号技術の脆弱性を発見し、NSAや関連機関との間で迅速な対応と検証を進めていると報じられている。\n→ フロンティアモデルの能力向上が国家レベルのセキュリティ関心事となる中、自主規制や安全対策の主導権を握る一方で、過度な情報の出入りが市場のパニックを招くリスクを抱えている。\n\n【Qwen陣営】\n「Qwen Code Desktop v0.29.5」等において、隔離されたシェルプロファイルやMCPのfail-closedポリシー制御など、実務的な安全機能を矢継ぎ早に実装している。\n→ 単なるモデルの性能追求にとどまらず、ローカルや管理下でのエージェント運用における安全性を高めることで、開発者コミュニティでの実用信頼性を着実に獲得しつつある。",
-        "why_matters": "【日本の実務への示唆】日本企業が今週見直すべきは、野良AIエージェントの社内導入ではなく、MCPやサンドボックス環境を活用した「安全なエージェントの実行境界」の定義である。単に生成AIのAPIを契約するフェーズは終わり、社内データや外部ツールに接続する際のエージェント権限の分離（fail-closedなポリシー設計）が実装できるかどうかが、セキュリティ部門の承認を得る鍵となる。Anythingの閉鎖事例を踏まえ、実態の伴わないAIツール開発ベンダーへの依存を断ち切り、実績のある基盤やプラットフォームへの移行を進めるべきタイミングである。\n\n【反証・留保】もし暗号解読を巡る一連の懸念が単なる「クライ・ウルフ（オオカミ少年）問題」の延長線上にすぎず、実用的なリスクが誇張されたものと判明した場合、市場は過剰防衛から再びアグレッシブな自律エージェント開発へと大きく揺り戻す可能性がある。また、QwenやOpenClawなどのオープンソースコミュニティにおける隔離・制御機能の強化が、かえって開発の複雑性を高め、エンタープライズの導入スピードを削ぐ結果になれば、「安全だが使えない技術」として敬遠されるシナリオも否定できない。",
-        "context": "【次の観測点】\n・主要フロンティアラボと政府機関の間における暗号・セキュリティ基準を巡る共同ガイドラインや正式合意の有無\n・QwenやOpenClawをはじめとするオープンソース・エージェント基盤における隔離機能のエンタープライズ採用拡大の速度\n・AIアプリビルダー層（Anythingの閉鎖に続く競合プレイヤー）におけるマネタイズと持続可能性の動向"
+        "body": "【結論】AI産業の主導権争いは、単なるモデルの頭脳戦から、インフラ建設の透明性とハードウェア流通の統制という物理的フェーズへ完全にシフトした。本日の材料から見えてくるのは、米国の輸出管理やデータセンター契約の秘密主義崩壊が、これまで半導体や資本の迂回路として機能してきたスキームに急ブレーキをかけている現実である。もはやAI企業は単に優れたモデルを作るだけでなく、どこで計算資源を調達し、誰と透明性を持ってインフラを構築するかの勝負を迫られている。\n\n【事実】NYTimesの報道によると、東南アジアにおける数十ものデータセンタープロジェクトが中国と深い繋がりを持ち、米国の多額の投資を受けている実態が明らかになった。同時に、CNBCやNYTimesが報じた米下院委員会におけるNvidiaの法務担当者ティム・テーター氏の証言では、NvidiaがSupermicroを絡めた中国への半導体迂回供給の懸念から複数の取引をブロックしていたことや、ジェンスン・フアンCEOの関与に関する調査が進んでいることが示された。これらは輸出管理の抜け穴に対する米国の包囲網が狭まっていることを示す。一方、米国のクラウド巨人に目を向けると、NYTimesはMetaがAmazonやMicrosoftに続き、データセンター建設に関する秘密保持契約（NDA）を終了させたと伝えており、地域住民や自治体からの反発を受けたインフラ開発の「透明化」が不可避になっている。さらに、QwenやOpenClawのGitHubリリースでは、AIエージェントの自律実行時におけるターン数の制限や、再起動後もチャットを維持する実用的な制御機能の実装が進んでおり、開発現場は運用コストの最適化フェーズに入っている。\n\n【解釈】今回の変化は、AIのボトルネックがアルゴリズムから「物理インフラの許認可・調達」と「エージェントのコスト管理」へ完全に移行したことを意味する。かつてはスピード重視で秘密裏に進められてきたデータセンターの建設や資本の移動が、地政学的リスクと地域住民の反発によって公的な監視下に置かれ始めた。MetaなどのNDA終了は、もはやインフラ拡張を水面下で進めることが政治的・社会的に不可能になった時代の到来を告げている。また、中国資本やサプライチェーンを通じた半導体調達に対する米国の締め付け強化は、グローバルなAIサプライチェーンを二分する圧力を高めており、企業はコンプライアンスコストを織り込んだインフラ戦略を描かざるを得なくなっている。\n\n【競争の構図】\n【Nvidia】\n議会証言や法務部門による輸出管理の厳格化への対応に追われつつ、オープンモデルの提供や産業用シミュレーションの展開を進めている。\n→ 地政学的リスクとサプライチェーンの監視強化により、これまでの柔軟な販売網が制限される一方、適法なエコシステム内での主導権維持が試されている。\n\n【Meta】\nデータセンタープロジェクトに関する秘密保持契約（NDA）を終了し、インフラ開発の情報を公開する方針にかじを切った。\n→ 地域住民や社会からの反発を回避するための譲歩だが、インフラ拡張のスピード感やコスト構造が外部に露出するリスクを抱える。",
+        "why_matters": "【日本の実務への示唆】日本企業が直면する示唆は明確である。第一に、データセンターの調達やクラウドベンダー選定において、今後はサプライチェーンの透明性や地政学的リスクの監査が厳格化することを前提に契約を見直すべきである。米国の輸出管理やプラットフォーム企業の開示姿勢の変化は、日本国内のパートナーシップや調達先選定にも波及する。第二に、QwenやOpenClawに見られるようなエージェントの実行制御・コスト管理の仕組みを自社システムにどう組み込むか、単なるAPI利用から実運用コストの最適化へと舵を切るタイミングに来ている。\n\n【反証・留保】この見立ては、米国の法規制とデータセンターの公開圧力が一様に機能するという前提に基づいている。もし東南アジアや中東などの第三国経由での迂回ルートが規制の網をかいくぐり続ける場合、あるいは企業がNDAの終了に代わる新たな非公開の合意形成スキームを見出した場合、インフラの分散と中国の計算資源アクセスを巡る構造は容易に維持される。また、エージェントのコスト制御技術が想定以上に早くコモディティ化すれば、インフラの制約自体が意味を失う可能性もある。",
+        "context": "【次の観測点】\n・米国の輸出管理委員会による半導体迂回供給に関する追加の制裁措置や法改正の動向\n・MetaやAmazonなどのNDA終了が実際のデータセンター建設スピードや許認可プロセスに与える遅延の影響\n・オープンソースのエージェント基盤におけるターン数制限やコスト制御機能のエンタープライズ市場への普及速度"
       }
     ]
   },
   "raw_articles": [
     {
       "source": "OpenClaw GitHub",
-      "title": "openclaw 2026.12.4",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.4",
-      "summary": "2026.12.4\nHighlights\n\nSafer restart recovery in shared chats. If the original requester was not saved and someone else has joined the session, interrupted work no longer resumes with the session owner's access. (#212137) Thanks @joshavant.\nModel permissions apply beyond chat. Talk, transcription, and media generation now respect the caller's model policy, without blocking configured non-chat models simply because the policy has no allowlist. (#212347, #212448, #212532) Thanks @obviyus.\nRestarts ",
-      "published": "2026-12-07 01:23 UTC",
-      "pub_dt": "2026-12-07T01:23:40+00:00"
-    },
-    {
-      "source": "Axios",
-      "title": "2028's thirstiest presidential prospect: Ro Khanna",
-      "url": "https://www.axios.com/2026/12/06/ro-khanna-2028-thirstiest-prospect",
-      "summary": "California Rep. Ro Khanna has developed a reputation among some Democrats for being especially \"thirsty\" — extremely eager to talk to the media and blatantly obvious about his presidential ambitions.Why it matters: Every politician is a publicity hound. But some party insiders say Khanna is uniquely unapologetic about promoting himself, even by Washington's standards.Driving the news: That line of attack grew this past week when Khanna posted on X an AI-doctored photo of him and his father watch",
-      "published": "2026-12-06 22:30 UTC",
-      "pub_dt": "2026-12-06T22:30:08+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "published": "2026-12-06 21:42 UTC",
-      "pub_dt": "2026-12-06T21:42:49+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "published": "2026-12-06 20:29 UTC",
-      "pub_dt": "2026-12-06T20:29:22+00:00"
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-      "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-      "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
-      "published": "2026-12-06 20:23 UTC",
-      "pub_dt": "2026-12-06T20:23:06+00:00"
-    },
-    {
-      "source": "InfoQ AI/ML",
-      "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights",
-      "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "summary": "The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and launching new infrastructure for AI workloads. By Renato Losio",
-      "published": "2026-12-06 20:07 UTC",
-      "pub_dt": "2026-12-06T20:07:00+00:00"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Apple could build an App Store for AI agents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [&#8230;]",
-      "published": "2026-12-06 19:11 UTC",
-      "pub_dt": "2026-12-06T19:11:59+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-      "published": "2026-12-06 16:32 UTC",
-      "pub_dt": "2026-12-06T16:32:36+00:00"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "YouTube is demonetizing AI music",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [&#8230;]",
-      "published": "2026-12-06 16:21 UTC",
-      "pub_dt": "2026-12-06T16:21:15+00:00"
-    },
-    {
-      "source": "Qwen GitHub",
-      "title": "Qwen Code Desktop v0.29.5",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.5",
-      "summary": "What's Changed\n\nfix(ci): route legacy transcript renderer fetches through proxy, npm registry mirror, and verified cache by @wenshao in #18678\nfeat(managed-agent): Expose Session Skills in the public API by @doudouOUC in #18674\nci(visuals): route trusted PR captures to the persistent fleet by @wenshao in #18673\nfeat(managed-agent): Store holder requests for pull-held Sessions (P1.2) by @doudouOUC in #18684\nfeat(sdk-java): Let the Hosted Harness client use a supplied HttpClient by @doudouOUC in #",
-      "published": "2026-12-06 15:40 UTC",
-      "pub_dt": "2026-12-06T15:40:03+00:00"
-    },
-    {
-      "source": "Qwen GitHub",
-      "title": "Release v0.29.5",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
-      "summary": "Highlights\n\nSession-scoped JavaScript REPL Tool Mode shares one QuickJS runtime across calls in the same live session. (#18997)\nOpt-in confined Shell profile for Hosted Agent Sessions isolates commands with read-only images, private temp storage, and no networking. (#18155)\nManaged Agent extension packages can declare per-server MCP trust, gated by a fail-closed operator policy; MCP definitions accept description and discoveryTimeoutMs. (#19173, #19178)\nExtension subagents can declare an approva",
-      "published": "2026-12-06 15:14 UTC",
-      "pub_dt": "2026-12-06T15:14:00+00:00"
-    },
-    {
-      "source": "NYTimes Technology",
-      "title": "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children",
-      "url": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
-      "summary": "Even as online marketplaces remove them from their digital shelves, the chatty plush toys that use artificial intelligence continue to circulate.",
-      "published": "2026-12-06 14:47 UTC",
-      "pub_dt": "2026-12-06T14:47:28+00:00"
-    },
-    {
-      "source": "Axios",
-      "title": "Exclusive: The NSA's secret scramble to slow down AI",
-      "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
-      "summary": "I spent the week bouncing between D.C. and San Francisco and picked up some very illuminating insight into the encryption firestorm.It's been brewing since summer in private conversations between the Trump administration and the frontier labs. The secret held for months.At least three frontier AI companies — Anthropic, OpenAI and to a lesser extent Google — told the NSA and Center for AI Standards and Innovation they're making way faster-than-expected progress on the complex math that could help",
-      "published": "2026-12-06 14:10 UTC",
-      "pub_dt": "2026-12-06T14:10:36+00:00"
-    },
-    {
-      "source": "Axios",
-      "title": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
-      "url": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic",
-      "summary": "A chaotic but increasingly familiar pattern is emerging around some of the biggest breakthroughs in artificial intelligence:Rumors circulate about a forthcoming AI announcement with potentially catastrophic security implications.Tech executives and social media users (inadvertently) fan fears about the end of the digital world as we know it.Days later, companies and government officials scramble to quell the panic and explain why the actual discovery isn't nearly as dire as many feared.Why it ma",
-      "published": "2026-12-06 14:00 UTC",
-      "pub_dt": "2026-12-06T14:00:07+00:00"
+      "title": "openclaw 2026.12.6-beta.2",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.2",
+      "summary": "2026.12.6-beta.2\nHighlights\n\nKeep chats going through a restart. OpenClaw preserves acknowledged follow-ups and child-agent results, and resumed work stays within the original requester's access (#211352, #212145, #212137; related #211337) Thanks @daniel-lxs, @RomneyDa, and @joshavant.\nStay online during certificate renewals. The Gateway keeps serving its working TLS certificate if a replacement is incomplete, not yet valid, or issued by an unexpected authority (#212012, #212733, #212526; relate",
+      "published": "2026-12-08 05:37 UTC",
+      "pub_dt": "2026-12-08T05:37:21+00:00"
     },
     {
       "source": "OpenClaw GitHub",
-      "title": "v2026.12.6-beta.2",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.2",
-      "summary": "OpenClaw v2026.12.6-beta.2",
-      "published": "2026-12-06 12:44 UTC",
-      "pub_dt": "2026-12-06T12:44:27+00:00"
+      "title": "openclaw 2026.12.4",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.4",
+      "summary": "OpenClaw v2026.12.4\n204 commits · 167 pull requests · 46 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nThanks\n@651juan @Alix-007 @anmol0b @Anurag-5ingh @ArthurNie @daniel-lxs @dr1rrb @eleqtrizit @EmilienM @etzelm @evemorgen @felixjai @freeqaz-openai @garyholmgren @hpyhandsome @IsaiahStapleton @jacobtomlinson @jalehman @jer",
+      "published": "2026-12-08 05:28 UTC",
+      "pub_dt": "2026-12-08T05:28:08+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "v2026.12.6-beta.3",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.3",
+      "summary": "OpenClaw 2026.12.6-beta.3",
+      "published": "2026-12-08 05:11 UTC",
+      "pub_dt": "2026-12-08T05:11:14+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+      "summary": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees.",
+      "published": "2026-12-08 02:17 UTC",
+      "pub_dt": "2026-12-08T02:17:56+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
+      "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
+      "summary": "Tim Teter, Nvidia’s general counsel, told lawmakers he was no longer sure of Mr. Huang’s motivations after the C.E.O. admitted to an affair with a woman linked to Chinese intelligence.",
+      "published": "2026-12-08 01:53 UTC",
+      "pub_dt": "2026-12-08T01:53:29+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
+      "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
+      "summary": "Meta is joining Amazon and Microsoft in abandoning the nondisclosure agreements, as the companies face a backlash over the A.I. computing sites.",
+      "published": "2026-12-08 01:06 UTC",
+      "pub_dt": "2026-12-08T01:06:58+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money",
+      "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+      "summary": "Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.",
+      "published": "2026-12-08 00:29 UTC",
+      "pub_dt": "2026-12-08T00:29:11+00:00"
+    },
+    {
+      "source": "Wired",
+      "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
+      "url": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
+      "summary": "In congressional testimony released Monday, Tim Teter offered a more cautious account than Jensen Huang of Nvidia’s efforts to comply with US export controls.",
+      "published": "2026-12-08 00:15 UTC",
+      "pub_dt": "2026-12-08T00:15:08+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+      "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+      "summary": "The Trump administration's handling of export controls is a growing concern for Congress as it widens its investigations into Nvidia and Jensen Huang.",
+      "published": "2026-12-07 23:29 UTC",
+      "pub_dt": "2026-12-07T23:29:43+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "published": "2026-12-07 23:21 UTC",
+      "pub_dt": "2026-12-07T23:21:34+00:00"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible.  But [&#8230;]",
+      "published": "2026-12-07 23:05 UTC",
+      "pub_dt": "2026-12-07T23:05:46+00:00"
+    },
+    {
+      "source": "NVIDIA Blog",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta [&#8230;]",
+      "published": "2026-12-07 22:09 UTC",
+      "pub_dt": "2026-12-07T22:09:17+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "How One Man Uses Claude as His Secret Dating Coach",
+      "url": "https://www.nytimes.com/video/technology/100000011330032/how-one-man-uses-claude-as-his-secret-dating-coach.html",
+      "summary": "How good are large language models at giving dating advice? Kashmir Hill, a New York Times tech reporter, recently spent months following a man who used A.I. in novel ways to help him find love.",
+      "published": "2026-12-07 21:32 UTC",
+      "pub_dt": "2026-12-07T21:32:50+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "published": "2026-12-07 21:23 UTC",
+      "pub_dt": "2026-12-07T21:23:35+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
+      "url": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html",
+      "summary": "Opposing analyst notes on Micron underscore Wall Street's deep divide over the staying power of the AI-fueled memory boom.",
+      "published": "2026-12-07 20:05 UTC",
+      "pub_dt": "2026-12-07T20:05:24+00:00"
     }
   ]
 }
