@@ -1,223 +1,278 @@
 {
-  "timestamp": "2026-12-10T18:10:07.521533+09:00",
+  "timestamp": "2026-12-11T19:45:52.254177+09:00",
   "time_slot": "夜",
   "summary": {
-    "headline": "基盤モデルから開発エージェントへの主導権の移行",
-    "thesis": "AI競争の主軸は、単体モデルの性能競争から、コーディングエージェントや開発ツールへの組み込みによるエコシステムの囲い込みへと移行しつつある。",
-    "opening": "【結論】AI競争の主導権は、生モデルの性能を競うフェーズから、自社モデルを開発エージェントや外部ツールに直接接続させる流通レイヤーの争いへと移行し始めた。今日の材料が示すのは、Googleのようなプラットフォーマーがオープンな開発環境やエージェント群に対し、自社プランを直結させる動きを強めている現実だ。もはや「どのモデルが賢いか」ではなく「どのエージェント群がどのモデルを標準搭載するか」が、今後の商用利用の勝敗を分ける。モデルの優位性はコモディティ化し、エージェント層での流通を握る者が価値の多くを回収する構造へシフトしている。",
-    "what_happened": "【事実】Google AI Blogは、Google AI Ultraプランのユーザーが、Amp CodeやOpenClaw、OpenCodeなどの主要なコーディングエージェント上で「Gemini 4」を直接利用できるようになる展開を発表した。これはモデル単体のAPI提供に留まらず、開発者が日常的に使うコーディング環境やツール群（Agent/Coding Agents）の内部に基盤モデルを直接組み込む流通網の構築を示している。同時に、OpenClawのGitHubリリース動向では、人間向けのリリースノートに加え、AIエージェントやツール向けのプレーンなMarkdown形式のチェンジログが並行して提供されており、開発プロセス自体がAIエージェントの読み取りを前提とした形式へ変質していることが示されている。また、TSMCの11月売上高が堅調なAIチップ需要を背景に急増したことがCNBCで報じられており、ハードウェアインフラの強度が依然としてエージェントの拡大を支えている。一方で、Nvidiaが遅れていた四半期財務報告（10-Q）を提出し、内部統制における「重大な弱点」や中国向けチップの規制・密輸を巡るリスクを明記したほか、元Supermicroのセールスディレクターが輸出規定違反の懸念を理由に解雇されたとして同社を提訴するなど、ハードウェアの供給網とガバナンスを巡る緊張が表面化している。",
-    "why_now": "【解釈】この変化が意味するのは、AI産業の収益化の起点が「API呼び出しの回数」から「開発インフラやエージェントの標準インターフェースへの組み込み」へ移動したという事実だ。モデルの推論能力が各社で拮抗し、純粋な性能差だけで顧客を惹きつけることが難しくなるにつれ、プラットフォーマーは開発者が日々利用するコーディングエージェント（OpenClawや各種IDEプラグインなど）のなかに自社モデルを直接常駐させる必要に迫られている。GoogleがAI Ultraを外部エージェント群へ開放した戦略は、まさに開発現場のワークフローという「最終出口」での囲い込みを狙ったものと読める。一方で、NvidiaやSupermicroを取り巻くガバナンスと輸出管理の不確実性は、膨大な計算資源を前提とするこのエージェント経済の土台が、地政学的リスクや内部統制の不備という物理的・法的な制約によって揺らぎ始めていることを示している。エージェント層での流通争いが激化するほど、その下層にあるインフラの信頼性と透明性が問われる構造になっている。",
-    "counterpoint": "【反証・留保】この見立てが過大評価であると判定される条件は、コーディングエージェントにおけるモデルのスイッチングコストが極めて低く留まり、特定のプラットフォーマーへの囲い込みが機能しないケースだ。もしユーザーや開発者が、OpenRouterや多様なモデルをワンクリックで切り替え可能なオープンなアーキテクチャを維持し続けた場合、Googleなどのプラットフォーマーがエージェント層で主導権を握ることはできず、利益は再びミドルウェア層やオープンソースの小規模言語モデル（SLM）側に流れることになる。また、Nvidiaの財務・ガバナンス問題がサプライチェーンの深刻な停滞に発展し、エージェントを動かすための物理的な計算資源調達そのものがボトルネック化した場合も、エージェントエコシステムの拡張シナリオは一旦鈍化することになる。",
-    "japan_impact": "【日本の実務への示唆】日本企業は、自社で「どの基盤モデルを採用するか」という比較検討のフェーズを早急に終え、現場の開発ツールや業務エージェントにAIがどう組み込まれているかを基準に調達を見直すべきだ。単にAPIを契約して内製アプリケーションを作るアプローチは、コーディングエージェントや外部ツール側でモデルがシームレスに差し替えられる現在の潮流の前では陳腐化しやすい。今週検討すべきは、自社の開発部門や情シスが利用するコーディングアシスタントやエージェント基盤が、どのモデルエコシステムと直結しているかの棚卸しである。特に、開発の生産性を左右するツールチェーンの選定においては、特定のモデルベンダーへの過度な依存を避けつつ、主要なエージェント群のアップデートに追随できる柔軟な調達・契約方針への移行が急務となる。",
+    "headline": "米中輸出規制の揺らぎと開発・検証環境の変革",
+    "thesis": "AI競争の軸は、単なるモデル性能の向上から、ハードウェア供給網の政治的リスク管理とエージェント開発基盤の細やかな機能実装へと移行しつつある。",
+    "opening": "【結論】今日の材料から読み取れるのは、生成AIの主導権争いが「どのモデルが賢いか」というフェーズを越え、半導体サプライチェーンの統制と、ローカル・リモート環境を結ぶ自律型エージェントの実装競争へと明確に分岐した点である。米国議会における半導体輸出規制法案の停滞やNVIDIAの公聴会対応は、計算資源の流通ルートに政治的圧力が直接かかる現実を突きつけている。一方で、開発現場ではオープンソースのQwen CodeやOpenClawが次々とアップデートを重ね、実務でのエージェント運用を支える細かなチューニングやモデル連携を深めている。本稿では、この巨視的な政治リスクと微視的な開発ツールの進化が、ビジネスパーソンの判断基準にどう影響するかを読み解く。",
+    "what_happened": "【事実】今回の動向を支える根拠として、NVIDIAの経営体制と規制を巡る動き、オープンソースエージェントの継続的なアップデート、そしてGoogleによる検証機能の拡張が挙げられる。NYTの報道によると、NVIDIAのジェンスン・フアンCEOは報酬を1ドルに引き下げ、中国への不正輸出や安全保障上のリスクに関する新たな調査と公聴会に直面している。CNBCの報道では、NVIDIAやAMDのAIチップの中国向け販売をブロックする輸出規制法案が、米議会の防衛認可法案の混乱の中で停滞していることが示されている。他方、開発ツールの領域では、Qwen Code（v0.29.9など）がリモートSSH Docker制御やマネージドエージェントのバッチ処理、ディスク容量警告などの実務機能を実装した。また、OpenClaw（v2026.12.9系）はAntigravityへのサインインやAnthropic Sonnetモデルの追加、Gatewayのメモリ効率化などを行っている。さらにGoogleは、C2PAのContent Credentials確認に対応したSynthID DetectorのアップデートとVerify AI APIの提供を開始した。これらは、計算資源の物理的・政治的ボトルネックが強まる一方で、開発レイヤーではエージェントの自律稼働と出自証明の仕組みが並行して磨かれていることを示している。",
+    "why_now": "【解釈】今回の変化が意味するのは、AI産業のインフラと流通における「ルールと信頼の再定義」である。NVIDIAを巡る一連の公聴会や輸出規制の混迷は、ハードウェアの調達がもはや単なる市場メカニズムではなく、地政学的リスクの管理そのものであることを示している。チップの密輸防止や法案の停滞は、供給の不確実性を高め、中国発のオープンソースモデルや代替的な推論インフラへの依存・評価を変化させる要因となり得る。同時に、Qwen CodeやOpenClawのアップデート頻度の高さは、開発者が「どのモデルを使うか」以上に「エージェントをどう安定稼働させ、環境とどう同期させるか」という実行レイヤーの課題に直面していることを物語る。GoogleのSynthID Detectorのアップデートも、AI生成コンテンツの真贋や検証APIの整備が急務になっている背景の表れである。つまり、計算資源の統制と、実務でのエージェント運用・検証という二つの圧力が同時に高まっている点が、今の時期の最大の特徴と言える。",
+    "counterpoint": "【反証・留保】この見立てを過大評価しないためには、政治的摩擦やオープンソースの小規模なアップデートが、実際の企業向け商談や巨額のインフラ投資にどれほどの即時的インパクトを持つかを見極める必要がある。もし米国の輸出規制法案が最終的に妥協または成立せず、従来通りのサプライチェーンが維持された場合、ハードウェア調達を巡る緊張感は後退し、再び単一の巨大モデルの性能競争へと市場の関心が戻る可能性が高い。また、OpenClawやQwen Codeの機能追加も、個別のオープンソースプロジェクトの改善に過ぎず、エンタープライズ領域における標準プラットフォームとしての地位を確立したわけではない。したがって、これらの動きが全体の競争構造を根本から変えたと断定するには、大手クラウド事業者や主要プレイヤーの商用契約に与える影響を慎重に観察する必要がある。",
+    "japan_impact": "【日本の実務への示唆】日本企業が今週見直すべきは、AI導入における「調達の単一依存リスク」と「エージェント開発・検証のガバナンス」である。第一に、NVIDIAを中心とするハードウェア供給の政治的リスクや規制の揺らぎを考慮し、特定のチップやクラウドベンダーに依存しない代替的な推論ルートやオープンソースモデルの活用可能性を評価しておく必要がある。第二に、現場で自律型エージェントやコード生成ツールを導入する際、Qwen CodeやOpenClawに見られるような細かな権限管理、セッション維持、ディスク容量監視といった運用実務の要件をあらかじめ調達基準に組み込むべきである。さらに、GoogleのSynthID Detectorのようなコンテンツ検証ツールの登場を踏まえ、社内で生成されるAI出力のトレーサビリティや著作権・信頼性の担保ルールを整理するタイミングに来ている。",
     "company_positions": [
       {
+        "company": "NVIDIA",
+        "status": "ジェンスン・フアンCEOが報酬引き下げと公聴会対応を行い、中国向け不正輸出を防ぐための新たなセキュリティ対策と事業見直しを進めている。",
+        "implication": "地政学的リスクと規制当局からの監視が直接的な経営・供給上の足枷となっており、チップ流通における主導権が政治的要因に左右されやすくなっている。"
+      },
+      {
         "company": "Google",
-        "status": "「Google AI Ultra」プランをAmp CodeやOpenClawなどのコーディングエージェント群へ直接統合し、Gemini 4の流通経路を開発環境の内部まで拡張している。",
-        "implication": "モデル単体の提供から、開発者の日常的なワークフローのなかに自社モデルを常駐させることで、エコシステムの囲い込みを優位に進めようとしている。"
+        "status": "SynthID DetectorのアップデートによりC2PA Content Credentialsの確認に対応し、Verify AI APIをローンチした。",
+        "implication": "AI生成物の真贋判定と検証インフラの標準化において主導権を握り、コンプライアンスや信頼性が重視される領域での優位性を高めている。"
       },
       {
-        "company": "Nvidia",
-        "status": "遅れていた10-Qの提出により内部統制の重大な弱点を認め、国家安全保障や中国向けチップを巡る規制・調査リスクを改めて開示した。",
-        "implication": "AIインフラの圧倒的な供給者としての地位は揺るがぬ一方、ガバナンスや地政学的リスクの顕在化が、今後の成長スピードに影を落とす弱点となり得る。"
-      },
-      {
-        "company": "Supermicro",
-        "status": "元セールスディレクターからの輸出規定違反に関する解雇訴訟に直面している。",
-        "implication": "ハードウェアの流通網におけるコンプライアンス管理の甘さが露呈しており、ハイパースケーラー向けのサーバー供給や顧客信頼に影響を与えるリスクがある。"
+        "company": "OpenAI",
+        "status": "オーストラリアユーザー向けプライバシー情報の更新や、サンフランシスコの住宅加速基金への最大1億ドルの融資、人権擁護者向けの支援リソース公開を実施した。",
+        "implication": "技術的なアップデートよりも、地域ごとの規制対応、プライバシー、および社会的・地域的投資を通じたブランドとエコシステムの信頼性構築に注力している。"
       }
     ],
     "next_signals": [
-      "主要なコーディングエージェント（OpenClawや各種IDEツール）におけるモデルの排他利用やバンドル契約の有無",
-      "Nvidiaのガバナンス問題や監査法人の評価が、大口顧客のGPU調達スケジュールに与える影響",
-      "オープンソースや小規模言語モデル側が、エージェント層での流通シェアをどこまで維持できるかの動向"
+      "米議会における半導体輸出規制法案および防衛認可法案の採決・成立の行方",
+      "NVIDIAの事業見直しおよびセキュリティ対策に関する追加の公式発表や監査結果",
+      "オープンソースのコード生成・エージェントツール（Qwen CodeやOpenClawなど）におけるエンタープライズ向け機能の拡張度合い"
     ],
     "sources": [
       {
-        "title": "Try your Google AI Ultra plan in eligible coding agents",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+        "title": "OpenAI News｜Additional privacy information for Australian users",
+        "url": "https://openai.com/policies/au-privacy-information"
       },
       {
-        "title": "openclaw 2026.12.7",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.7"
+        "title": "Qwen GitHub｜Qwen Code Desktop v0.29.9",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.9"
       },
       {
-        "title": "Nvidia Outlines New Risks to Its Business in Filing",
+        "title": "Google AI Blog｜New updates to SynthID Detector",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+      },
+      {
+        "title": "OpenAI News｜Investing in San Francisco",
+        "url": "https://openai.com/index/investing-in-san-francisco-housing"
+      },
+      {
+        "title": "OpenAI News｜Honoring human rights defenders",
+        "url": "https://openai.com/index/honoring-human-rights-defenders"
+      },
+      {
+        "title": "OpenClaw GitHub｜openclaw 2026.12.9-beta.1",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.1"
+      },
+      {
+        "title": "OpenClaw GitHub｜openclaw 2026.12.8",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.8"
+      },
+      {
+        "title": "OpenClaw GitHub｜openclaw 2026.12.9-beta.3",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.3"
+      },
+      {
+        "title": "NYTimes Technology｜Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
         "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html"
       },
       {
-        "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
-        "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+        "title": "NYTimes Technology｜Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+        "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html"
+      },
+      {
+        "title": "Qwen GitHub｜Release v0.29.9",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9"
+      },
+      {
+        "title": "NVIDIA Blog｜Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+        "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/"
+      },
+      {
+        "title": "CNBC Tech｜Quantumania: How quantum computers work and why they could threaten digital security",
+        "url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html"
+      },
+      {
+        "title": "CNBC Tech｜Chip export control bills in peril as House fails to advance defense authorization measure",
+        "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+      },
+      {
+        "title": "OpenClaw GitHub｜v2026.12.9",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9"
+      },
+      {
+        "title": "OpenClaw GitHub｜v2026.12.12-beta.1",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.1"
       }
     ],
-    "news_summary": "AI競争の主軸は、単体モデルの性能競争から、コーディングエージェントや開発ツールへの組み込みによるエコシステムの囲い込みへと移行しつつある。\n\n【事実】Google AI Blogは、Google AI Ultraプランのユーザーが、Amp CodeやOpenClaw、OpenCodeなどの主要なコーディングエージェント上で「Gemini 4」を直接利用できるようになる展開を発表した。これはモデル単体のAPI提供に留まらず、開発者が日常的に使うコーディング環境やツール群（Agent/Coding Agents）の内部に基盤モデルを直接組み込む流通網の構築を示している。同時に、OpenClawのGitHubリリース動向では、人間向けのリリースノートに加え、AIエージェントやツール向けのプレーンなMarkdown形式のチェンジログが並行して提供されており、開発プロセス自体がAIエージェントの読み取りを前提とした形式へ変質していることが示されている。また、TSMCの11月売上高が堅調なAIチップ需要を背景に急増したことがCNBCで報じられており、ハードウェアインフラの強度が依然としてエージェントの拡大を支えている。一方で、Nvidiaが遅れていた四半期財務報告（10-Q）を提出し、内部統制における「重大な弱点」や中国向けチップの規制・密輸を巡るリスクを明記したほか、元Supermicroのセールスディレクターが輸出規定違反の懸念を理由に解雇されたとして同社を提訴するなど、ハードウェアの供給網とガバナンスを巡る緊張が表面化している。",
-    "opinion_summary": "【解釈】この変化が意味するのは、AI産業の収益化の起点が「API呼び出しの回数」から「開発インフラやエージェントの標準インターフェースへの組み込み」へ移動したという事実だ。モデルの推論能力が各社で拮抗し、純粋な性能差だけで顧客を惹きつけることが難しくなるにつれ、プラットフォーマーは開発者が日々利用するコーディングエージェント（OpenClawや各種IDEプラグインなど）のなかに自社モデルを直接常駐させる必要に迫られている。GoogleがAI Ultraを外部エージェント群へ開放した戦略は、まさに開発現場のワークフローという「最終出口」での囲い込みを狙ったものと読める。一方で、NvidiaやSupermicroを取り巻くガバナンスと輸出管理の不確実性は、膨大な計算資源を前提とするこのエージェント経済の土台が、地政学的リスクや内部統制の不備という物理的・法的な制約によって揺らぎ始めていることを示している。エージェント層での流通争いが激化するほど、その下層にあるインフラの信頼性と透明性が問われる構造になっている。",
+    "news_summary": "AI競争の軸は、単なるモデル性能の向上から、ハードウェア供給網の政治的リスク管理とエージェント開発基盤の細やかな機能実装へと移行しつつある。\n\n【事実】今回の動向を支える根拠として、NVIDIAの経営体制と規制を巡る動き、オープンソースエージェントの継続的なアップデート、そしてGoogleによる検証機能の拡張が挙げられる。NYTの報道によると、NVIDIAのジェンスン・フアンCEOは報酬を1ドルに引き下げ、中国への不正輸出や安全保障上のリスクに関する新たな調査と公聴会に直面している。CNBCの報道では、NVIDIAやAMDのAIチップの中国向け販売をブロックする輸出規制法案が、米議会の防衛認可法案の混乱の中で停滞していることが示されている。他方、開発ツールの領域では、Qwen Code（v0.29.9など）がリモートSSH Docker制御やマネージドエージェントのバッチ処理、ディスク容量警告などの実務機能を実装した。また、OpenClaw（v2026.12.9系）はAntigravityへのサインインやAnthropic Sonnetモデルの追加、Gatewayのメモリ効率化などを行っている。さらにGoogleは、C2PAのContent Credentials確認に対応したSynthID DetectorのアップデートとVerify AI APIの提供を開始した。これらは、計算資源の物理的・政治的ボトルネックが強まる一方で、開発レイヤーではエージェントの自律稼働と出自証明の仕組みが並行して磨かれていることを示している。",
+    "opinion_summary": "【解釈】今回の変化が意味するのは、AI産業のインフラと流通における「ルールと信頼の再定義」である。NVIDIAを巡る一連の公聴会や輸出規制の混迷は、ハードウェアの調達がもはや単なる市場メカニズムではなく、地政学的リスクの管理そのものであることを示している。チップの密輸防止や法案の停滞は、供給の不確実性を高め、中国発のオープンソースモデルや代替的な推論インフラへの依存・評価を変化させる要因となり得る。同時に、Qwen CodeやOpenClawのアップデート頻度の高さは、開発者が「どのモデルを使うか」以上に「エージェントをどう安定稼働させ、環境とどう同期させるか」という実行レイヤーの課題に直面していることを物語る。GoogleのSynthID Detectorのアップデートも、AI生成コンテンツの真贋や検証APIの整備が急務になっている背景の表れである。つまり、計算資源の統制と、実務でのエージェント運用・検証という二つの圧力が同時に高まっている点が、今の時期の最大の特徴と言える。",
     "sentiment": {
       "positive": "",
-      "negative": "【反証・留保】この見立てが過大評価であると判定される条件は、コーディングエージェントにおけるモデルのスイッチングコストが極めて低く留まり、特定のプラットフォーマーへの囲い込みが機能しないケースだ。もしユーザーや開発者が、OpenRouterや多様なモデルをワンクリックで切り替え可能なオープンなアーキテクチャを維持し続けた場合、Googleなどのプラットフォーマーがエージェント層で主導権を握ることはできず、利益は再びミドルウェア層やオープンソースの小規模言語モデル（SLM）側に流れることになる。また、Nvidiaの財務・ガバナンス問題がサプライチェーンの深刻な停滞に発展し、エージェントを動かすための物理的な計算資源調達そのものがボトルネック化した場合も、エージェントエコシステムの拡張シナリオは一旦鈍化することになる。",
+      "negative": "【反証・留保】この見立てを過大評価しないためには、政治的摩擦やオープンソースの小規模なアップデートが、実際の企業向け商談や巨額のインフラ投資にどれほどの即時的インパクトを持つかを見極める必要がある。もし米国の輸出規制法案が最終的に妥協または成立せず、従来通りのサプライチェーンが維持された場合、ハードウェア調達を巡る緊張感は後退し、再び単一の巨大モデルの性能競争へと市場の関心が戻る可能性が高い。また、OpenClawやQwen Codeの機能追加も、個別のオープンソースプロジェクトの改善に過ぎず、エンタープライズ領域における標準プラットフォームとしての地位を確立したわけではない。したがって、これらの動きが全体の競争構造を根本から変えたと断定するには、大手クラウド事業者や主要プレイヤーの商用契約に与える影響を慎重に観察する必要がある。",
       "neutral": "事実と分析を分けて掲載しています。"
     },
     "top_articles": [
       {
         "rank": 1,
-        "title": "Try your Google AI Ultra plan in eligible coding agents",
-        "source": "Google AI Blog",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-        "point": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participa"
+        "title": "OpenAI News｜Additional privacy information for Australian users",
+        "source": "OpenAI News",
+        "url": "https://openai.com/policies/au-privacy-information",
+        "point": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Austr"
       },
       {
         "rank": 2,
-        "title": "openclaw 2026.12.7",
-        "source": "OpenClaw GitHub",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.7",
-        "point": "OpenClaw v2026.12.7\n209 commits · 178 pull requests · 50 contributors\nChanges included in this release\nThe release notes"
+        "title": "Qwen GitHub｜Qwen Code Desktop v0.29.9",
+        "source": "Qwen GitHub",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.9",
+        "point": "What's Changed\n\nfix(managed-agent): chunk Hosted Hook inputs above 60 KiB within the 8 MiB budget by @doudouOUC in #1939"
       },
       {
         "rank": 3,
-        "title": "Nvidia Outlines New Risks to Its Business in Filing",
-        "source": "NYTimes Technology",
-        "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
-        "point": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additi"
+        "title": "Google AI Blog｜New updates to SynthID Detector",
+        "source": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+        "point": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
       },
       {
         "rank": 4,
-        "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
-        "source": "CNBC Tech",
-        "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
-        "point": "A former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export vi"
+        "title": "OpenAI News｜Investing in San Francisco",
+        "source": "OpenAI News",
+        "url": "https://openai.com/index/investing-in-san-francisco-housing",
+        "point": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing pr"
+      },
+      {
+        "rank": 5,
+        "title": "OpenAI News｜Honoring human rights defenders",
+        "source": "OpenAI News",
+        "url": "https://openai.com/index/honoring-human-rights-defenders",
+        "point": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, ma"
       }
     ],
     "joho_picks": [
       {
-        "headline": "基盤モデルから開発エージェントへの主導権の移行",
+        "headline": "米中輸出規制の揺らぎと開発・検証環境の変革",
         "source_title": "中心テーマ型編集記事",
-        "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+        "source_url": "https://openai.com/policies/au-privacy-information",
         "source_name": "AI News Daily編集部",
-        "body": "【結論】AI競争の主導権は、生モデルの性能を競うフェーズから、自社モデルを開発エージェントや外部ツールに直接接続させる流通レイヤーの争いへと移行し始めた。今日の材料が示すのは、Googleのようなプラットフォーマーがオープンな開発環境やエージェント群に対し、自社プランを直結させる動きを強めている現実だ。もはや「どのモデルが賢いか」ではなく「どのエージェント群がどのモデルを標準搭載するか」が、今後の商用利用の勝敗を分ける。モデルの優位性はコモディティ化し、エージェント層での流通を握る者が価値の多くを回収する構造へシフトしている。\n\n【事実】Google AI Blogは、Google AI Ultraプランのユーザーが、Amp CodeやOpenClaw、OpenCodeなどの主要なコーディングエージェント上で「Gemini 4」を直接利用できるようになる展開を発表した。これはモデル単体のAPI提供に留まらず、開発者が日常的に使うコーディング環境やツール群（Agent/Coding Agents）の内部に基盤モデルを直接組み込む流通網の構築を示している。同時に、OpenClawのGitHubリリース動向では、人間向けのリリースノートに加え、AIエージェントやツール向けのプレーンなMarkdown形式のチェンジログが並行して提供されており、開発プロセス自体がAIエージェントの読み取りを前提とした形式へ変質していることが示されている。また、TSMCの11月売上高が堅調なAIチップ需要を背景に急増したことがCNBCで報じられており、ハードウェアインフラの強度が依然としてエージェントの拡大を支えている。一方で、Nvidiaが遅れていた四半期財務報告（10-Q）を提出し、内部統制における「重大な弱点」や中国向けチップの規制・密輸を巡るリスクを明記したほか、元Supermicroのセールスディレクターが輸出規定違反の懸念を理由に解雇されたとして同社を提訴するなど、ハードウェアの供給網とガバナンスを巡る緊張が表面化している。\n\n【解釈】この変化が意味するのは、AI産業の収益化の起点が「API呼び出しの回数」から「開発インフラやエージェントの標準インターフェースへの組み込み」へ移動したという事実だ。モデルの推論能力が各社で拮抗し、純粋な性能差だけで顧客を惹きつけることが難しくなるにつれ、プラットフォーマーは開発者が日々利用するコーディングエージェント（OpenClawや各種IDEプラグインなど）のなかに自社モデルを直接常駐させる必要に迫られている。GoogleがAI Ultraを外部エージェント群へ開放した戦略は、まさに開発現場のワークフローという「最終出口」での囲い込みを狙ったものと読める。一方で、NvidiaやSupermicroを取り巻くガバナンスと輸出管理の不確実性は、膨大な計算資源を前提とするこのエージェント経済の土台が、地政学的リスクや内部統制の不備という物理的・法的な制約によって揺らぎ始めていることを示している。エージェント層での流通争いが激化するほど、その下層にあるインフラの信頼性と透明性が問われる構造になっている。\n\n【競争の構図】\n【Google】\n「Google AI Ultra」プランをAmp CodeやOpenClawなどのコーディングエージェント群へ直接統合し、Gemini 4の流通経路を開発環境の内部まで拡張している。\n→ モデル単体の提供から、開発者の日常的なワークフローのなかに自社モデルを常駐させることで、エコシステムの囲い込みを優位に進めようとしている。\n\n【Nvidia】\n遅れていた10-Qの提出により内部統制の重大な弱点を認め、国家安全保障や中国向けチップを巡る規制・調査リスクを改めて開示した。\n→ AIインフラの圧倒的な供給者としての地位は揺るがぬ一方、ガバナンスや地政学的リスクの顕在化が、今後の成長スピードに影を落とす弱点となり得る。\n\n【Supermicro】\n元セールスディレクターからの輸出規定違反に関する解雇訴訟に直面している。\n→ ハードウェアの流通網におけるコンプライアンス管理の甘さが露呈しており、ハイパースケーラー向けのサーバー供給や顧客信頼に影響を与えるリスクがある。",
-        "why_matters": "【日本の実務への示唆】日本企業は、自社で「どの基盤モデルを採用するか」という比較検討のフェーズを早急に終え、現場の開発ツールや業務エージェントにAIがどう組み込まれているかを基準に調達を見直すべきだ。単にAPIを契約して内製アプリケーションを作るアプローチは、コーディングエージェントや外部ツール側でモデルがシームレスに差し替えられる現在の潮流の前では陳腐化しやすい。今週検討すべきは、自社の開発部門や情シスが利用するコーディングアシスタントやエージェント基盤が、どのモデルエコシステムと直結しているかの棚卸しである。特に、開発の生産性を左右するツールチェーンの選定においては、特定のモデルベンダーへの過度な依存を避けつつ、主要なエージェント群のアップデートに追随できる柔軟な調達・契約方針への移行が急務となる。\n\n【反証・留保】この見立てが過大評価であると判定される条件は、コーディングエージェントにおけるモデルのスイッチングコストが極めて低く留まり、特定のプラットフォーマーへの囲い込みが機能しないケースだ。もしユーザーや開発者が、OpenRouterや多様なモデルをワンクリックで切り替え可能なオープンなアーキテクチャを維持し続けた場合、Googleなどのプラットフォーマーがエージェント層で主導権を握ることはできず、利益は再びミドルウェア層やオープンソースの小規模言語モデル（SLM）側に流れることになる。また、Nvidiaの財務・ガバナンス問題がサプライチェーンの深刻な停滞に発展し、エージェントを動かすための物理的な計算資源調達そのものがボトルネック化した場合も、エージェントエコシステムの拡張シナリオは一旦鈍化することになる。",
-        "context": "【次の観測点】\n・主要なコーディングエージェント（OpenClawや各種IDEツール）におけるモデルの排他利用やバンドル契約の有無\n・Nvidiaのガバナンス問題や監査法人の評価が、大口顧客のGPU調達スケジュールに与える影響\n・オープンソースや小規模言語モデル側が、エージェント層での流通シェアをどこまで維持できるかの動向"
+        "body": "【結論】今日の材料から読み取れるのは、生成AIの主導権争いが「どのモデルが賢いか」というフェーズを越え、半導体サプライチェーンの統制と、ローカル・リモート環境を結ぶ自律型エージェントの実装競争へと明確に分岐した点である。米国議会における半導体輸出規制法案の停滞やNVIDIAの公聴会対応は、計算資源の流通ルートに政治的圧力が直接かかる現実を突きつけている。一方で、開発現場ではオープンソースのQwen CodeやOpenClawが次々とアップデートを重ね、実務でのエージェント運用を支える細かなチューニングやモデル連携を深めている。本稿では、この巨視的な政治リスクと微視的な開発ツールの進化が、ビジネスパーソンの判断基準にどう影響するかを読み解く。\n\n【事実】今回の動向を支える根拠として、NVIDIAの経営体制と規制を巡る動き、オープンソースエージェントの継続的なアップデート、そしてGoogleによる検証機能の拡張が挙げられる。NYTの報道によると、NVIDIAのジェンスン・フアンCEOは報酬を1ドルに引き下げ、中国への不正輸出や安全保障上のリスクに関する新たな調査と公聴会に直面している。CNBCの報道では、NVIDIAやAMDのAIチップの中国向け販売をブロックする輸出規制法案が、米議会の防衛認可法案の混乱の中で停滞していることが示されている。他方、開発ツールの領域では、Qwen Code（v0.29.9など）がリモートSSH Docker制御やマネージドエージェントのバッチ処理、ディスク容量警告などの実務機能を実装した。また、OpenClaw（v2026.12.9系）はAntigravityへのサインインやAnthropic Sonnetモデルの追加、Gatewayのメモリ効率化などを行っている。さらにGoogleは、C2PAのContent Credentials確認に対応したSynthID DetectorのアップデートとVerify AI APIの提供を開始した。これらは、計算資源の物理的・政治的ボトルネックが強まる一方で、開発レイヤーではエージェントの自律稼働と出自証明の仕組みが並行して磨かれていることを示している。\n\n【解釈】今回の変化が意味するのは、AI産業のインフラと流通における「ルールと信頼の再定義」である。NVIDIAを巡る一連の公聴会や輸出規制の混迷は、ハードウェアの調達がもはや単なる市場メカニズムではなく、地政学的リスクの管理そのものであることを示している。チップの密輸防止や法案の停滞は、供給の不確実性を高め、中国発のオープンソースモデルや代替的な推論インフラへの依存・評価を変化させる要因となり得る。同時に、Qwen CodeやOpenClawのアップデート頻度の高さは、開発者が「どのモデルを使うか」以上に「エージェントをどう安定稼働させ、環境とどう同期させるか」という実行レイヤーの課題に直面していることを物語る。GoogleのSynthID Detectorのアップデートも、AI生成コンテンツの真贋や検証APIの整備が急務になっている背景の表れである。つまり、計算資源の統制と、実務でのエージェント運用・検証という二つの圧力が同時に高まっている点が、今の時期の最大の特徴と言える。\n\n【競争の構図】\n【NVIDIA】\nジェンスン・フアンCEOが報酬引き下げと公聴会対応を行い、中国向け不正輸出を防ぐための新たなセキュリティ対策と事業見直しを進めている。\n→ 地政学的リスクと規制当局からの監視が直接的な経営・供給上の足枷となっており、チップ流通における主導権が政治的要因に左右されやすくなっている。\n\n【Google】\nSynthID DetectorのアップデートによりC2PA Content Credentialsの確認に対応し、Verify AI APIをローンチした。\n→ AI生成物の真贋判定と検証インフラの標準化において主導権を握り、コンプライアンスや信頼性が重視される領域での優位性を高めている。\n\n【OpenAI】\nオーストラリアユーザー向けプライバシー情報の更新や、サンフランシスコの住宅加速基金への最大1億ドルの融資、人権擁護者向けの支援リソース公開を実施した。\n→ 技術的なアップデートよりも、地域ごとの規制対応、プライバシー、および社会的・地域的投資を通じたブランドとエコシステムの信頼性構築に注力している。",
+        "why_matters": "【日本の実務への示唆】日本企業が今週見直すべきは、AI導入における「調達の単一依存リスク」と「エージェント開発・検証のガバナンス」である。第一に、NVIDIAを中心とするハードウェア供給の政治的リスクや規制の揺らぎを考慮し、特定のチップやクラウドベンダーに依存しない代替的な推論ルートやオープンソースモデルの活用可能性を評価しておく必要がある。第二に、現場で自律型エージェントやコード生成ツールを導入する際、Qwen CodeやOpenClawに見られるような細かな権限管理、セッション維持、ディスク容量監視といった運用実務の要件をあらかじめ調達基準に組み込むべきである。さらに、GoogleのSynthID Detectorのようなコンテンツ検証ツールの登場を踏まえ、社内で生成されるAI出力のトレーサビリティや著作権・信頼性の担保ルールを整理するタイミングに来ている。\n\n【反証・留保】この見立てを過大評価しないためには、政治的摩擦やオープンソースの小規模なアップデートが、実際の企業向け商談や巨額のインフラ投資にどれほどの即時的インパクトを持つかを見極める必要がある。もし米国の輸出規制法案が最終的に妥協または成立せず、従来通りのサプライチェーンが維持された場合、ハードウェア調達を巡る緊張感は後退し、再び単一の巨大モデルの性能競争へと市場の関心が戻る可能性が高い。また、OpenClawやQwen Codeの機能追加も、個別のオープンソースプロジェクトの改善に過ぎず、エンタープライズ領域における標準プラットフォームとしての地位を確立したわけではない。したがって、これらの動きが全体の競争構造を根本から変えたと断定するには、大手クラウド事業者や主要プレイヤーの商用契約に与える影響を慎重に観察する必要がある。",
+        "context": "【次の観測点】\n・米議会における半導体輸出規制法案および防衛認可法案の採決・成立の行方\n・NVIDIAの事業見直しおよびセキュリティ対策に関する追加の公式発表や監査結果\n・オープンソースのコード生成・エージェントツール（Qwen CodeやOpenClawなど）におけるエンタープライズ向け機能の拡張度合い"
       }
     ]
   },
   "raw_articles": [
     {
-      "source": "InfoQ AI/ML",
-      "title": "Cloudflare Lets Websites Expose a Search Endpoint for AI Agents",
-      "url": "https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "summary": "Cloudflare has introduced Search for Agents, a toggle that indexes a website with AI Search and serves a /.well-known/search endpoint on the site's own domain, so AI agents can query its content instead of crawling page by page. The endpoint returns Markdown passages and supports the new HTTP QUERY method. By Steef-Jan Wiggers",
-      "published": "2026-12-10 08:29 UTC",
-      "pub_dt": "2026-12-10T08:29:00+00:00"
+      "source": "Analytics Vidhya",
+      "title": "Top 10 Free Courses to Master Agentic AI",
+      "url": "https://www.analyticsvidhya.com/blog/2026/12/free-agentic-ai-courses/",
+      "summary": "AI can now do more than answer questions. It can plan, use tools and complete complex tasks. And as agents become part of everyday work, learning how they work is becoming essential. But the field is moving fast. So where do you start? That’s where our free courses can help. We bring in industry experts [&#8230;]\nThe post Top 10 Free Courses to Master Agentic AI appeared first on Analytics Vidhya.",
+      "published": "2026-12-11 10:41 UTC",
+      "pub_dt": "2026-12-11T10:41:32+00:00"
     },
     {
-      "source": "NYTimes Technology",
-      "title": "Nvidia Outlines New Risks to Its Business in Filing",
-      "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
-      "summary": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.",
-      "published": "2026-12-10 08:25 UTC",
-      "pub_dt": "2026-12-10T08:25:51+00:00"
+      "source": "Axios",
+      "title": "State medical boards push for AI oversight",
+      "url": "https://www.axios.com/2026/12/11/clinical-ai-state-guardrails-medical-boards",
+      "summary": "The latest push for new guardrails on medical AI is coming from state medical boards, as the use of autonomous agents in health settings proliferates without an established regulatory framework in place.Why it matters: It's an attempt to update the parameters around clinical care amid a broader debate over whether the tools can supplant doctors. Rapid advances in AI are driving the belief that medical boards have a role regulating tools and technologies, not just the providers that use them.Driv",
+      "published": "2026-12-11 10:30 UTC",
+      "pub_dt": "2026-12-11T10:30:03+00:00"
     },
     {
-      "source": "Wired",
-      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-      "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
-      "published": "2026-12-10 08:00 UTC",
-      "pub_dt": "2026-12-10T08:00:00+00:00"
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
-      "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
-      "summary": "A former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.",
-      "published": "2026-12-10 07:18 UTC",
-      "pub_dt": "2026-12-10T07:18:01+00:00"
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "TSMC’s November sales jump as AI chip demand stays strong",
-      "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
-      "summary": "TSMC's November sales jump as global demand for AI chips remains strong.",
-      "published": "2026-12-10 05:56 UTC",
-      "pub_dt": "2026-12-10T05:56:26+00:00"
+      "source": "MIT Tech Review",
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid&#8230;",
+      "published": "2026-12-11 10:00 UTC",
+      "pub_dt": "2026-12-11T10:00:00+00:00"
     },
     {
       "source": "OpenClaw GitHub",
-      "title": "openclaw 2026.12.7",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.7",
-      "summary": "OpenClaw v2026.12.7\n209 commits · 178 pull requests · 50 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nThanks\n@5wdcsv75py-sys @abacha @ace50740-sketch @alexph-dev @Alix-007 @anmol0b @BObereder @brandon-julio-t @ccboteful @ceckert @dabase @daniel-lxs @davidcittadini @EmilienM @etzelm @freeqaz @freeqaz-openai @griswomw2 @han",
-      "published": "2026-12-10 05:06 UTC",
-      "pub_dt": "2026-12-10T05:06:50+00:00"
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-      "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-      "summary": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
-      "published": "2026-12-10 03:13 UTC",
-      "pub_dt": "2026-12-10T03:13:46+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "published": "2026-12-10 02:00 UTC",
-      "pub_dt": "2026-12-10T02:00:00+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "published": "2026-12-10 00:38 UTC",
-      "pub_dt": "2026-12-10T00:38:14+00:00"
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-      "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
-      "published": "2026-12-09 23:53 UTC",
-      "pub_dt": "2026-12-09T23:53:13+00:00"
+      "title": "v2026.12.9",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9",
+      "summary": "OpenClaw 2026.12.9",
+      "published": "2026-12-11 09:53 UTC",
+      "pub_dt": "2026-12-11T09:53:06+00:00"
     },
     {
       "source": "OpenClaw GitHub",
-      "title": "openclaw 2026.12.9-beta.2",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.2",
-      "summary": "2026.12.9-beta.2\nHighlights\n\nGit reinstall keeps your unpushed commits when you reinstall from a branch (#216574, #216559) Thanks @RomneyDa and @daniel-lxs.\nPackage updates restore the previous version if the system service cannot start the new Gateway (#215144) Thanks @obviyus.\nBackups preserve committed Codex state and thread history (#216213, #216173) Thanks @daniel-lxs.\nControl UI tabs no longer freeze on the affected Solid runtime (#215200) Thanks @jalehman.\nSQLite 3.55 can open existing Op",
-      "published": "2026-12-09 23:49 UTC",
-      "pub_dt": "2026-12-09T23:49:32+00:00"
+      "title": "v2026.12.12-beta.1",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.1",
+      "summary": "openclaw 2026.12.12-beta.1",
+      "published": "2026-12-11 09:23 UTC",
+      "pub_dt": "2026-12-11T09:23:20+00:00"
     },
     {
       "source": "The Verge AI",
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [&#8230;]",
-      "published": "2026-12-09 23:19 UTC",
-      "pub_dt": "2026-12-09T23:19:04+00:00"
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. [&#8230;]",
+      "published": "2026-12-11 09:07 UTC",
+      "pub_dt": "2026-12-11T09:07:13+00:00"
     },
     {
-      "source": "Wired",
-      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-      "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-      "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
-      "published": "2026-12-09 22:45 UTC",
-      "pub_dt": "2026-12-09T22:45:59+00:00"
+      "source": "TechCrunch AI",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "published": "2026-12-11 07:41 UTC",
+      "pub_dt": "2026-12-11T07:41:20+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Quantumania: How quantum computers work and why they could threaten digital security",
+      "url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+      "summary": "Here's how quantum computers could break some of today's encryption and why AI discoveries are prompting companies to upgrade their digital defenses.",
+      "published": "2026-12-11 06:02 UTC",
+      "pub_dt": "2026-12-11T06:02:14+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+      "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+      "summary": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
+      "published": "2026-12-11 06:00 UTC",
+      "pub_dt": "2026-12-11T06:00:01+00:00"
     },
     {
       "source": "OpenClaw GitHub",
-      "title": "openclaw 2026.12.6",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6",
-      "summary": "OpenClaw v2026.12.6\n5,134 commits · 3,422 pull requests · 217 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nThanks\n@1052326311 @4140leal-cw @609NFT @8294 @8bitsforge @adembektas @Aestheticdigitalstudio @akishaha @aleps001 @alex-babkin-architect @alexhgreen07 @alexph-dev @Alix-007 @amolghate11-sketch @andris9 @anmol0b @apps",
-      "published": "2026-12-09 22:41 UTC",
-      "pub_dt": "2026-12-09T22:41:58+00:00"
+      "title": "openclaw 2026.12.9-beta.1",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.1",
+      "summary": "2026.12.9-beta.1\nHighlights\n\nInstalled agents: sign in to Antigravity without leaving OpenClaw, and see why the sign-in stopped if it fails. (#210956, #212366) Thanks @obviyus and @daniel-lxs.\nSession history: find commands, failures, and file activity in past conversations. (#212668) Thanks @etzelm.\nPlugins: return to the original conversation after installing a plugin from its card or completing plugin sign-in. (#212869, #212943) Thanks @Patrick-Erichsen.\n\nChanges\n\nModels: add Anthropic Sonnet",
+      "published": "2026-12-11 05:14 UTC",
+      "pub_dt": "2026-12-11T05:14:12+00:00"
     },
     {
-      "source": "Google AI Blog",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "published": "2026-12-09 22:30 UTC",
-      "pub_dt": "2026-12-09T22:30:00+00:00"
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.8",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.8",
+      "summary": "OpenClaw v2026.12.8\n150 commits · 115 pull requests · 37 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nThanks\n@8000cabbage @alhuwaymil84110-ux @Alix-007 @AmelioMansour @anmol0b @brandon-julio-t @daniel-lxs @etzelm @FtlC-ian @goutamadwant @hannesrudolph @hundredhandsio @ivankuznetsov @jacobtomlinson @jalehman @jaxonparrott ",
+      "published": "2026-12-11 03:26 UTC",
+      "pub_dt": "2026-12-11T03:26:33+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
+      "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+      "summary": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.",
+      "published": "2026-12-11 01:27 UTC",
+      "pub_dt": "2026-12-11T01:27:12+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "published": "2026-12-11 00:55 UTC",
+      "pub_dt": "2026-12-11T00:55:42+00:00"
+    },
+    {
+      "source": "Wired",
+      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+      "published": "2026-12-11 00:00 UTC",
+      "pub_dt": "2026-12-11T00:00:13+00:00"
+    },
+    {
+      "source": "Wired",
+      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+      "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
+      "published": "2026-12-10 23:21 UTC",
+      "pub_dt": "2026-12-10T23:21:20+00:00"
     }
   ]
 }
