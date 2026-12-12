@@ -1,278 +1,283 @@
 {
-  "timestamp": "2026-12-11T19:45:52.254177+09:00",
+  "timestamp": "2026-12-12T19:52:00.378731+09:00",
   "time_slot": "夜",
   "summary": {
-    "headline": "米中輸出規制の揺らぎと開発・検証環境の変革",
-    "thesis": "AI競争の軸は、単なるモデル性能の向上から、ハードウェア供給網の政治的リスク管理とエージェント開発基盤の細やかな機能実装へと移行しつつある。",
-    "opening": "【結論】今日の材料から読み取れるのは、生成AIの主導権争いが「どのモデルが賢いか」というフェーズを越え、半導体サプライチェーンの統制と、ローカル・リモート環境を結ぶ自律型エージェントの実装競争へと明確に分岐した点である。米国議会における半導体輸出規制法案の停滞やNVIDIAの公聴会対応は、計算資源の流通ルートに政治的圧力が直接かかる現実を突きつけている。一方で、開発現場ではオープンソースのQwen CodeやOpenClawが次々とアップデートを重ね、実務でのエージェント運用を支える細かなチューニングやモデル連携を深めている。本稿では、この巨視的な政治リスクと微視的な開発ツールの進化が、ビジネスパーソンの判断基準にどう影響するかを読み解く。",
-    "what_happened": "【事実】今回の動向を支える根拠として、NVIDIAの経営体制と規制を巡る動き、オープンソースエージェントの継続的なアップデート、そしてGoogleによる検証機能の拡張が挙げられる。NYTの報道によると、NVIDIAのジェンスン・フアンCEOは報酬を1ドルに引き下げ、中国への不正輸出や安全保障上のリスクに関する新たな調査と公聴会に直面している。CNBCの報道では、NVIDIAやAMDのAIチップの中国向け販売をブロックする輸出規制法案が、米議会の防衛認可法案の混乱の中で停滞していることが示されている。他方、開発ツールの領域では、Qwen Code（v0.29.9など）がリモートSSH Docker制御やマネージドエージェントのバッチ処理、ディスク容量警告などの実務機能を実装した。また、OpenClaw（v2026.12.9系）はAntigravityへのサインインやAnthropic Sonnetモデルの追加、Gatewayのメモリ効率化などを行っている。さらにGoogleは、C2PAのContent Credentials確認に対応したSynthID DetectorのアップデートとVerify AI APIの提供を開始した。これらは、計算資源の物理的・政治的ボトルネックが強まる一方で、開発レイヤーではエージェントの自律稼働と出自証明の仕組みが並行して磨かれていることを示している。",
-    "why_now": "【解釈】今回の変化が意味するのは、AI産業のインフラと流通における「ルールと信頼の再定義」である。NVIDIAを巡る一連の公聴会や輸出規制の混迷は、ハードウェアの調達がもはや単なる市場メカニズムではなく、地政学的リスクの管理そのものであることを示している。チップの密輸防止や法案の停滞は、供給の不確実性を高め、中国発のオープンソースモデルや代替的な推論インフラへの依存・評価を変化させる要因となり得る。同時に、Qwen CodeやOpenClawのアップデート頻度の高さは、開発者が「どのモデルを使うか」以上に「エージェントをどう安定稼働させ、環境とどう同期させるか」という実行レイヤーの課題に直面していることを物語る。GoogleのSynthID Detectorのアップデートも、AI生成コンテンツの真贋や検証APIの整備が急務になっている背景の表れである。つまり、計算資源の統制と、実務でのエージェント運用・検証という二つの圧力が同時に高まっている点が、今の時期の最大の特徴と言える。",
-    "counterpoint": "【反証・留保】この見立てを過大評価しないためには、政治的摩擦やオープンソースの小規模なアップデートが、実際の企業向け商談や巨額のインフラ投資にどれほどの即時的インパクトを持つかを見極める必要がある。もし米国の輸出規制法案が最終的に妥協または成立せず、従来通りのサプライチェーンが維持された場合、ハードウェア調達を巡る緊張感は後退し、再び単一の巨大モデルの性能競争へと市場の関心が戻る可能性が高い。また、OpenClawやQwen Codeの機能追加も、個別のオープンソースプロジェクトの改善に過ぎず、エンタープライズ領域における標準プラットフォームとしての地位を確立したわけではない。したがって、これらの動きが全体の競争構造を根本から変えたと断定するには、大手クラウド事業者や主要プレイヤーの商用契約に与える影響を慎重に観察する必要がある。",
-    "japan_impact": "【日本の実務への示唆】日本企業が今週見直すべきは、AI導入における「調達の単一依存リスク」と「エージェント開発・検証のガバナンス」である。第一に、NVIDIAを中心とするハードウェア供給の政治的リスクや規制の揺らぎを考慮し、特定のチップやクラウドベンダーに依存しない代替的な推論ルートやオープンソースモデルの活用可能性を評価しておく必要がある。第二に、現場で自律型エージェントやコード生成ツールを導入する際、Qwen CodeやOpenClawに見られるような細かな権限管理、セッション維持、ディスク容量監視といった運用実務の要件をあらかじめ調達基準に組み込むべきである。さらに、GoogleのSynthID Detectorのようなコンテンツ検証ツールの登場を踏まえ、社内で生成されるAI出力のトレーサビリティや著作権・信頼性の担保ルールを整理するタイミングに来ている。",
+    "headline": "AIインフラの物理的制約と政治的分断が露呈",
+    "thesis": "AI競争の主導権は単なるモデル性能の高さから、電力・冷却・法規制・輸出管理という物理的・政治的制約の克服速度へと移行しつつある。",
+    "opening": "【結論】AI産業の主導権争いは、モデルの機能進化そのものから、インフラの物理的制約と国家による規制・調達のコントロールへ急速にシフトしている。本稿で取り上げる材料からは、フロンティアモデルの新型発表と並行して、データセンターの電力・冷却問題、米国の輸出管理や安全保障を巡る政治的ジレンマ、そしてAIエージェントの実行環境を統合するオープンソースの動きが同時に起きていることがわかる。これらは別々のニュースではなく、「巨大化する計算資源と電力需要を、政治と物理制約がどこまで許容するか」という一つの緊張感を形作っている。ビジネスパーソンは、単なるモデルの性能比較ではなく、インフラ調達と規制リスクを前提にした事業判断を迫られている。",
+    "what_happened": "【事実】OpenAIはフラグシップモデルとして「GPT-6.3 Astra」を発表し、OpenClawのリリース（v2026.12.10およびv2026.12.12-beta.1）では、このGPT-6.3 AstraのCodexランタイムへの統合や、24時間の持続的推論機能、Notion連携などが実装された。一方でインフラと規制の側面では、米議会において対中半導体輸出管理などの安全保障関連法案が年次国防授権法（NDAA）の審議過程で停滞しているとAxiosが報じている。また、CNBCによると、ハウスインテリジェンス委員会のジョシュ・ゴットハイマー下院議員が、エヌビディア（Nvidia）のジェンスン・フアンCEOのチップ輸出が米国規制に適合しているか懸念を表明した。さらにエネルギーとインフラの物理的負荷を巡り、Axiosは巨大データセンターの電力使用に対する課税案が浮上していることを伝え、TechCrunchはスペースX（SpaceX）の「Colossus」データセンターに対する騒音訴訟や、データセンター冷却用の革新的な大型ヒートポンプを開発するスタートアップ「Karman」の3億2000万ドルの資金調達を報じている。さらにAnthropicの共同創業者トム・ブラウンが、同社の記録的なIPOに続き自身の保有株を米国の子どもたちに贈与すると発表したことも伝えられている。",
+    "why_now": "【解釈】今回の変化は、AIの収益化と拡張性が「ソフトウェアの最適化」の限界を超え、物理的・政治的なボトルネックに直面していることを示している。OpenAIの新型モデルとOpenClawによるエージェントの高度化は、AIの利用価値を確実に引き上げているが、それを支えるデータセンターは巨大な電力需要と騒音問題を生み、住民訴訟や電力課税論議を引き起こしている。スペースX関連の冷却技術への巨額投資は、まさにこの熱排出と電力効率の限界を突破するためのインフラ投資に他ならない。また、議会での規制法案の停滞やNvidiaを巡る輸出管理の議論は、AIがもはや純粋な商用テクノロジーではなく、国家安全保障の核心にあるがゆえの政治的摩擦の現れである。フロンティアモデルの進化スピードと、それを物理的・法的に支えるインフラ・規制の整備スピードのギャップが広がりつつあると読める。ただし、もし次世代の冷却・省電力技術が想定以上に早くコストを下げ、政治的合意が形成されれば、このボトルネックは一時的なものに留まる可能性もある。",
+    "counterpoint": "【反証・留保】この見立てを過大評価しないための条件として、まず「インフラや規制の制約が、実際のモデルの収益化や普及をどれほど遅らせているか」を冷静に見極める必要がある。もしKarmanのような新興冷却技術や欧州のクリーンテック投資が想定以上のスピードでデータセンターの制約を解消し、さらに米議会の対立が一時的な政治的パフォーマンスに過ぎず早期に法整備や規制の妥協点が見出された場合、インフラや政治による減速効果は最小限に留まる。結果として、ソフトウェアの進化スピードがそのまま市場全体の拡大を牽引し続けるシナリオが崩れることはない。したがって、インフラ問題や規制のニュースが、実際の企業の導入予算やクラウドの稼働率にどの程度具体的な遅延をもたらしているかの実データを確認することが不可欠である。",
+    "japan_impact": "【日本の実務への示唆】日本企業が今週見直すべきは、単なるLLMの選定ではなく、AI導入における「インフラの調達可能性」と「規制・コンプライアンスの不確実性」に対する耐性である。第一に、データセンターの電力制約や冷却コストがグローバルで高まる中、日本国内でのAI基盤構築やクラウド選定においても、エネルギー効率やサプライチェーンの地政学的リスクをコスト計算に織り込む必要がある。第二に、米国での輸出管理や安全保障を巡る政治的動向は、将来的な半導体やハイエンドAIモデルの調達ルートに影響を与える可能性があるため、特定の米国製ハードウェアや一社のAPIに依存しすぎないマルチモデル・マルチクラウドの冗長性を調達戦略として持っておくべきである。実務に近い判断として、今後は「モデルの賢さ」だけでなく「インフラの持続性と調達リスク」を調達基準の上位に置く見直しが求められる。",
     "company_positions": [
       {
-        "company": "NVIDIA",
-        "status": "ジェンスン・フアンCEOが報酬引き下げと公聴会対応を行い、中国向け不正輸出を防ぐための新たなセキュリティ対策と事業見直しを進めている。",
-        "implication": "地政学的リスクと規制当局からの監視が直接的な経営・供給上の足枷となっており、チップ流通における主導権が政治的要因に左右されやすくなっている。"
-      },
-      {
-        "company": "Google",
-        "status": "SynthID DetectorのアップデートによりC2PA Content Credentialsの確認に対応し、Verify AI APIをローンチした。",
-        "implication": "AI生成物の真贋判定と検証インフラの標準化において主導権を握り、コンプライアンスや信頼性が重視される領域での優位性を高めている。"
-      },
-      {
         "company": "OpenAI",
-        "status": "オーストラリアユーザー向けプライバシー情報の更新や、サンフランシスコの住宅加速基金への最大1億ドルの融資、人権擁護者向けの支援リソース公開を実施した。",
-        "implication": "技術的なアップデートよりも、地域ごとの規制対応、プライバシー、および社会的・地域的投資を通じたブランドとエコシステムの信頼性構築に注力している。"
+        "status": "フラグシップモデル「GPT-6.3 Astra」を投入し、エージェント環境（Codex等）での持続的な推論・ツール連携機能を強化している。",
+        "implication": "モデル単体の知能と推論の持続性で先行する優位性を持つ一方、それを駆動するための莫大な計算資源と電力インフラへの依存度を高めている。"
+      },
+      {
+        "company": "OpenClaw",
+        "status": "v2026.12.10およびv2026.12.12-beta.1をリリースし、GPT-6.3 Astraのランタイム統合やNotion連携、Web検索機能の取り込みを進めている。",
+        "implication": "多様な外部ツールやモデルを統合するオープンなオーケストレーション層としての存在感を高め、ユーザーの流通ハブを握るポジションを固めつつある。"
+      },
+      {
+        "company": "Nvidia",
+        "status": "チップの輸出管理遵守を巡り、米下院情報委員会から厳しく動向を注視・追及される立場にある。",
+        "implication": "圧倒的なハードウェア供給者としての強さを誇る反面、米国の政治的・安全保障的な規制強化の直接的なターゲットとなり、輸出戦略の変更を迫られるリスクを抱えている。"
+      },
+      {
+        "company": "SpaceX",
+        "status": "Colossusデータセンターを巡る騒音訴訟への対応（防音壁の建設）と、冷却技術（Karmanへの出資など）への関与を深めている。",
+        "implication": "AIインフラの物理的限界（熱と騒音）を自前の資本と技術で突破しようとしており、単なる宇宙・通信企業から大規模AIインフラのプレイヤーとしての側面を強めている。"
       }
     ],
     "next_signals": [
-      "米議会における半導体輸出規制法案および防衛認可法案の採決・成立の行方",
-      "NVIDIAの事業見直しおよびセキュリティ対策に関する追加の公式発表や監査結果",
-      "オープンソースのコード生成・エージェントツール（Qwen CodeやOpenClawなど）におけるエンタープライズ向け機能の拡張度合い"
+      "米議会における対中半導体輸出管理および安全保障関連法案の具体的な採決スケジュールと成立の有無",
+      "大規模データセンターに対する電力課税法案が次期議会で正式に法案化されるかどうかの動向",
+      "Karman等の新興冷却技術が実際の商用データセンターでどの程度の電力削減とコスト効率を実現するかの実証結果"
     ],
     "sources": [
       {
-        "title": "OpenAI News｜Additional privacy information for Australian users",
-        "url": "https://openai.com/policies/au-privacy-information"
+        "title": "Qwen GitHub｜Qwen Code Desktop v0.29.10",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.10"
       },
       {
-        "title": "Qwen GitHub｜Qwen Code Desktop v0.29.9",
-        "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.9"
+        "title": "OpenAI News｜Introducing GPT‑6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
       },
       {
-        "title": "Google AI Blog｜New updates to SynthID Detector",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+        "title": "Axios｜Bipartisan AI safeguards jammed by Congress",
+        "url": "https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress"
       },
       {
-        "title": "OpenAI News｜Investing in San Francisco",
-        "url": "https://openai.com/index/investing-in-san-francisco-housing"
-      },
-      {
-        "title": "OpenAI News｜Honoring human rights defenders",
-        "url": "https://openai.com/index/honoring-human-rights-defenders"
-      },
-      {
-        "title": "OpenClaw GitHub｜openclaw 2026.12.9-beta.1",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.1"
-      },
-      {
-        "title": "OpenClaw GitHub｜openclaw 2026.12.8",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.8"
-      },
-      {
-        "title": "OpenClaw GitHub｜openclaw 2026.12.9-beta.3",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.3"
-      },
-      {
-        "title": "NYTimes Technology｜Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
-        "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html"
-      },
-      {
-        "title": "NYTimes Technology｜Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
-        "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html"
-      },
-      {
-        "title": "Qwen GitHub｜Release v0.29.9",
-        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9"
-      },
-      {
-        "title": "NVIDIA Blog｜Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-        "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/"
-      },
-      {
-        "title": "CNBC Tech｜Quantumania: How quantum computers work and why they could threaten digital security",
-        "url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html"
-      },
-      {
-        "title": "CNBC Tech｜Chip export control bills in peril as House fails to advance defense authorization measure",
-        "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
-      },
-      {
-        "title": "OpenClaw GitHub｜v2026.12.9",
+        "title": "OpenClaw GitHub｜openclaw 2026.12.9",
         "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9"
       },
       {
-        "title": "OpenClaw GitHub｜v2026.12.12-beta.1",
+        "title": "CNBC Tech｜Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+        "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html"
+      },
+      {
+        "title": "Axios｜Why taxing AI energy use could gain steam",
+        "url": "https://www.axios.com/2026/12/11/taxing-ai-energy-gain-steam"
+      },
+      {
+        "title": "OpenClaw GitHub｜openclaw 2026.12.10",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.10"
+      },
+      {
+        "title": "OpenClaw GitHub｜openclaw 2026.12.12-beta.1",
         "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.1"
+      },
+      {
+        "title": "NYTimes Technology｜The Chips at the Center of Everything",
+        "url": "https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html"
+      },
+      {
+        "title": "Axios｜Fast food's latest selling point? Feeling like a kid again",
+        "url": "https://www.axios.com/2026/12/11/fast-food-holiday-meals-toys-adults-collectibles"
+      },
+      {
+        "title": "Anthropic co-founder gifts shares to U.S. children",
+        "url": "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts"
+      },
+      {
+        "title": "NYTimes Technology｜Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
+        "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html"
+      },
+      {
+        "title": "TechCrunch AI｜SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+      },
+      {
+        "title": "TechCrunch AI｜SpaceX-inspired heat pump startup raises $320M to cool data centers",
+        "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+      },
+      {
+        "title": "TechCrunch AI｜Sex, drugs, and security clearances: The trouble with nationalizing AI",
+        "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+      },
+      {
+        "title": "CNBC Tech｜Europe is betting on homegrown energy startups to power its AI ambitions",
+        "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html"
       }
     ],
-    "news_summary": "AI競争の軸は、単なるモデル性能の向上から、ハードウェア供給網の政治的リスク管理とエージェント開発基盤の細やかな機能実装へと移行しつつある。\n\n【事実】今回の動向を支える根拠として、NVIDIAの経営体制と規制を巡る動き、オープンソースエージェントの継続的なアップデート、そしてGoogleによる検証機能の拡張が挙げられる。NYTの報道によると、NVIDIAのジェンスン・フアンCEOは報酬を1ドルに引き下げ、中国への不正輸出や安全保障上のリスクに関する新たな調査と公聴会に直面している。CNBCの報道では、NVIDIAやAMDのAIチップの中国向け販売をブロックする輸出規制法案が、米議会の防衛認可法案の混乱の中で停滞していることが示されている。他方、開発ツールの領域では、Qwen Code（v0.29.9など）がリモートSSH Docker制御やマネージドエージェントのバッチ処理、ディスク容量警告などの実務機能を実装した。また、OpenClaw（v2026.12.9系）はAntigravityへのサインインやAnthropic Sonnetモデルの追加、Gatewayのメモリ効率化などを行っている。さらにGoogleは、C2PAのContent Credentials確認に対応したSynthID DetectorのアップデートとVerify AI APIの提供を開始した。これらは、計算資源の物理的・政治的ボトルネックが強まる一方で、開発レイヤーではエージェントの自律稼働と出自証明の仕組みが並行して磨かれていることを示している。",
-    "opinion_summary": "【解釈】今回の変化が意味するのは、AI産業のインフラと流通における「ルールと信頼の再定義」である。NVIDIAを巡る一連の公聴会や輸出規制の混迷は、ハードウェアの調達がもはや単なる市場メカニズムではなく、地政学的リスクの管理そのものであることを示している。チップの密輸防止や法案の停滞は、供給の不確実性を高め、中国発のオープンソースモデルや代替的な推論インフラへの依存・評価を変化させる要因となり得る。同時に、Qwen CodeやOpenClawのアップデート頻度の高さは、開発者が「どのモデルを使うか」以上に「エージェントをどう安定稼働させ、環境とどう同期させるか」という実行レイヤーの課題に直面していることを物語る。GoogleのSynthID Detectorのアップデートも、AI生成コンテンツの真贋や検証APIの整備が急務になっている背景の表れである。つまり、計算資源の統制と、実務でのエージェント運用・検証という二つの圧力が同時に高まっている点が、今の時期の最大の特徴と言える。",
+    "news_summary": "AI競争の主導権は単なるモデル性能の高さから、電力・冷却・法規制・輸出管理という物理的・政治的制約の克服速度へと移行しつつある。\n\n【事実】OpenAIはフラグシップモデルとして「GPT-6.3 Astra」を発表し、OpenClawのリリース（v2026.12.10およびv2026.12.12-beta.1）では、このGPT-6.3 AstraのCodexランタイムへの統合や、24時間の持続的推論機能、Notion連携などが実装された。一方でインフラと規制の側面では、米議会において対中半導体輸出管理などの安全保障関連法案が年次国防授権法（NDAA）の審議過程で停滞しているとAxiosが報じている。また、CNBCによると、ハウスインテリジェンス委員会のジョシュ・ゴットハイマー下院議員が、エヌビディア（Nvidia）のジェンスン・フアンCEOのチップ輸出が米国規制に適合しているか懸念を表明した。さらにエネルギーとインフラの物理的負荷を巡り、Axiosは巨大データセンターの電力使用に対する課税案が浮上していることを伝え、TechCrunchはスペースX（SpaceX）の「Colossus」データセンターに対する騒音訴訟や、データセンター冷却用の革新的な大型ヒートポンプを開発するスタートアップ「Karman」の3億2000万ドルの資金調達を報じている。さらにAnthropicの共同創業者トム・ブラウンが、同社の記録的なIPOに続き自身の保有株を米国の子どもたちに贈与すると発表したことも伝えられている。",
+    "opinion_summary": "【解釈】今回の変化は、AIの収益化と拡張性が「ソフトウェアの最適化」の限界を超え、物理的・政治的なボトルネックに直面していることを示している。OpenAIの新型モデルとOpenClawによるエージェントの高度化は、AIの利用価値を確実に引き上げているが、それを支えるデータセンターは巨大な電力需要と騒音問題を生み、住民訴訟や電力課税論議を引き起こしている。スペースX関連の冷却技術への巨額投資は、まさにこの熱排出と電力効率の限界を突破するためのインフラ投資に他ならない。また、議会での規制法案の停滞やNvidiaを巡る輸出管理の議論は、AIがもはや純粋な商用テクノロジーではなく、国家安全保障の核心にあるがゆえの政治的摩擦の現れである。フロンティアモデルの進化スピードと、それを物理的・法的に支えるインフラ・規制の整備スピードのギャップが広がりつつあると読める。ただし、もし次世代の冷却・省電力技術が想定以上に早くコストを下げ、政治的合意が形成されれば、このボトルネックは一時的なものに留まる可能性もある。",
     "sentiment": {
       "positive": "",
-      "negative": "【反証・留保】この見立てを過大評価しないためには、政治的摩擦やオープンソースの小規模なアップデートが、実際の企業向け商談や巨額のインフラ投資にどれほどの即時的インパクトを持つかを見極める必要がある。もし米国の輸出規制法案が最終的に妥協または成立せず、従来通りのサプライチェーンが維持された場合、ハードウェア調達を巡る緊張感は後退し、再び単一の巨大モデルの性能競争へと市場の関心が戻る可能性が高い。また、OpenClawやQwen Codeの機能追加も、個別のオープンソースプロジェクトの改善に過ぎず、エンタープライズ領域における標準プラットフォームとしての地位を確立したわけではない。したがって、これらの動きが全体の競争構造を根本から変えたと断定するには、大手クラウド事業者や主要プレイヤーの商用契約に与える影響を慎重に観察する必要がある。",
+      "negative": "【反証・留保】この見立てを過大評価しないための条件として、まず「インフラや規制の制約が、実際のモデルの収益化や普及をどれほど遅らせているか」を冷静に見極める必要がある。もしKarmanのような新興冷却技術や欧州のクリーンテック投資が想定以上のスピードでデータセンターの制約を解消し、さらに米議会の対立が一時的な政治的パフォーマンスに過ぎず早期に法整備や規制の妥協点が見出された場合、インフラや政治による減速効果は最小限に留まる。結果として、ソフトウェアの進化スピードがそのまま市場全体の拡大を牽引し続けるシナリオが崩れることはない。したがって、インフラ問題や規制のニュースが、実際の企業の導入予算やクラウドの稼働率にどの程度具体的な遅延をもたらしているかの実データを確認することが不可欠である。",
       "neutral": "事実と分析を分けて掲載しています。"
     },
     "top_articles": [
       {
         "rank": 1,
-        "title": "OpenAI News｜Additional privacy information for Australian users",
-        "source": "OpenAI News",
-        "url": "https://openai.com/policies/au-privacy-information",
-        "point": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Austr"
+        "title": "Qwen GitHub｜Qwen Code Desktop v0.29.10",
+        "source": "Qwen GitHub",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.10",
+        "point": "What's Changed\n\ntest(managed-agent): queue a message before checking the claim's Turn plan by @doudouOUC in #19894\nfix(m"
       },
       {
         "rank": 2,
-        "title": "Qwen GitHub｜Qwen Code Desktop v0.29.9",
-        "source": "Qwen GitHub",
-        "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.9",
-        "point": "What's Changed\n\nfix(managed-agent): chunk Hosted Hook inputs above 60 KiB within the 8 MiB budget by @doudouOUC in #1939"
+        "title": "OpenAI News｜Introducing GPT‑6.3 Astra",
+        "source": "OpenAI News",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "point": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
       },
       {
         "rank": 3,
-        "title": "Google AI Blog｜New updates to SynthID Detector",
-        "source": "Google AI Blog",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-        "point": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
+        "title": "Axios｜Bipartisan AI safeguards jammed by Congress",
+        "source": "Axios",
+        "url": "https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress",
+        "point": "Congressional dysfunction is delaying even the earliest, bipartisan efforts to keep sensitive computer chips out of Chin"
       },
       {
         "rank": 4,
-        "title": "OpenAI News｜Investing in San Francisco",
-        "source": "OpenAI News",
-        "url": "https://openai.com/index/investing-in-san-francisco-housing",
-        "point": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing pr"
+        "title": "OpenClaw GitHub｜openclaw 2026.12.9",
+        "source": "OpenClaw GitHub",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9",
+        "point": "OpenClaw v2026.12.9\n2,752 commits · 1,745 pull requests in the contribution record · 201 credited accounts\nChanges inclu"
       },
       {
         "rank": 5,
-        "title": "OpenAI News｜Honoring human rights defenders",
-        "source": "OpenAI News",
-        "url": "https://openai.com/index/honoring-human-rights-defenders",
-        "point": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, ma"
+        "title": "CNBC Tech｜Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+        "source": "CNBC Tech",
+        "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+        "point": "House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance "
       }
     ],
     "joho_picks": [
       {
-        "headline": "米中輸出規制の揺らぎと開発・検証環境の変革",
+        "headline": "AIインフラの物理的制約と政治的分断が露呈",
         "source_title": "中心テーマ型編集記事",
-        "source_url": "https://openai.com/policies/au-privacy-information",
+        "source_url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.10",
         "source_name": "AI News Daily編集部",
-        "body": "【結論】今日の材料から読み取れるのは、生成AIの主導権争いが「どのモデルが賢いか」というフェーズを越え、半導体サプライチェーンの統制と、ローカル・リモート環境を結ぶ自律型エージェントの実装競争へと明確に分岐した点である。米国議会における半導体輸出規制法案の停滞やNVIDIAの公聴会対応は、計算資源の流通ルートに政治的圧力が直接かかる現実を突きつけている。一方で、開発現場ではオープンソースのQwen CodeやOpenClawが次々とアップデートを重ね、実務でのエージェント運用を支える細かなチューニングやモデル連携を深めている。本稿では、この巨視的な政治リスクと微視的な開発ツールの進化が、ビジネスパーソンの判断基準にどう影響するかを読み解く。\n\n【事実】今回の動向を支える根拠として、NVIDIAの経営体制と規制を巡る動き、オープンソースエージェントの継続的なアップデート、そしてGoogleによる検証機能の拡張が挙げられる。NYTの報道によると、NVIDIAのジェンスン・フアンCEOは報酬を1ドルに引き下げ、中国への不正輸出や安全保障上のリスクに関する新たな調査と公聴会に直面している。CNBCの報道では、NVIDIAやAMDのAIチップの中国向け販売をブロックする輸出規制法案が、米議会の防衛認可法案の混乱の中で停滞していることが示されている。他方、開発ツールの領域では、Qwen Code（v0.29.9など）がリモートSSH Docker制御やマネージドエージェントのバッチ処理、ディスク容量警告などの実務機能を実装した。また、OpenClaw（v2026.12.9系）はAntigravityへのサインインやAnthropic Sonnetモデルの追加、Gatewayのメモリ効率化などを行っている。さらにGoogleは、C2PAのContent Credentials確認に対応したSynthID DetectorのアップデートとVerify AI APIの提供を開始した。これらは、計算資源の物理的・政治的ボトルネックが強まる一方で、開発レイヤーではエージェントの自律稼働と出自証明の仕組みが並行して磨かれていることを示している。\n\n【解釈】今回の変化が意味するのは、AI産業のインフラと流通における「ルールと信頼の再定義」である。NVIDIAを巡る一連の公聴会や輸出規制の混迷は、ハードウェアの調達がもはや単なる市場メカニズムではなく、地政学的リスクの管理そのものであることを示している。チップの密輸防止や法案の停滞は、供給の不確実性を高め、中国発のオープンソースモデルや代替的な推論インフラへの依存・評価を変化させる要因となり得る。同時に、Qwen CodeやOpenClawのアップデート頻度の高さは、開発者が「どのモデルを使うか」以上に「エージェントをどう安定稼働させ、環境とどう同期させるか」という実行レイヤーの課題に直面していることを物語る。GoogleのSynthID Detectorのアップデートも、AI生成コンテンツの真贋や検証APIの整備が急務になっている背景の表れである。つまり、計算資源の統制と、実務でのエージェント運用・検証という二つの圧力が同時に高まっている点が、今の時期の最大の特徴と言える。\n\n【競争の構図】\n【NVIDIA】\nジェンスン・フアンCEOが報酬引き下げと公聴会対応を行い、中国向け不正輸出を防ぐための新たなセキュリティ対策と事業見直しを進めている。\n→ 地政学的リスクと規制当局からの監視が直接的な経営・供給上の足枷となっており、チップ流通における主導権が政治的要因に左右されやすくなっている。\n\n【Google】\nSynthID DetectorのアップデートによりC2PA Content Credentialsの確認に対応し、Verify AI APIをローンチした。\n→ AI生成物の真贋判定と検証インフラの標準化において主導権を握り、コンプライアンスや信頼性が重視される領域での優位性を高めている。\n\n【OpenAI】\nオーストラリアユーザー向けプライバシー情報の更新や、サンフランシスコの住宅加速基金への最大1億ドルの融資、人権擁護者向けの支援リソース公開を実施した。\n→ 技術的なアップデートよりも、地域ごとの規制対応、プライバシー、および社会的・地域的投資を通じたブランドとエコシステムの信頼性構築に注力している。",
-        "why_matters": "【日本の実務への示唆】日本企業が今週見直すべきは、AI導入における「調達の単一依存リスク」と「エージェント開発・検証のガバナンス」である。第一に、NVIDIAを中心とするハードウェア供給の政治的リスクや規制の揺らぎを考慮し、特定のチップやクラウドベンダーに依存しない代替的な推論ルートやオープンソースモデルの活用可能性を評価しておく必要がある。第二に、現場で自律型エージェントやコード生成ツールを導入する際、Qwen CodeやOpenClawに見られるような細かな権限管理、セッション維持、ディスク容量監視といった運用実務の要件をあらかじめ調達基準に組み込むべきである。さらに、GoogleのSynthID Detectorのようなコンテンツ検証ツールの登場を踏まえ、社内で生成されるAI出力のトレーサビリティや著作権・信頼性の担保ルールを整理するタイミングに来ている。\n\n【反証・留保】この見立てを過大評価しないためには、政治的摩擦やオープンソースの小規模なアップデートが、実際の企業向け商談や巨額のインフラ投資にどれほどの即時的インパクトを持つかを見極める必要がある。もし米国の輸出規制法案が最終的に妥協または成立せず、従来通りのサプライチェーンが維持された場合、ハードウェア調達を巡る緊張感は後退し、再び単一の巨大モデルの性能競争へと市場の関心が戻る可能性が高い。また、OpenClawやQwen Codeの機能追加も、個別のオープンソースプロジェクトの改善に過ぎず、エンタープライズ領域における標準プラットフォームとしての地位を確立したわけではない。したがって、これらの動きが全体の競争構造を根本から変えたと断定するには、大手クラウド事業者や主要プレイヤーの商用契約に与える影響を慎重に観察する必要がある。",
-        "context": "【次の観測点】\n・米議会における半導体輸出規制法案および防衛認可法案の採決・成立の行方\n・NVIDIAの事業見直しおよびセキュリティ対策に関する追加の公式発表や監査結果\n・オープンソースのコード生成・エージェントツール（Qwen CodeやOpenClawなど）におけるエンタープライズ向け機能の拡張度合い"
+        "body": "【結論】AI産業の主導権争いは、モデルの機能進化そのものから、インフラの物理的制約と国家による規制・調達のコントロールへ急速にシフトしている。本稿で取り上げる材料からは、フロンティアモデルの新型発表と並行して、データセンターの電力・冷却問題、米国の輸出管理や安全保障を巡る政治的ジレンマ、そしてAIエージェントの実行環境を統合するオープンソースの動きが同時に起きていることがわかる。これらは別々のニュースではなく、「巨大化する計算資源と電力需要を、政治と物理制約がどこまで許容するか」という一つの緊張感を形作っている。ビジネスパーソンは、単なるモデルの性能比較ではなく、インフラ調達と規制リスクを前提にした事業判断を迫られている。\n\n【事実】OpenAIはフラグシップモデルとして「GPT-6.3 Astra」を発表し、OpenClawのリリース（v2026.12.10およびv2026.12.12-beta.1）では、このGPT-6.3 AstraのCodexランタイムへの統合や、24時間の持続的推論機能、Notion連携などが実装された。一方でインフラと規制の側面では、米議会において対中半導体輸出管理などの安全保障関連法案が年次国防授権法（NDAA）の審議過程で停滞しているとAxiosが報じている。また、CNBCによると、ハウスインテリジェンス委員会のジョシュ・ゴットハイマー下院議員が、エヌビディア（Nvidia）のジェンスン・フアンCEOのチップ輸出が米国規制に適合しているか懸念を表明した。さらにエネルギーとインフラの物理的負荷を巡り、Axiosは巨大データセンターの電力使用に対する課税案が浮上していることを伝え、TechCrunchはスペースX（SpaceX）の「Colossus」データセンターに対する騒音訴訟や、データセンター冷却用の革新的な大型ヒートポンプを開発するスタートアップ「Karman」の3億2000万ドルの資金調達を報じている。さらにAnthropicの共同創業者トム・ブラウンが、同社の記録的なIPOに続き自身の保有株を米国の子どもたちに贈与すると発表したことも伝えられている。\n\n【解釈】今回の変化は、AIの収益化と拡張性が「ソフトウェアの最適化」の限界を超え、物理的・政治的なボトルネックに直面していることを示している。OpenAIの新型モデルとOpenClawによるエージェントの高度化は、AIの利用価値を確実に引き上げているが、それを支えるデータセンターは巨大な電力需要と騒音問題を生み、住民訴訟や電力課税論議を引き起こしている。スペースX関連の冷却技術への巨額投資は、まさにこの熱排出と電力効率の限界を突破するためのインフラ投資に他ならない。また、議会での規制法案の停滞やNvidiaを巡る輸出管理の議論は、AIがもはや純粋な商用テクノロジーではなく、国家安全保障の核心にあるがゆえの政治的摩擦の現れである。フロンティアモデルの進化スピードと、それを物理的・法的に支えるインフラ・規制の整備スピードのギャップが広がりつつあると読める。ただし、もし次世代の冷却・省電力技術が想定以上に早くコストを下げ、政治的合意が形成されれば、このボトルネックは一時的なものに留まる可能性もある。\n\n【競争の構図】\n【OpenAI】\nフラグシップモデル「GPT-6.3 Astra」を投入し、エージェント環境（Codex等）での持続的な推論・ツール連携機能を強化している。\n→ モデル単体の知能と推論の持続性で先行する優位性を持つ一方、それを駆動するための莫大な計算資源と電力インフラへの依存度を高めている。\n\n【OpenClaw】\nv2026.12.10およびv2026.12.12-beta.1をリリースし、GPT-6.3 Astraのランタイム統合やNotion連携、Web検索機能の取り込みを進めている。\n→ 多様な外部ツールやモデルを統合するオープンなオーケストレーション層としての存在感を高め、ユーザーの流通ハブを握るポジションを固めつつある。\n\n【Nvidia】\nチップの輸出管理遵守を巡り、米下院情報委員会から厳しく動向を注視・追及される立場にある。\n→ 圧倒的なハードウェア供給者としての強さを誇る反面、米国の政治的・安全保障的な規制強化の直接的なターゲットとなり、輸出戦略の変更を迫られるリスクを抱えている。\n\n【SpaceX】\nColossusデータセンターを巡る騒音訴訟への対応（防音壁の建設）と、冷却技術（Karmanへの出資など）への関与を深めている。\n→ AIインフラの物理的限界（熱と騒音）を自前の資本と技術で突破しようとしており、単なる宇宙・通信企業から大規模AIインフラのプレイヤーとしての側面を強めている。",
+        "why_matters": "【日本の実務への示唆】日本企業が今週見直すべきは、単なるLLMの選定ではなく、AI導入における「インフラの調達可能性」と「規制・コンプライアンスの不確実性」に対する耐性である。第一に、データセンターの電力制約や冷却コストがグローバルで高まる中、日本国内でのAI基盤構築やクラウド選定においても、エネルギー効率やサプライチェーンの地政学的リスクをコスト計算に織り込む必要がある。第二に、米国での輸出管理や安全保障を巡る政治的動向は、将来的な半導体やハイエンドAIモデルの調達ルートに影響を与える可能性があるため、特定の米国製ハードウェアや一社のAPIに依存しすぎないマルチモデル・マルチクラウドの冗長性を調達戦略として持っておくべきである。実務に近い判断として、今後は「モデルの賢さ」だけでなく「インフラの持続性と調達リスク」を調達基準の上位に置く見直しが求められる。\n\n【反証・留保】この見立てを過大評価しないための条件として、まず「インフラや規制の制約が、実際のモデルの収益化や普及をどれほど遅らせているか」を冷静に見極める必要がある。もしKarmanのような新興冷却技術や欧州のクリーンテック投資が想定以上のスピードでデータセンターの制約を解消し、さらに米議会の対立が一時的な政治的パフォーマンスに過ぎず早期に法整備や規制の妥協点が見出された場合、インフラや政治による減速効果は最小限に留まる。結果として、ソフトウェアの進化スピードがそのまま市場全体の拡大を牽引し続けるシナリオが崩れることはない。したがって、インフラ問題や規制のニュースが、実際の企業の導入予算やクラウドの稼働率にどの程度具体的な遅延をもたらしているかの実データを確認することが不可欠である。",
+        "context": "【次の観測点】\n・米議会における対中半導体輸出管理および安全保障関連法案の具体的な採決スケジュールと成立の有無\n・大規模データセンターに対する電力課税法案が次期議会で正式に法案化されるかどうかの動向\n・Karman等の新興冷却技術が実際の商用データセンターでどの程度の電力削減とコスト効率を実現するかの実証結果"
       }
     ]
   },
   "raw_articles": [
     {
-      "source": "Analytics Vidhya",
-      "title": "Top 10 Free Courses to Master Agentic AI",
-      "url": "https://www.analyticsvidhya.com/blog/2026/12/free-agentic-ai-courses/",
-      "summary": "AI can now do more than answer questions. It can plan, use tools and complete complex tasks. And as agents become part of everyday work, learning how they work is becoming essential. But the field is moving fast. So where do you start? That’s where our free courses can help. We bring in industry experts [&#8230;]\nThe post Top 10 Free Courses to Master Agentic AI appeared first on Analytics Vidhya.",
-      "published": "2026-12-11 10:41 UTC",
-      "pub_dt": "2026-12-11T10:41:32+00:00"
-    },
-    {
-      "source": "Axios",
-      "title": "State medical boards push for AI oversight",
-      "url": "https://www.axios.com/2026/12/11/clinical-ai-state-guardrails-medical-boards",
-      "summary": "The latest push for new guardrails on medical AI is coming from state medical boards, as the use of autonomous agents in health settings proliferates without an established regulatory framework in place.Why it matters: It's an attempt to update the parameters around clinical care amid a broader debate over whether the tools can supplant doctors. Rapid advances in AI are driving the belief that medical boards have a role regulating tools and technologies, not just the providers that use them.Driv",
-      "published": "2026-12-11 10:30 UTC",
-      "pub_dt": "2026-12-11T10:30:03+00:00"
-    },
-    {
-      "source": "MIT Tech Review",
-      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid&#8230;",
-      "published": "2026-12-11 10:00 UTC",
-      "pub_dt": "2026-12-11T10:00:00+00:00"
-    },
-    {
-      "source": "OpenClaw GitHub",
-      "title": "v2026.12.9",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9",
-      "summary": "OpenClaw 2026.12.9",
-      "published": "2026-12-11 09:53 UTC",
-      "pub_dt": "2026-12-11T09:53:06+00:00"
-    },
-    {
-      "source": "OpenClaw GitHub",
-      "title": "v2026.12.12-beta.1",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.1",
-      "summary": "openclaw 2026.12.12-beta.1",
-      "published": "2026-12-11 09:23 UTC",
-      "pub_dt": "2026-12-11T09:23:20+00:00"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. [&#8230;]",
-      "published": "2026-12-11 09:07 UTC",
-      "pub_dt": "2026-12-11T09:07:13+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "published": "2026-12-11 07:41 UTC",
-      "pub_dt": "2026-12-11T07:41:20+00:00"
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Quantumania: How quantum computers work and why they could threaten digital security",
-      "url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
-      "summary": "Here's how quantum computers could break some of today's encryption and why AI discoveries are prompting companies to upgrade their digital defenses.",
-      "published": "2026-12-11 06:02 UTC",
-      "pub_dt": "2026-12-11T06:02:14+00:00"
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
-      "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
-      "summary": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
-      "published": "2026-12-11 06:00 UTC",
-      "pub_dt": "2026-12-11T06:00:01+00:00"
-    },
-    {
-      "source": "OpenClaw GitHub",
-      "title": "openclaw 2026.12.9-beta.1",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.1",
-      "summary": "2026.12.9-beta.1\nHighlights\n\nInstalled agents: sign in to Antigravity without leaving OpenClaw, and see why the sign-in stopped if it fails. (#210956, #212366) Thanks @obviyus and @daniel-lxs.\nSession history: find commands, failures, and file activity in past conversations. (#212668) Thanks @etzelm.\nPlugins: return to the original conversation after installing a plugin from its card or completing plugin sign-in. (#212869, #212943) Thanks @Patrick-Erichsen.\n\nChanges\n\nModels: add Anthropic Sonnet",
-      "published": "2026-12-11 05:14 UTC",
-      "pub_dt": "2026-12-11T05:14:12+00:00"
-    },
-    {
-      "source": "OpenClaw GitHub",
-      "title": "openclaw 2026.12.8",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.8",
-      "summary": "OpenClaw v2026.12.8\n150 commits · 115 pull requests · 37 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nThanks\n@8000cabbage @alhuwaymil84110-ux @Alix-007 @AmelioMansour @anmol0b @brandon-julio-t @daniel-lxs @etzelm @FtlC-ian @goutamadwant @hannesrudolph @hundredhandsio @ivankuznetsov @jacobtomlinson @jalehman @jaxonparrott ",
-      "published": "2026-12-11 03:26 UTC",
-      "pub_dt": "2026-12-11T03:26:33+00:00"
+      "source": "Wired",
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "published": "2026-12-12 10:30 UTC",
+      "pub_dt": "2026-12-12T10:30:00+00:00"
     },
     {
       "source": "NYTimes Technology",
-      "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
-      "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
-      "summary": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.",
-      "published": "2026-12-11 01:27 UTC",
-      "pub_dt": "2026-12-11T01:27:12+00:00"
+      "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+      "summary": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
+      "published": "2026-12-12 10:00 UTC",
+      "pub_dt": "2026-12-12T10:00:09+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.9",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9",
+      "summary": "OpenClaw v2026.12.9\n2,752 commits · 1,745 pull requests in the contribution record · 201 credited accounts\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nThanks\n@651juan @8000cabbage @a-yeyang @abacha @ace50740-sketch @ada-syntaxsugar @alexph-dev @Alix-007 @AmelioMansour @amolghate11-sketch @angristan @anmol0b @Anurag-5ingh @apolojokas ",
+      "published": "2026-12-12 09:52 UTC",
+      "pub_dt": "2026-12-12T09:52:03+00:00"
+    },
+    {
+      "source": "Qwen GitHub",
+      "title": "Qwen Code Desktop v0.29.10",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.10",
+      "summary": "What's Changed\n\ntest(managed-agent): queue a message before checking the claim's Turn plan by @doudouOUC in #19894\nfix(managed-agent): address Java OpenTelemetry review follow-ups by @doudouOUC in #19896\nperf(core): decode each Hosted journal record once by @doudouOUC in #19888\ndocs(ci): scope the zero-failed-tests claims to the measured steps by @wenshao in #19892\nperf(managed-agent): trim duplicate session, head, and stream row locks by @doudouOUC in #19901\nfix(cli): address Hosted Harness Ope",
+      "published": "2026-12-12 06:09 UTC",
+      "pub_dt": "2026-12-12T06:09:45+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+      "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+      "summary": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
+      "published": "2026-12-12 06:00 UTC",
+      "pub_dt": "2026-12-12T06:00:01+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.10",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.10",
+      "summary": "2026.12.10\nHighlights\n\nChat with GPT-6.3 Astra on a ChatGPT subscription. The bundled Codex runtime now recognizes GPT-6.3 Astra, so turns no longer fail with a \"needs a newer Codex\" error (#218618) Thanks @VictorSesma and @daniel-lxs.\nLet GPT-6.3 Astra keep reasoning across tool calls. Choose Persistent with /think persistent to give Astra one 24-hour deadline that carries across tool calls, compaction and replay, in Codex and on the direct OpenAI Responses API (#218602) Thanks @VACInc, @Romney",
+      "published": "2026-12-12 05:57 UTC",
+      "pub_dt": "2026-12-12T05:57:56+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.12-beta.1",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.1",
+      "summary": "2026.12.12-beta.1\nHighlights\n\nKnowledge can learn from Notion pages through the Learn from Notion scribe (#214877; related #206845) Thanks @gisk0, @jalehman, and @chapati23.\nGoogle AI Ultra subscribers can use Gemini web search without a separate API key; existing search API keys still take precedence (#217680) Thanks @obviyus.\nThe Control UI Sessions hub adds bulk archiving and group and person filters, and Projects shows a grouped list that matches the Sessions view (#214452, #216772; related ",
+      "published": "2026-12-12 02:44 UTC",
+      "pub_dt": "2026-12-12T02:44:01+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including [&#8230;]",
+      "published": "2026-12-11 23:13 UTC",
+      "pub_dt": "2026-12-11T23:13:05+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+      "summary": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+      "published": "2026-12-11 22:29 UTC",
+      "pub_dt": "2026-12-11T22:29:18+00:00"
     },
     {
       "source": "TechCrunch AI",
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-      "published": "2026-12-11 00:55 UTC",
-      "pub_dt": "2026-12-11T00:55:42+00:00"
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "published": "2026-12-11 20:57 UTC",
+      "pub_dt": "2026-12-11T20:57:05+00:00"
     },
     {
-      "source": "Wired",
-      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-      "published": "2026-12-11 00:00 UTC",
-      "pub_dt": "2026-12-11T00:00:13+00:00"
+      "source": "Axios",
+      "title": "Bipartisan AI safeguards jammed by Congress",
+      "url": "https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress",
+      "summary": "Congressional dysfunction is delaying even the earliest, bipartisan efforts to keep sensitive computer chips out of China.Several AI national security bills were on track to pass with the annual National Defense Authorization Act, but senators now worry they may get kicked down the road.Why it matters: Government and industry are pleading for action. But it's a sign of the hurdles ahead in getting a slow, divided Congress to regulate a technology that's evolving at lightning speed.There's also b",
+      "published": "2026-12-11 20:37 UTC",
+      "pub_dt": "2026-12-11T20:37:21+00:00"
     },
     {
-      "source": "Wired",
-      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-      "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
-      "published": "2026-12-10 23:21 UTC",
-      "pub_dt": "2026-12-10T23:21:20+00:00"
+      "source": "CNBC Tech",
+      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+      "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+      "summary": "OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.",
+      "published": "2026-12-11 19:00 UTC",
+      "pub_dt": "2026-12-11T19:00:01+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major [&#8230;]",
+      "published": "2026-12-11 19:00 UTC",
+      "pub_dt": "2026-12-11T19:00:00+00:00"
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "published": "2026-12-11 19:00 UTC",
+      "pub_dt": "2026-12-11T19:00:00+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "Fast food's latest selling point? Feeling like a kid again",
+      "url": "https://www.axios.com/2026/12/11/fast-food-holiday-meals-toys-adults-collectibles",
+      "summary": "Fast-food chains are putting a grown-up spin on kids' meals this holiday season, enticing adults with everything from collectible socks to Snoopy hats. The big picture: Chains are betting that a little childhood nostalgia can get adults through their doors or drive-thrus — even if it costs them a few extra dollars. What's inside: Several fast-food chains are drawing inspiration from childhood favorites for their latest promotions.McDonald's is encouraging \"Home Alone\" fans to \"leave adulthood be",
+      "published": "2026-12-11 18:30 UTC",
+      "pub_dt": "2026-12-11T18:30:20+00:00"
     }
   ]
 }
