@@ -1,0 +1,233 @@
+{
+  "timestamp": "2026-12-13T17:58:26.483299+09:00",
+  "time_slot": "夕方",
+  "summary": {
+    "headline": "AIの成長痛と社会的摩擦が交差する転換点",
+    "thesis": "フロンティアAIの導入と収益化に減速が見え始める中、政治的・セキュリティ的圧力とインフラ摩擦が重なり、技術の主導権争いは新たな局面に入っている。",
+    "opening": "【結論】AI技術の単なる性能向上の時代から、実社会での摩擦、コスト、そして政治・安全保障の壁に直面する「実装の試練期」へと競争のルールが移り変わり始めている。本日は、OpenAIの収益鈍化や環境・セキュリティの懸念、そして政界からの警告など、一見バラバラに見える複数のインシデントを一連の動向として捉え、各社が直面する現実のコストと社会的なしっぺ返しの構造を読み解く。",
+    "what_happened": "【事実】テック業界の足元では、ビジネス上の指標と社会的摩擦を示す複数の事象が観測されている。TechCrunchの報道によれば、OpenAIは11月の収益ターゲットの多くを達成できず、主要な収益成長に減速が見られる。同時に、OpenClawのGitHubリリース（v2026.12.12-beta.2など）では、GPT-6.3 AstraやCodexランタイムの統合が進み、エージェント向けの構造化された変更履歴（Changelog）の提供など、開発者向けの自動化・効率化ツールとしての実装が進んでいる。しかし社会的には、AxiosやWiredが報じるように、AIを活用したサイバー攻撃やセキュリティインシデントが日常化し、元CISA長官のジェン・イースタリー氏などが「閉ざされゆく危険の窓」について警鐘を鳴らしている。さらに、OpenAIが発表した新しい環境負荷レポートでは、1回のChatGPTクエリが中央値で0.33ワット時のエネルギーを消費することが開示されたが、その計測方法を巡ってThe Vergeなどから精査の目が向けられている。政治・規制面では、米国のバイスプレジデント候補であるバンス氏がビジネス・ラウンドテーブルのCEOらに対し、AIによる生産性向上で得られた富を労働者と共有しなければ反発（レボリューション）を招くと警告を発した（Axios報道）。さらに、元OpenAIやAnthropicの安全性確保を担当していた内部関係者らが、フロンティアAIの開発ペースを緩めさせるための法整備を求めて議員らに働きかけ始めている（TechCrunch報道）。WhatsAppなどのプロダクトレベルでも、デバイス上で動作するAI詐欺検知ツールが導入されるなど、実用面での防御ニーズが高まっている（Wired報道）。",
+    "why_now": "【解釈】今回の変化は、AIの収益化モデルとインフラ・社会受容性の限界が同時に表面化したことに起因する。OpenAIの収益鈍化は、モデルの規模拡大だけでは従来の過大な期待や投資回収ペースを正当化できなくなりつつあることを示唆している。これに加え、エネルギー消費や環境負荷の開示、AIを悪用したサイバー攻撃の急増は、技術の「負の外部性」を無視できなくしている点をついている。政治家や元安全性担当者が規制や富の分配を声高に主張し始めたのは、AI産業がもはや単なるシリコンバレーの実験場ではなく、雇用や国家安全保障に直結するインフラとなったからである。つまり、競争の主導権は「いかに賢いモデルを作るか」という純粋な技術的優劣から、「社会的な摩擦を最小化し、インフラや規制のコストを吸収しながら持続的にスケールさせられるか」というガバナンスと経済性の力学へとシフトしていると読める。",
+    "counterpoint": "【反証・留保】もし、OpenAIの収益鈍化が一時的な季節要因や特定の大型契約のズレに過ぎず、次世代モデルのリリースによって再び爆発的な成長軌道に乗った場合、あるいはデータセンターの電力制約を突破する革新的なエネルギー供給スキームが突如として確立された場合、この「成長痛と規制の壁」という見立ては過大評価に終わる可能性がある。また、セキュリティ上の脅威や政治的プレッシャーが既存のクラウド大手の寡占体制を崩すほどの決定的な打撃にならず、巨大テックがそのままコンプライアンスの枠組みを牛耳る結果に終わるならば、構造的な勝者は変わらない。",
+    "japan_impact": "【日本の実務への示唆】日本企業は、単に「高精度なLLMをどう業務に組み込むか」という表層的なPoCから脱却し、コスト、セキュリティ、そして社会受容性の管理を前提としたAI調達基準の見直しを急ぐべきである。特に、AIのエネルギー消費や、悪意あるエージェントによるサイバーリスク、さらには社内導入に伴う雇用・報酬面の社内合意形成は、もはやIT部門だけでなく経営陣が直面する経営課題となっている。オープンソースやOpenRouter等の多様な経路を活用しつつ、ベンダーの収益動向やガバナンス体制の変化に耐えうる柔軟な調達・リスク管理体制の構築が、日本企業の実務において不可欠な判断基準となる。",
+    "company_positions": [
+      {
+        "company": "OpenAI",
+        "status": "収益目標の未達（減速）が報じられ、環境負荷データの開示や次世代モデル（GPT-6.3 Astra等）の統合をOpenClaw等のエコシステムを通じて進めている。",
+        "implication": "技術的な先進性を維持する一方で、投資回収のプレッシャーと社会的・環境的批判の矢面に立っており、収益モデルの持続可能性を証明する責任が重くなっている。"
+      },
+      {
+        "company": "Anthropic",
+        "status": "元安全性内部関係者による立法府への働きかけなど、安全性を巡るガバナンス圧力の渦中にある。",
+        "implication": "フロンティアAIの開発競争において倫理や安全性を売りにしてきたが、規制強化の波が自らの開発スピードを制約するリスクと表裏一体である。"
+      }
+    ],
+    "next_signals": [
+      "OpenAIをはじめとする主要AIラボの次四半期における収益回復の有無と、価格改定の動向",
+      "米国議会におけるAI安全性・労働分配に関する具体的な法案の提出と審議状況",
+      "AIエージェントの自律稼働に伴うサイバーセキュリティインシデントの発生頻度と、それに伴うプラットフォーム側の防御策の強化度合い"
+    ],
+    "sources": [
+      {
+        "title": "OpenClaw GitHub｜openclaw 2026.12.12-beta.2",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.2"
+      },
+      {
+        "title": "Axios｜AI-fueled chaos marches into everyday life",
+        "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life"
+      },
+      {
+        "title": "TechCrunch AI｜OpenAI reportedly sees major revenue slowdown",
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+      },
+      {
+        "title": "Axios｜Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains",
+        "url": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains"
+      },
+      {
+        "title": "TechCrunch AI｜Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+      },
+      {
+        "title": "The Verge AI｜OpenAI’s new water and power numbers are missing the big picture",
+        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+      }
+    ],
+    "news_summary": "フロンティアAIの導入と収益化に減速が見え始める中、政治的・セキュリティ的圧力とインフラ摩擦が重なり、技術の主導権争いは新たな局面に入っている。\n\n【事実】テック業界の足元では、ビジネス上の指標と社会的摩擦を示す複数の事象が観測されている。TechCrunchの報道によれば、OpenAIは11月の収益ターゲットの多くを達成できず、主要な収益成長に減速が見られる。同時に、OpenClawのGitHubリリース（v2026.12.12-beta.2など）では、GPT-6.3 AstraやCodexランタイムの統合が進み、エージェント向けの構造化された変更履歴（Changelog）の提供など、開発者向けの自動化・効率化ツールとしての実装が進んでいる。しかし社会的には、AxiosやWiredが報じるように、AIを活用したサイバー攻撃やセキュリティインシデントが日常化し、元CISA長官のジェン・イースタリー氏などが「閉ざされゆく危険の窓」について警鐘を鳴らしている。さらに、OpenAIが発表した新しい環境負荷レポートでは、1回のChatGPTクエリが中央値で0.33ワット時のエネルギーを消費することが開示されたが、その計測方法を巡ってThe Vergeなどから精査の目が向けられている。政治・規制面では、米国のバイスプレジデント候補であるバンス氏がビジネス・ラウンドテーブルのCEOらに対し、AIによる生産性向上で得られた富を労働者と共有しなければ反発（レボリューション）を招くと警告を発した（Axios報道）。さらに、元OpenAIやAnthropicの安全性確保を担当していた内部関係者らが、フロンティアAIの開発ペースを緩めさせるための法整備を求めて議員らに働きかけ始めている（TechCrunch報道）。WhatsAppなどのプロダクトレベルでも、デバイス上で動作するAI詐欺検知ツールが導入されるなど、実用面での防御ニーズが高まっている（Wired報道）。",
+    "opinion_summary": "【解釈】今回の変化は、AIの収益化モデルとインフラ・社会受容性の限界が同時に表面化したことに起因する。OpenAIの収益鈍化は、モデルの規模拡大だけでは従来の過大な期待や投資回収ペースを正当化できなくなりつつあることを示唆している。これに加え、エネルギー消費や環境負荷の開示、AIを悪用したサイバー攻撃の急増は、技術の「負の外部性」を無視できなくしている点をついている。政治家や元安全性担当者が規制や富の分配を声高に主張し始めたのは、AI産業がもはや単なるシリコンバレーの実験場ではなく、雇用や国家安全保障に直結するインフラとなったからである。つまり、競争の主導権は「いかに賢いモデルを作るか」という純粋な技術的優劣から、「社会的な摩擦を最小化し、インフラや規制のコストを吸収しながら持続的にスケールさせられるか」というガバナンスと経済性の力学へとシフトしていると読める。",
+    "sentiment": {
+      "positive": "",
+      "negative": "【反証・留保】もし、OpenAIの収益鈍化が一時的な季節要因や特定の大型契約のズレに過ぎず、次世代モデルのリリースによって再び爆発的な成長軌道に乗った場合、あるいはデータセンターの電力制約を突破する革新的なエネルギー供給スキームが突如として確立された場合、この「成長痛と規制の壁」という見立ては過大評価に終わる可能性がある。また、セキュリティ上の脅威や政治的プレッシャーが既存のクラウド大手の寡占体制を崩すほどの決定的な打撃にならず、巨大テックがそのままコンプライアンスの枠組みを牛耳る結果に終わるならば、構造的な勝者は変わらない。",
+      "neutral": "事実と分析を分けて掲載しています。"
+    },
+    "top_articles": [
+      {
+        "rank": 1,
+        "title": "OpenClaw GitHub｜openclaw 2026.12.12-beta.2",
+        "source": "OpenClaw GitHub",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.2",
+        "point": "2026.12.12-beta.2\nHighlights\n\nUse GPT-6.3 Astra with the bundled Codex runtime and select Persistent reasoning on suppor"
+      },
+      {
+        "rank": 2,
+        "title": "Axios｜AI-fueled chaos marches into everyday life",
+        "source": "Axios",
+        "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
+        "point": "This week, we got a look at our new normal of tech-induced chaos — a steady drumbeat of scary, disruptive and increasing"
+      },
+      {
+        "rank": 3,
+        "title": "TechCrunch AI｜OpenAI reportedly sees major revenue slowdown",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "point": "OpenAI reportedly missed most of its revenue targets in November."
+      },
+      {
+        "rank": 4,
+        "title": "Axios｜Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains",
+        "source": "Axios",
+        "url": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains",
+        "point": "MIAMI — Vice President Vance will tell an audience of the world's most powerful CEOs on Saturday that they must share AI"
+      },
+      {
+        "rank": 5,
+        "title": "TechCrunch AI｜Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "point": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concern"
+      }
+    ],
+    "joho_picks": [
+      {
+        "headline": "AIの成長痛と社会的摩擦が交差する転換点",
+        "source_title": "中心テーマ型編集記事",
+        "source_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.2",
+        "source_name": "AI News Daily編集部",
+        "body": "【結論】AI技術の単なる性能向上の時代から、実社会での摩擦、コスト、そして政治・安全保障の壁に直面する「実装の試練期」へと競争のルールが移り変わり始めている。本日は、OpenAIの収益鈍化や環境・セキュリティの懸念、そして政界からの警告など、一見バラバラに見える複数のインシデントを一連の動向として捉え、各社が直面する現実のコストと社会的なしっぺ返しの構造を読み解く。\n\n【事実】テック業界の足元では、ビジネス上の指標と社会的摩擦を示す複数の事象が観測されている。TechCrunchの報道によれば、OpenAIは11月の収益ターゲットの多くを達成できず、主要な収益成長に減速が見られる。同時に、OpenClawのGitHubリリース（v2026.12.12-beta.2など）では、GPT-6.3 AstraやCodexランタイムの統合が進み、エージェント向けの構造化された変更履歴（Changelog）の提供など、開発者向けの自動化・効率化ツールとしての実装が進んでいる。しかし社会的には、AxiosやWiredが報じるように、AIを活用したサイバー攻撃やセキュリティインシデントが日常化し、元CISA長官のジェン・イースタリー氏などが「閉ざされゆく危険の窓」について警鐘を鳴らしている。さらに、OpenAIが発表した新しい環境負荷レポートでは、1回のChatGPTクエリが中央値で0.33ワット時のエネルギーを消費することが開示されたが、その計測方法を巡ってThe Vergeなどから精査の目が向けられている。政治・規制面では、米国のバイスプレジデント候補であるバンス氏がビジネス・ラウンドテーブルのCEOらに対し、AIによる生産性向上で得られた富を労働者と共有しなければ反発（レボリューション）を招くと警告を発した（Axios報道）。さらに、元OpenAIやAnthropicの安全性確保を担当していた内部関係者らが、フロンティアAIの開発ペースを緩めさせるための法整備を求めて議員らに働きかけ始めている（TechCrunch報道）。WhatsAppなどのプロダクトレベルでも、デバイス上で動作するAI詐欺検知ツールが導入されるなど、実用面での防御ニーズが高まっている（Wired報道）。\n\n【解釈】今回の変化は、AIの収益化モデルとインフラ・社会受容性の限界が同時に表面化したことに起因する。OpenAIの収益鈍化は、モデルの規模拡大だけでは従来の過大な期待や投資回収ペースを正当化できなくなりつつあることを示唆している。これに加え、エネルギー消費や環境負荷の開示、AIを悪用したサイバー攻撃の急増は、技術の「負の外部性」を無視できなくしている点をついている。政治家や元安全性担当者が規制や富の分配を声高に主張し始めたのは、AI産業がもはや単なるシリコンバレーの実験場ではなく、雇用や国家安全保障に直結するインフラとなったからである。つまり、競争の主導権は「いかに賢いモデルを作るか」という純粋な技術的優劣から、「社会的な摩擦を最小化し、インフラや規制のコストを吸収しながら持続的にスケールさせられるか」というガバナンスと経済性の力学へとシフトしていると読める。\n\n【競争の構図】\n【OpenAI】\n収益目標の未達（減速）が報じられ、環境負荷データの開示や次世代モデル（GPT-6.3 Astra等）の統合をOpenClaw等のエコシステムを通じて進めている。\n→ 技術的な先進性を維持する一方で、投資回収のプレッシャーと社会的・環境的批判の矢面に立っており、収益モデルの持続可能性を証明する責任が重くなっている。\n\n【Anthropic】\n元安全性内部関係者による立法府への働きかけなど、安全性を巡るガバナンス圧力の渦中にある。\n→ フロンティアAIの開発競争において倫理や安全性を売りにしてきたが、規制強化の波が自らの開発スピードを制約するリスクと表裏一体である。",
+        "why_matters": "【日本の実務への示唆】日本企業は、単に「高精度なLLMをどう業務に組み込むか」という表層的なPoCから脱却し、コスト、セキュリティ、そして社会受容性の管理を前提としたAI調達基準の見直しを急ぐべきである。特に、AIのエネルギー消費や、悪意あるエージェントによるサイバーリスク、さらには社内導入に伴う雇用・報酬面の社内合意形成は、もはやIT部門だけでなく経営陣が直面する経営課題となっている。オープンソースやOpenRouter等の多様な経路を活用しつつ、ベンダーの収益動向やガバナンス体制の変化に耐えうる柔軟な調達・リスク管理体制の構築が、日本企業の実務において不可欠な判断基準となる。\n\n【反証・留保】もし、OpenAIの収益鈍化が一時的な季節要因や特定の大型契約のズレに過ぎず、次世代モデルのリリースによって再び爆発的な成長軌道に乗った場合、あるいはデータセンターの電力制約を突破する革新的なエネルギー供給スキームが突如として確立された場合、この「成長痛と規制の壁」という見立ては過大評価に終わる可能性がある。また、セキュリティ上の脅威や政治的プレッシャーが既存のクラウド大手の寡占体制を崩すほどの決定的な打撃にならず、巨大テックがそのままコンプライアンスの枠組みを牛耳る結果に終わるならば、構造的な勝者は変わらない。",
+        "context": "【次の観測点】\n・OpenAIをはじめとする主要AIラボの次四半期における収益回復の有無と、価格改定の動向\n・米国議会におけるAI安全性・労働分配に関する具体的な法案の提出と審議状況\n・AIエージェントの自律稼働に伴うサイバーセキュリティインシデントの発生頻度と、それに伴うプラットフォーム側の防御策の強化度合い"
+      }
+    ]
+  },
+  "raw_articles": [
+    {
+      "source": "NYTimes Technology",
+      "title": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
+      "url": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html",
+      "summary": "A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a pop-culture figure. The cash prize was $100.",
+      "published": "2026-12-12 23:53 UTC",
+      "pub_dt": "2026-12-12T23:53:21+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.12-beta.2",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.2",
+      "summary": "2026.12.12-beta.2\nHighlights\n\nUse GPT-6.3 Astra with the bundled Codex runtime and select Persistent reasoning on supported OpenClaw routes. OpenClaw keeps Astra’s supported context and speed settings (#218671, #218618, #218616, #218626; related #218613, #218621) Thanks @VACInc, @VictorSesma, @daniel-lxs, and @vyctorbrzezowski.\nChats and agents with an incompatible saved Access choice can continue with compatible Access, without automatically raising privileges or saving a misleading choice when",
+      "published": "2026-12-12 21:04 UTC",
+      "pub_dt": "2026-12-12T21:04:23+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [&#8230;]",
+      "published": "2026-12-12 19:13 UTC",
+      "pub_dt": "2026-12-12T19:13:02+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "published": "2026-12-12 18:00 UTC",
+      "pub_dt": "2026-12-12T18:00:00+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "published": "2026-12-12 17:27 UTC",
+      "pub_dt": "2026-12-12T17:27:55+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [&#8230;]",
+      "published": "2026-12-12 17:24 UTC",
+      "pub_dt": "2026-12-12T17:24:57+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.10",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.10",
+      "summary": "OpenClaw v2026.12.10\n12 commits · 9 pull requests · 6 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nThanks\n@daniel-lxs @obviyus @RomneyDa @VACInc @VictorSesma @vyctorbrzezowski\nComplete contribution record\nTagged contribution record · Persistent reasoning for GPT-6.3 Astra (#218671)\nRelease verification\n\nnpm package: https",
+      "published": "2026-12-12 16:36 UTC",
+      "pub_dt": "2026-12-12T16:36:04+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains",
+      "url": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains",
+      "summary": "MIAMI — Vice President Vance will tell an audience of the world's most powerful CEOs on Saturday that they must share AI gains with their workers or risk a \"revolution\" against American wealth and power.\"Super intelligence will cause productivity to explode,\" Vance says in remarks prepared for the Business Roundtable (BRT), made up of 250+ CEOs of the nation's biggest companies. \"But if that boom in productivity isn't accompanied by an increase in workers' wages, we'll have a revolution on our h",
+      "published": "2026-12-12 13:43 UTC",
+      "pub_dt": "2026-12-12T13:43:03+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+      "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+      "summary": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
+      "published": "2026-12-12 13:00 UTC",
+      "pub_dt": "2026-12-12T13:00:01+00:00"
+    },
+    {
+      "source": "Wired",
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+      "published": "2026-12-12 13:00 UTC",
+      "pub_dt": "2026-12-12T13:00:00+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet [&#8230;]",
+      "published": "2026-12-12 12:00 UTC",
+      "pub_dt": "2026-12-12T12:00:00+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "AI-fueled chaos marches into everyday life",
+      "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
+      "summary": "This week, we got a look at our new normal of tech-induced chaos — a steady drumbeat of scary, disruptive and increasingly consequential hacks, outages and security breaches.All year, heads of the top AI labs, alongside intel and cyber experts, have been warning us about what's coming as AI rapidly advances. This is what they're talking about.Why it matters: You might not feel it yet. But that's starting to depend more and more on which state you live in or which company handles your money or wh",
+      "published": "2026-12-12 11:00 UTC",
+      "pub_dt": "2026-12-12T11:00:05+00:00"
+    },
+    {
+      "source": "Wired",
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "published": "2026-12-12 10:30 UTC",
+      "pub_dt": "2026-12-12T10:30:00+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+      "summary": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
+      "published": "2026-12-12 10:00 UTC",
+      "pub_dt": "2026-12-12T10:00:09+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.9",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9",
+      "summary": "OpenClaw v2026.12.9\n2,752 commits · 1,745 pull requests in the contribution record · 201 credited accounts\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nThanks\n@651juan @8000cabbage @a-yeyang @abacha @ace50740-sketch @ada-syntaxsugar @alexph-dev @Alix-007 @AmelioMansour @amolghate11-sketch @angristan @anmol0b @Anurag-5ingh @apolojokas ",
+      "published": "2026-12-12 09:52 UTC",
+      "pub_dt": "2026-12-12T09:52:03+00:00"
+    }
+  ]
+}
