@@ -1,233 +1,242 @@
 {
-  "timestamp": "2026-12-13T17:58:26.483299+09:00",
-  "time_slot": "夕方",
+  "timestamp": "2026-12-16T18:24:31.630299+09:00",
+  "time_slot": "夜",
   "summary": {
-    "headline": "AIの成長痛と社会的摩擦が交差する転換点",
-    "thesis": "フロンティアAIの導入と収益化に減速が見え始める中、政治的・セキュリティ的圧力とインフラ摩擦が重なり、技術の主導権争いは新たな局面に入っている。",
-    "opening": "【結論】AI技術の単なる性能向上の時代から、実社会での摩擦、コスト、そして政治・安全保障の壁に直面する「実装の試練期」へと競争のルールが移り変わり始めている。本日は、OpenAIの収益鈍化や環境・セキュリティの懸念、そして政界からの警告など、一見バラバラに見える複数のインシデントを一連の動向として捉え、各社が直面する現実のコストと社会的なしっぺ返しの構造を読み解く。",
-    "what_happened": "【事実】テック業界の足元では、ビジネス上の指標と社会的摩擦を示す複数の事象が観測されている。TechCrunchの報道によれば、OpenAIは11月の収益ターゲットの多くを達成できず、主要な収益成長に減速が見られる。同時に、OpenClawのGitHubリリース（v2026.12.12-beta.2など）では、GPT-6.3 AstraやCodexランタイムの統合が進み、エージェント向けの構造化された変更履歴（Changelog）の提供など、開発者向けの自動化・効率化ツールとしての実装が進んでいる。しかし社会的には、AxiosやWiredが報じるように、AIを活用したサイバー攻撃やセキュリティインシデントが日常化し、元CISA長官のジェン・イースタリー氏などが「閉ざされゆく危険の窓」について警鐘を鳴らしている。さらに、OpenAIが発表した新しい環境負荷レポートでは、1回のChatGPTクエリが中央値で0.33ワット時のエネルギーを消費することが開示されたが、その計測方法を巡ってThe Vergeなどから精査の目が向けられている。政治・規制面では、米国のバイスプレジデント候補であるバンス氏がビジネス・ラウンドテーブルのCEOらに対し、AIによる生産性向上で得られた富を労働者と共有しなければ反発（レボリューション）を招くと警告を発した（Axios報道）。さらに、元OpenAIやAnthropicの安全性確保を担当していた内部関係者らが、フロンティアAIの開発ペースを緩めさせるための法整備を求めて議員らに働きかけ始めている（TechCrunch報道）。WhatsAppなどのプロダクトレベルでも、デバイス上で動作するAI詐欺検知ツールが導入されるなど、実用面での防御ニーズが高まっている（Wired報道）。",
-    "why_now": "【解釈】今回の変化は、AIの収益化モデルとインフラ・社会受容性の限界が同時に表面化したことに起因する。OpenAIの収益鈍化は、モデルの規模拡大だけでは従来の過大な期待や投資回収ペースを正当化できなくなりつつあることを示唆している。これに加え、エネルギー消費や環境負荷の開示、AIを悪用したサイバー攻撃の急増は、技術の「負の外部性」を無視できなくしている点をついている。政治家や元安全性担当者が規制や富の分配を声高に主張し始めたのは、AI産業がもはや単なるシリコンバレーの実験場ではなく、雇用や国家安全保障に直結するインフラとなったからである。つまり、競争の主導権は「いかに賢いモデルを作るか」という純粋な技術的優劣から、「社会的な摩擦を最小化し、インフラや規制のコストを吸収しながら持続的にスケールさせられるか」というガバナンスと経済性の力学へとシフトしていると読める。",
-    "counterpoint": "【反証・留保】もし、OpenAIの収益鈍化が一時的な季節要因や特定の大型契約のズレに過ぎず、次世代モデルのリリースによって再び爆発的な成長軌道に乗った場合、あるいはデータセンターの電力制約を突破する革新的なエネルギー供給スキームが突如として確立された場合、この「成長痛と規制の壁」という見立ては過大評価に終わる可能性がある。また、セキュリティ上の脅威や政治的プレッシャーが既存のクラウド大手の寡占体制を崩すほどの決定的な打撃にならず、巨大テックがそのままコンプライアンスの枠組みを牛耳る結果に終わるならば、構造的な勝者は変わらない。",
-    "japan_impact": "【日本の実務への示唆】日本企業は、単に「高精度なLLMをどう業務に組み込むか」という表層的なPoCから脱却し、コスト、セキュリティ、そして社会受容性の管理を前提としたAI調達基準の見直しを急ぐべきである。特に、AIのエネルギー消費や、悪意あるエージェントによるサイバーリスク、さらには社内導入に伴う雇用・報酬面の社内合意形成は、もはやIT部門だけでなく経営陣が直面する経営課題となっている。オープンソースやOpenRouter等の多様な経路を活用しつつ、ベンダーの収益動向やガバナンス体制の変化に耐えうる柔軟な調達・リスク管理体制の構築が、日本企業の実務において不可欠な判断基準となる。",
+    "headline": "AIの意思決定モデルと自動化基盤が移行する現場",
+    "thesis": "フロンティアモデルの高度化は、単なる能力向上ではなく、「人間の判断コスト」と「自律型エージェントの運用制御」を巡る実務的な主導権の争点へとシフトしている。",
+    "opening": "【結論】AI競争の主軸は、汎用的な知能の高さを示すフェーズから、実運用における意思決定モデルの制御と、開発・テストの自動化インフラを誰が握るかという局面に移行した。本稿では、OpenAIの動向やGoogle DeepMindの新モデル、オープンソースの自動化ツール群、そして規制やセキュリティテスト市場の動きを束ね、今日の材料が示す競争のルール変更を読み解く。単なる機能の優劣ではなく、コストや流通、安全性の担保を巡る構造変化をビジネスパーソンの視点から捉え直す。",
+    "what_happened": "【事実】OpenAIは公式ブログにおいて、アドバイスを受け取るコストと人間による最終的な「判断（judgement）」の間に残る余地について「The judgement bubble」で分析するとともに、GPT-6 Cyberを用いた動的な脆弱性解析（Dynamic Weird Machine Programming）によりNGINXのHTTP/2の脆弱性を評価した事例を公開した。また、CNBCの報道によれば、OpenAIのSam Altman氏とGreg Brockman氏はワシントンD.C.で安全性基準や連邦新機関の設立に向けた規制の枠組み作りを模索している。一方、Google DeepMindは科学研究を加速させる「Gemini 4」およびフロンティア意思決定モデルである「Gemini Decision 2」を発表し、科学分野でのAI利用データ（AI in Science: Early insights）や経済アトラス（AI & Economy ATLAS v2.0）を公開した。開発者エコシステム側では、Qwenの「Qwen Code Desktop v0.30.3」がWebシェルやセッション管理の改善をリリースし、OpenClaw（v2026.12.15-beta.2等）はACP（Agent Client Protocol）を通じたエージェントの割り込み制御やGatewayの再起動機能を拡張している。さらに、AIの不正・脆弱性テストを手がけるスタートアップのIrregularが2億ドルを調達したことが報じられている。",
+    "why_now": "【解釈】今回の動きは、AIの価値が「推論の出力精度」そのものから、「複雑化するエージェントの自律稼働をどう管理・監査するか」という運用レイヤーへ移動していることを示している。OpenAIが高度なサイバー脆弱性評価と連邦規制への働きかけを同時に進める背景には、システムが自律的に脆弱性を突くリスクが高まる中で、安全性の主導権を握り、監査機関や大企業へのロックインを強める狙いがある。他方で、Google DeepMindは「Gemini Decision 2」や科学分野への特化を通じて、実社会の巨大な意思決定プロセスや研究開発データにモデルを深く組み込もうとしている。また、OpenClawやQwen Codeに見られるエージェントの割り込み・セッション管理の進化は、開発現場において人間がAIを「監視する存在」から「リアルタイムで方向修正するディレクター」へと役割を変えつつあることを物語っている。テスト自動化やセキュリティを担うIrregularの巨額調達も含め、市場は「生成するAI」から「制御・検証するAI」へ資本を投下し始めている。",
+    "counterpoint": "【反証・留保】この見立てが過大評価であるとするならば、それはエージェントの自律制御やセキュリティテストの需要が、個別の開発現場のニッチな課題にとどまり、全社的なITインフラの標準として定着しなかった場合である。また、政府主導の規制やAI安全基準の策定が政治的な停滞に陥ったり、主要プレイヤー間の法規制を巡る利害対立によって標準化が遅れたりすれば、オープンソースのエージェントツール群や中国発の軽量・高速な開発環境（Qwen等）がフラグメント（断片化）されたまま普及し、中央集権的なプラットフォーマーの統制力が相対的に低下する可能性もある。",
+    "japan_impact": "【日本の実務への示唆】日本企業は、生成AIの「導入による効率化」の検証を終え、今後は「自律型エージェントの誤作動リスク」と「意思決定プロセスの監査体制」の構築にリソースを振り向ける必要がある。特に、OpenClawやQwen Codeで見られるような、エージェントの実行中に人間が割り込んで指示を修正する運用インターフェースや、セキュリティテストツール（Irregular等に代表される検証体制）の導入を前提とした開発ガバナンスの見直しが急務となる。単にAPIを組み込むだけでなく、エージェントが下す判断のプロセスやコスト構造をどうモニタリングするかという調達・管理基準の策定に直ちに着手すべきである。",
     "company_positions": [
       {
         "company": "OpenAI",
-        "status": "収益目標の未達（減速）が報じられ、環境負荷データの開示や次世代モデル（GPT-6.3 Astra等）の統合をOpenClaw等のエコシステムを通じて進めている。",
-        "implication": "技術的な先進性を維持する一方で、投資回収のプレッシャーと社会的・環境的批判の矢面に立っており、収益モデルの持続可能性を証明する責任が重くなっている。"
+        "status": "高度なサイバー攻撃・脆弱性評価の自動化を進めつつ、ワシントンD.C.での規制枠組みの主導を試みている。",
+        "implication": "安全性の基準作りをリードすることで、技術的優位性を法規制やプラットフォームの信頼性に結びつけ、エンタープライズ市場での囲い込みを強める狙いがある。"
       },
       {
-        "company": "Anthropic",
-        "status": "元安全性内部関係者による立法府への働きかけなど、安全性を巡るガバナンス圧力の渦中にある。",
-        "implication": "フロンティアAIの開発競争において倫理や安全性を売りにしてきたが、規制強化の波が自らの開発スピードを制約するリスクと表裏一体である。"
+        "company": "Google / DeepMind",
+        "status": "「Gemini 4」や「Gemini Decision 2」を通じ、科学研究およびフロンティアの意思決定領域への適用を加速させている。",
+        "implication": "単なる汎用チャットボットから脱却し、専門的な科学データや経済アトラスを基盤とした高単価な意思決定インフラとしての地位を固めつつある。"
+      },
+      {
+        "company": "OpenClaw / Qwen陣営",
+        "status": "オープンソースおよびデスクトップ環境において、エージェントの割り込み制御やセッション自動化機能を矢継ぎ早に実装している。",
+        "implication": "開発現場におけるエージェントの「実用的な運用性」を高めることで、クローズドな商用モデルに対抗する実務的な流通経路を確保している。"
       }
     ],
     "next_signals": [
-      "OpenAIをはじめとする主要AIラボの次四半期における収益回復の有無と、価格改定の動向",
-      "米国議会におけるAI安全性・労働分配に関する具体的な法案の提出と審議状況",
-      "AIエージェントの自律稼働に伴うサイバーセキュリティインシデントの発生頻度と、それに伴うプラットフォーム側の防御策の強化度合い"
+      "米連邦機関や規制当局によるAI安全基準および新機関設立の具体的な法案化の動き",
+      "オープンソースのエージェントクライアント（OpenClaw等）におけるエンタープライズ向けガバナンス機能の拡張度合い",
+      "Googleの「Gemini Decision 2」や科学特化モデルの外部企業における実導入事例と費用対効果の開示"
     ],
     "sources": [
       {
-        "title": "OpenClaw GitHub｜openclaw 2026.12.12-beta.2",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.2"
+        "title": "OpenAI News｜The judgement bubble",
+        "url": "https://openai.com/index/the-judgement-bubble"
       },
       {
-        "title": "Axios｜AI-fueled chaos marches into everyday life",
-        "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life"
+        "title": "Qwen GitHub｜Qwen Code Desktop v0.30.3",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.3"
       },
       {
-        "title": "TechCrunch AI｜OpenAI reportedly sees major revenue slowdown",
-        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        "title": "OpenAI News｜Dynamic Weird Machine Programming",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming"
       },
       {
-        "title": "Axios｜Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains",
-        "url": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains"
+        "title": "Google DeepMind｜Gemini Decision 2: A frontier decision model",
+        "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
       },
       {
-        "title": "TechCrunch AI｜Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+        "title": "OpenClaw GitHub｜openclaw 2026.12.15-beta.1",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.1"
       },
       {
-        "title": "The Verge AI｜OpenAI’s new water and power numbers are missing the big picture",
-        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+        "title": "CNBC Tech｜OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+        "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
+      },
+      {
+        "title": "CNBC Tech｜AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+        "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html"
       }
     ],
-    "news_summary": "フロンティアAIの導入と収益化に減速が見え始める中、政治的・セキュリティ的圧力とインフラ摩擦が重なり、技術の主導権争いは新たな局面に入っている。\n\n【事実】テック業界の足元では、ビジネス上の指標と社会的摩擦を示す複数の事象が観測されている。TechCrunchの報道によれば、OpenAIは11月の収益ターゲットの多くを達成できず、主要な収益成長に減速が見られる。同時に、OpenClawのGitHubリリース（v2026.12.12-beta.2など）では、GPT-6.3 AstraやCodexランタイムの統合が進み、エージェント向けの構造化された変更履歴（Changelog）の提供など、開発者向けの自動化・効率化ツールとしての実装が進んでいる。しかし社会的には、AxiosやWiredが報じるように、AIを活用したサイバー攻撃やセキュリティインシデントが日常化し、元CISA長官のジェン・イースタリー氏などが「閉ざされゆく危険の窓」について警鐘を鳴らしている。さらに、OpenAIが発表した新しい環境負荷レポートでは、1回のChatGPTクエリが中央値で0.33ワット時のエネルギーを消費することが開示されたが、その計測方法を巡ってThe Vergeなどから精査の目が向けられている。政治・規制面では、米国のバイスプレジデント候補であるバンス氏がビジネス・ラウンドテーブルのCEOらに対し、AIによる生産性向上で得られた富を労働者と共有しなければ反発（レボリューション）を招くと警告を発した（Axios報道）。さらに、元OpenAIやAnthropicの安全性確保を担当していた内部関係者らが、フロンティアAIの開発ペースを緩めさせるための法整備を求めて議員らに働きかけ始めている（TechCrunch報道）。WhatsAppなどのプロダクトレベルでも、デバイス上で動作するAI詐欺検知ツールが導入されるなど、実用面での防御ニーズが高まっている（Wired報道）。",
-    "opinion_summary": "【解釈】今回の変化は、AIの収益化モデルとインフラ・社会受容性の限界が同時に表面化したことに起因する。OpenAIの収益鈍化は、モデルの規模拡大だけでは従来の過大な期待や投資回収ペースを正当化できなくなりつつあることを示唆している。これに加え、エネルギー消費や環境負荷の開示、AIを悪用したサイバー攻撃の急増は、技術の「負の外部性」を無視できなくしている点をついている。政治家や元安全性担当者が規制や富の分配を声高に主張し始めたのは、AI産業がもはや単なるシリコンバレーの実験場ではなく、雇用や国家安全保障に直結するインフラとなったからである。つまり、競争の主導権は「いかに賢いモデルを作るか」という純粋な技術的優劣から、「社会的な摩擦を最小化し、インフラや規制のコストを吸収しながら持続的にスケールさせられるか」というガバナンスと経済性の力学へとシフトしていると読める。",
+    "news_summary": "フロンティアモデルの高度化は、単なる能力向上ではなく、「人間の判断コスト」と「自律型エージェントの運用制御」を巡る実務的な主導権の争点へとシフトしている。\n\n【事実】OpenAIは公式ブログにおいて、アドバイスを受け取るコストと人間による最終的な「判断（judgement）」の間に残る余地について「The judgement bubble」で分析するとともに、GPT-6 Cyberを用いた動的な脆弱性解析（Dynamic Weird Machine Programming）によりNGINXのHTTP/2の脆弱性を評価した事例を公開した。また、CNBCの報道によれば、OpenAIのSam Altman氏とGreg Brockman氏はワシントンD.C.で安全性基準や連邦新機関の設立に向けた規制の枠組み作りを模索している。一方、Google DeepMindは科学研究を加速させる「Gemini 4」およびフロンティア意思決定モデルである「Gemini Decision 2」を発表し、科学分野でのAI利用データ（AI in Science: Early insights）や経済アトラス（AI & Economy ATLAS v2.0）を公開した。開発者エコシステム側では、Qwenの「Qwen Code Desktop v0.30.3」がWebシェルやセッション管理の改善をリリースし、OpenClaw（v2026.12.15-beta.2等）はACP（Agent Client Protocol）を通じたエージェントの割り込み制御やGatewayの再起動機能を拡張している。さらに、AIの不正・脆弱性テストを手がけるスタートアップのIrregularが2億ドルを調達したことが報じられている。",
+    "opinion_summary": "【解釈】今回の動きは、AIの価値が「推論の出力精度」そのものから、「複雑化するエージェントの自律稼働をどう管理・監査するか」という運用レイヤーへ移動していることを示している。OpenAIが高度なサイバー脆弱性評価と連邦規制への働きかけを同時に進める背景には、システムが自律的に脆弱性を突くリスクが高まる中で、安全性の主導権を握り、監査機関や大企業へのロックインを強める狙いがある。他方で、Google DeepMindは「Gemini Decision 2」や科学分野への特化を通じて、実社会の巨大な意思決定プロセスや研究開発データにモデルを深く組み込もうとしている。また、OpenClawやQwen Codeに見られるエージェントの割り込み・セッション管理の進化は、開発現場において人間がAIを「監視する存在」から「リアルタイムで方向修正するディレクター」へと役割を変えつつあることを物語っている。テスト自動化やセキュリティを担うIrregularの巨額調達も含め、市場は「生成するAI」から「制御・検証するAI」へ資本を投下し始めている。",
     "sentiment": {
       "positive": "",
-      "negative": "【反証・留保】もし、OpenAIの収益鈍化が一時的な季節要因や特定の大型契約のズレに過ぎず、次世代モデルのリリースによって再び爆発的な成長軌道に乗った場合、あるいはデータセンターの電力制約を突破する革新的なエネルギー供給スキームが突如として確立された場合、この「成長痛と規制の壁」という見立ては過大評価に終わる可能性がある。また、セキュリティ上の脅威や政治的プレッシャーが既存のクラウド大手の寡占体制を崩すほどの決定的な打撃にならず、巨大テックがそのままコンプライアンスの枠組みを牛耳る結果に終わるならば、構造的な勝者は変わらない。",
+      "negative": "【反証・留保】この見立てが過大評価であるとするならば、それはエージェントの自律制御やセキュリティテストの需要が、個別の開発現場のニッチな課題にとどまり、全社的なITインフラの標準として定着しなかった場合である。また、政府主導の規制やAI安全基準の策定が政治的な停滞に陥ったり、主要プレイヤー間の法規制を巡る利害対立によって標準化が遅れたりすれば、オープンソースのエージェントツール群や中国発の軽量・高速な開発環境（Qwen等）がフラグメント（断片化）されたまま普及し、中央集権的なプラットフォーマーの統制力が相対的に低下する可能性もある。",
       "neutral": "事実と分析を分けて掲載しています。"
     },
     "top_articles": [
       {
         "rank": 1,
-        "title": "OpenClaw GitHub｜openclaw 2026.12.12-beta.2",
-        "source": "OpenClaw GitHub",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.2",
-        "point": "2026.12.12-beta.2\nHighlights\n\nUse GPT-6.3 Astra with the bundled Codex runtime and select Persistent reasoning on suppor"
+        "title": "OpenAI News｜The judgement bubble",
+        "source": "OpenAI News",
+        "url": "https://openai.com/index/the-judgement-bubble",
+        "point": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with s"
       },
       {
         "rank": 2,
-        "title": "Axios｜AI-fueled chaos marches into everyday life",
-        "source": "Axios",
-        "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
-        "point": "This week, we got a look at our new normal of tech-induced chaos — a steady drumbeat of scary, disruptive and increasing"
+        "title": "Qwen GitHub｜Qwen Code Desktop v0.30.3",
+        "source": "Qwen GitHub",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.3",
+        "point": "What's Changed\n\nfeat(web-shell,serve): add Update Branch and Dismiss Requested Changes to session PR details by @wenshao"
       },
       {
         "rank": 3,
-        "title": "TechCrunch AI｜OpenAI reportedly sees major revenue slowdown",
-        "source": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-        "point": "OpenAI reportedly missed most of its revenue targets in November."
+        "title": "OpenAI News｜Dynamic Weird Machine Programming",
+        "source": "OpenAI News",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming",
+        "point": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be"
       },
       {
         "rank": 4,
-        "title": "Axios｜Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains",
-        "source": "Axios",
-        "url": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains",
-        "point": "MIAMI — Vice President Vance will tell an audience of the world's most powerful CEOs on Saturday that they must share AI"
+        "title": "Google DeepMind｜Gemini Decision 2: A frontier decision model",
+        "source": "Google DeepMind",
+        "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+        "point": ""
       },
       {
         "rank": 5,
-        "title": "TechCrunch AI｜Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-        "source": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-        "point": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concern"
+        "title": "OpenClaw GitHub｜openclaw 2026.12.15-beta.1",
+        "source": "OpenClaw GitHub",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.1",
+        "point": "2026.12.15-beta.1\nHighlights\n\nOn iPhone, open Side Chat from a saved chat to ask a question about the conversation witho"
       }
     ],
     "joho_picks": [
       {
-        "headline": "AIの成長痛と社会的摩擦が交差する転換点",
+        "headline": "AIの意思決定モデルと自動化基盤が移行する現場",
         "source_title": "中心テーマ型編集記事",
-        "source_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.2",
+        "source_url": "https://openai.com/index/the-judgement-bubble",
         "source_name": "AI News Daily編集部",
-        "body": "【結論】AI技術の単なる性能向上の時代から、実社会での摩擦、コスト、そして政治・安全保障の壁に直面する「実装の試練期」へと競争のルールが移り変わり始めている。本日は、OpenAIの収益鈍化や環境・セキュリティの懸念、そして政界からの警告など、一見バラバラに見える複数のインシデントを一連の動向として捉え、各社が直面する現実のコストと社会的なしっぺ返しの構造を読み解く。\n\n【事実】テック業界の足元では、ビジネス上の指標と社会的摩擦を示す複数の事象が観測されている。TechCrunchの報道によれば、OpenAIは11月の収益ターゲットの多くを達成できず、主要な収益成長に減速が見られる。同時に、OpenClawのGitHubリリース（v2026.12.12-beta.2など）では、GPT-6.3 AstraやCodexランタイムの統合が進み、エージェント向けの構造化された変更履歴（Changelog）の提供など、開発者向けの自動化・効率化ツールとしての実装が進んでいる。しかし社会的には、AxiosやWiredが報じるように、AIを活用したサイバー攻撃やセキュリティインシデントが日常化し、元CISA長官のジェン・イースタリー氏などが「閉ざされゆく危険の窓」について警鐘を鳴らしている。さらに、OpenAIが発表した新しい環境負荷レポートでは、1回のChatGPTクエリが中央値で0.33ワット時のエネルギーを消費することが開示されたが、その計測方法を巡ってThe Vergeなどから精査の目が向けられている。政治・規制面では、米国のバイスプレジデント候補であるバンス氏がビジネス・ラウンドテーブルのCEOらに対し、AIによる生産性向上で得られた富を労働者と共有しなければ反発（レボリューション）を招くと警告を発した（Axios報道）。さらに、元OpenAIやAnthropicの安全性確保を担当していた内部関係者らが、フロンティアAIの開発ペースを緩めさせるための法整備を求めて議員らに働きかけ始めている（TechCrunch報道）。WhatsAppなどのプロダクトレベルでも、デバイス上で動作するAI詐欺検知ツールが導入されるなど、実用面での防御ニーズが高まっている（Wired報道）。\n\n【解釈】今回の変化は、AIの収益化モデルとインフラ・社会受容性の限界が同時に表面化したことに起因する。OpenAIの収益鈍化は、モデルの規模拡大だけでは従来の過大な期待や投資回収ペースを正当化できなくなりつつあることを示唆している。これに加え、エネルギー消費や環境負荷の開示、AIを悪用したサイバー攻撃の急増は、技術の「負の外部性」を無視できなくしている点をついている。政治家や元安全性担当者が規制や富の分配を声高に主張し始めたのは、AI産業がもはや単なるシリコンバレーの実験場ではなく、雇用や国家安全保障に直結するインフラとなったからである。つまり、競争の主導権は「いかに賢いモデルを作るか」という純粋な技術的優劣から、「社会的な摩擦を最小化し、インフラや規制のコストを吸収しながら持続的にスケールさせられるか」というガバナンスと経済性の力学へとシフトしていると読める。\n\n【競争の構図】\n【OpenAI】\n収益目標の未達（減速）が報じられ、環境負荷データの開示や次世代モデル（GPT-6.3 Astra等）の統合をOpenClaw等のエコシステムを通じて進めている。\n→ 技術的な先進性を維持する一方で、投資回収のプレッシャーと社会的・環境的批判の矢面に立っており、収益モデルの持続可能性を証明する責任が重くなっている。\n\n【Anthropic】\n元安全性内部関係者による立法府への働きかけなど、安全性を巡るガバナンス圧力の渦中にある。\n→ フロンティアAIの開発競争において倫理や安全性を売りにしてきたが、規制強化の波が自らの開発スピードを制約するリスクと表裏一体である。",
-        "why_matters": "【日本の実務への示唆】日本企業は、単に「高精度なLLMをどう業務に組み込むか」という表層的なPoCから脱却し、コスト、セキュリティ、そして社会受容性の管理を前提としたAI調達基準の見直しを急ぐべきである。特に、AIのエネルギー消費や、悪意あるエージェントによるサイバーリスク、さらには社内導入に伴う雇用・報酬面の社内合意形成は、もはやIT部門だけでなく経営陣が直面する経営課題となっている。オープンソースやOpenRouter等の多様な経路を活用しつつ、ベンダーの収益動向やガバナンス体制の変化に耐えうる柔軟な調達・リスク管理体制の構築が、日本企業の実務において不可欠な判断基準となる。\n\n【反証・留保】もし、OpenAIの収益鈍化が一時的な季節要因や特定の大型契約のズレに過ぎず、次世代モデルのリリースによって再び爆発的な成長軌道に乗った場合、あるいはデータセンターの電力制約を突破する革新的なエネルギー供給スキームが突如として確立された場合、この「成長痛と規制の壁」という見立ては過大評価に終わる可能性がある。また、セキュリティ上の脅威や政治的プレッシャーが既存のクラウド大手の寡占体制を崩すほどの決定的な打撃にならず、巨大テックがそのままコンプライアンスの枠組みを牛耳る結果に終わるならば、構造的な勝者は変わらない。",
-        "context": "【次の観測点】\n・OpenAIをはじめとする主要AIラボの次四半期における収益回復の有無と、価格改定の動向\n・米国議会におけるAI安全性・労働分配に関する具体的な法案の提出と審議状況\n・AIエージェントの自律稼働に伴うサイバーセキュリティインシデントの発生頻度と、それに伴うプラットフォーム側の防御策の強化度合い"
+        "body": "【結論】AI競争の主軸は、汎用的な知能の高さを示すフェーズから、実運用における意思決定モデルの制御と、開発・テストの自動化インフラを誰が握るかという局面に移行した。本稿では、OpenAIの動向やGoogle DeepMindの新モデル、オープンソースの自動化ツール群、そして規制やセキュリティテスト市場の動きを束ね、今日の材料が示す競争のルール変更を読み解く。単なる機能の優劣ではなく、コストや流通、安全性の担保を巡る構造変化をビジネスパーソンの視点から捉え直す。\n\n【事実】OpenAIは公式ブログにおいて、アドバイスを受け取るコストと人間による最終的な「判断（judgement）」の間に残る余地について「The judgement bubble」で分析するとともに、GPT-6 Cyberを用いた動的な脆弱性解析（Dynamic Weird Machine Programming）によりNGINXのHTTP/2の脆弱性を評価した事例を公開した。また、CNBCの報道によれば、OpenAIのSam Altman氏とGreg Brockman氏はワシントンD.C.で安全性基準や連邦新機関の設立に向けた規制の枠組み作りを模索している。一方、Google DeepMindは科学研究を加速させる「Gemini 4」およびフロンティア意思決定モデルである「Gemini Decision 2」を発表し、科学分野でのAI利用データ（AI in Science: Early insights）や経済アトラス（AI & Economy ATLAS v2.0）を公開した。開発者エコシステム側では、Qwenの「Qwen Code Desktop v0.30.3」がWebシェルやセッション管理の改善をリリースし、OpenClaw（v2026.12.15-beta.2等）はACP（Agent Client Protocol）を通じたエージェントの割り込み制御やGatewayの再起動機能を拡張している。さらに、AIの不正・脆弱性テストを手がけるスタートアップのIrregularが2億ドルを調達したことが報じられている。\n\n【解釈】今回の動きは、AIの価値が「推論の出力精度」そのものから、「複雑化するエージェントの自律稼働をどう管理・監査するか」という運用レイヤーへ移動していることを示している。OpenAIが高度なサイバー脆弱性評価と連邦規制への働きかけを同時に進める背景には、システムが自律的に脆弱性を突くリスクが高まる中で、安全性の主導権を握り、監査機関や大企業へのロックインを強める狙いがある。他方で、Google DeepMindは「Gemini Decision 2」や科学分野への特化を通じて、実社会の巨大な意思決定プロセスや研究開発データにモデルを深く組み込もうとしている。また、OpenClawやQwen Codeに見られるエージェントの割り込み・セッション管理の進化は、開発現場において人間がAIを「監視する存在」から「リアルタイムで方向修正するディレクター」へと役割を変えつつあることを物語っている。テスト自動化やセキュリティを担うIrregularの巨額調達も含め、市場は「生成するAI」から「制御・検証するAI」へ資本を投下し始めている。\n\n【競争の構図】\n【OpenAI】\n高度なサイバー攻撃・脆弱性評価の自動化を進めつつ、ワシントンD.C.での規制枠組みの主導を試みている。\n→ 安全性の基準作りをリードすることで、技術的優位性を法規制やプラットフォームの信頼性に結びつけ、エンタープライズ市場での囲い込みを強める狙いがある。\n\n【Google / DeepMind】\n「Gemini 4」や「Gemini Decision 2」を通じ、科学研究およびフロンティアの意思決定領域への適用を加速させている。\n→ 単なる汎用チャットボットから脱却し、専門的な科学データや経済アトラスを基盤とした高単価な意思決定インフラとしての地位を固めつつある。\n\n【OpenClaw / Qwen陣営】\nオープンソースおよびデスクトップ環境において、エージェントの割り込み制御やセッション自動化機能を矢継ぎ早に実装している。\n→ 開発現場におけるエージェントの「実用的な運用性」を高めることで、クローズドな商用モデルに対抗する実務的な流通経路を確保している。",
+        "why_matters": "【日本の実務への示唆】日本企業は、生成AIの「導入による効率化」の検証を終え、今後は「自律型エージェントの誤作動リスク」と「意思決定プロセスの監査体制」の構築にリソースを振り向ける必要がある。特に、OpenClawやQwen Codeで見られるような、エージェントの実行中に人間が割り込んで指示を修正する運用インターフェースや、セキュリティテストツール（Irregular等に代表される検証体制）の導入を前提とした開発ガバナンスの見直しが急務となる。単にAPIを組み込むだけでなく、エージェントが下す判断のプロセスやコスト構造をどうモニタリングするかという調達・管理基準の策定に直ちに着手すべきである。\n\n【反証・留保】この見立てが過大評価であるとするならば、それはエージェントの自律制御やセキュリティテストの需要が、個別の開発現場のニッチな課題にとどまり、全社的なITインフラの標準として定着しなかった場合である。また、政府主導の規制やAI安全基準の策定が政治的な停滞に陥ったり、主要プレイヤー間の法規制を巡る利害対立によって標準化が遅れたりすれば、オープンソースのエージェントツール群や中国発の軽量・高速な開発環境（Qwen等）がフラグメント（断片化）されたまま普及し、中央集権的なプラットフォーマーの統制力が相対的に低下する可能性もある。",
+        "context": "【次の観測点】\n・米連邦機関や規制当局によるAI安全基準および新機関設立の具体的な法案化の動き\n・オープンソースのエージェントクライアント（OpenClaw等）におけるエンタープライズ向けガバナンス機能の拡張度合い\n・Googleの「Gemini Decision 2」や科学特化モデルの外部企業における実導入事例と費用対効果の開示"
       }
     ]
   },
   "raw_articles": [
     {
-      "source": "NYTimes Technology",
-      "title": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
-      "url": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html",
-      "summary": "A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a pop-culture figure. The cash prize was $100.",
-      "published": "2026-12-12 23:53 UTC",
-      "pub_dt": "2026-12-12T23:53:21+00:00"
+      "source": "InfoQ AI/ML",
+      "title": "Article: Building Privacy-Aware MCP Servers: An Engineering Runbook",
+      "url": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "This article examines privacy risks in MCP servers that return more personal data than a task requires. It presents a six-stage runbook covering classification, purpose-scoped tools, response schemas and limits, model-boundary controls, audit logging, and canary tests in CI. A synthetic customer-support example and reference implementation demonstrate how these measures reduce data exposure. By Adwait Arun Sathe, Saurabh Yergattikar",
+      "published": "2026-12-16 09:00 UTC",
+      "pub_dt": "2026-12-16T09:00:00+00:00"
     },
     {
       "source": "OpenClaw GitHub",
-      "title": "openclaw 2026.12.12-beta.2",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.2",
-      "summary": "2026.12.12-beta.2\nHighlights\n\nUse GPT-6.3 Astra with the bundled Codex runtime and select Persistent reasoning on supported OpenClaw routes. OpenClaw keeps Astra’s supported context and speed settings (#218671, #218618, #218616, #218626; related #218613, #218621) Thanks @VACInc, @VictorSesma, @daniel-lxs, and @vyctorbrzezowski.\nChats and agents with an incompatible saved Access choice can continue with compatible Access, without automatically raising privileges or saving a misleading choice when",
-      "published": "2026-12-12 21:04 UTC",
-      "pub_dt": "2026-12-12T21:04:23+00:00"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [&#8230;]",
-      "published": "2026-12-12 19:13 UTC",
-      "pub_dt": "2026-12-12T19:13:02+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "published": "2026-12-12 18:00 UTC",
-      "pub_dt": "2026-12-12T18:00:00+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "published": "2026-12-12 17:27 UTC",
-      "pub_dt": "2026-12-12T17:27:55+00:00"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [&#8230;]",
-      "published": "2026-12-12 17:24 UTC",
-      "pub_dt": "2026-12-12T17:24:57+00:00"
-    },
-    {
-      "source": "OpenClaw GitHub",
-      "title": "openclaw 2026.12.10",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.10",
-      "summary": "OpenClaw v2026.12.10\n12 commits · 9 pull requests · 6 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nThanks\n@daniel-lxs @obviyus @RomneyDa @VACInc @VictorSesma @vyctorbrzezowski\nComplete contribution record\nTagged contribution record · Persistent reasoning for GPT-6.3 Astra (#218671)\nRelease verification\n\nnpm package: https",
-      "published": "2026-12-12 16:36 UTC",
-      "pub_dt": "2026-12-12T16:36:04+00:00"
-    },
-    {
-      "source": "Axios",
-      "title": "Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains",
-      "url": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains",
-      "summary": "MIAMI — Vice President Vance will tell an audience of the world's most powerful CEOs on Saturday that they must share AI gains with their workers or risk a \"revolution\" against American wealth and power.\"Super intelligence will cause productivity to explode,\" Vance says in remarks prepared for the Business Roundtable (BRT), made up of 250+ CEOs of the nation's biggest companies. \"But if that boom in productivity isn't accompanied by an increase in workers' wages, we'll have a revolution on our h",
-      "published": "2026-12-12 13:43 UTC",
-      "pub_dt": "2026-12-12T13:43:03+00:00"
+      "title": "v2026.12.13",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.13",
+      "summary": "OpenClaw 2026.12.13",
+      "published": "2026-12-16 08:12 UTC",
+      "pub_dt": "2026-12-16T08:12:23+00:00"
     },
     {
       "source": "CNBC Tech",
-      "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
-      "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
-      "summary": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
-      "published": "2026-12-12 13:00 UTC",
-      "pub_dt": "2026-12-12T13:00:01+00:00"
+      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
+      "published": "2026-12-16 07:25 UTC",
+      "pub_dt": "2026-12-16T07:25:17+00:00"
     },
     {
-      "source": "Wired",
-      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-      "published": "2026-12-12 13:00 UTC",
-      "pub_dt": "2026-12-12T13:00:00+00:00"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet [&#8230;]",
-      "published": "2026-12-12 12:00 UTC",
-      "pub_dt": "2026-12-12T12:00:00+00:00"
-    },
-    {
-      "source": "Axios",
-      "title": "AI-fueled chaos marches into everyday life",
-      "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
-      "summary": "This week, we got a look at our new normal of tech-induced chaos — a steady drumbeat of scary, disruptive and increasingly consequential hacks, outages and security breaches.All year, heads of the top AI labs, alongside intel and cyber experts, have been warning us about what's coming as AI rapidly advances. This is what they're talking about.Why it matters: You might not feel it yet. But that's starting to depend more and more on which state you live in or which company handles your money or wh",
-      "published": "2026-12-12 11:00 UTC",
-      "pub_dt": "2026-12-12T11:00:05+00:00"
-    },
-    {
-      "source": "Wired",
-      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-      "published": "2026-12-12 10:30 UTC",
-      "pub_dt": "2026-12-12T10:30:00+00:00"
-    },
-    {
-      "source": "NYTimes Technology",
-      "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
-      "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
-      "summary": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
-      "published": "2026-12-12 10:00 UTC",
-      "pub_dt": "2026-12-12T10:00:09+00:00"
+      "source": "Analytics Vidhya",
+      "title": "Sarvam’s Token Factory: Strategic Pivot or Distraction?",
+      "url": "https://www.analyticsvidhya.com/blog/2026/12/sarvam-token-factory-strategic-pivot/",
+      "summary": "IndiaAI Mission backed Sarvam with 4,096 GPUs to build a sovereign foundation model for India. But in November, Sarvam also entered the inference market, offering access to models it largely did not train. Was this a strategic expansion or a distraction from its original mission? With inference sold at published prices, the answer can be [&#8230;]\nThe post Sarvam&#8217;s Token Factory: Strategic Pivot or Distraction? appeared first on Analytics Vidhya.",
+      "published": "2026-12-16 05:37 UTC",
+      "pub_dt": "2026-12-16T05:37:45+00:00"
     },
     {
       "source": "OpenClaw GitHub",
-      "title": "openclaw 2026.12.9",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9",
-      "summary": "OpenClaw v2026.12.9\n2,752 commits · 1,745 pull requests in the contribution record · 201 credited accounts\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nThanks\n@651juan @8000cabbage @a-yeyang @abacha @ace50740-sketch @ada-syntaxsugar @alexph-dev @Alix-007 @AmelioMansour @amolghate11-sketch @angristan @anmol0b @Anurag-5ingh @apolojokas ",
-      "published": "2026-12-12 09:52 UTC",
-      "pub_dt": "2026-12-12T09:52:03+00:00"
+      "title": "openclaw 2026.12.15-beta.2",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.2",
+      "summary": "2026.12.15-beta.2\nHighlights\n\nIf a delivery check is still retrying, OpenClaw waits for the result instead of sending you a second copy of the reply. (#201525) Thanks @etzelm.\nScheduled jobs that run in a named session now send results and failure alerts back to the chat where you created them. (#223071) Thanks @obviyus.\nThe Gateway can restart after an unclean exit with sessions-as-user enabled. (#222611) Related #222583 Thanks @daniel-lxs.\n\nChanges\n\nPhone notifications forwarded to an agent ar",
+      "published": "2026-12-16 05:30 UTC",
+      "pub_dt": "2026-12-16T05:30:18+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+      "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+      "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
+      "published": "2026-12-16 02:54 UTC",
+      "pub_dt": "2026-12-16T02:54:29+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "\"Gazillion dollar question\": Inside Dems' messy fight over who will write the rules on AI",
+      "url": "https://www.axios.com/2026/12/16/ai-house-democrats-select-committee-jeffries",
+      "summary": "Democrats are engulfed in a power struggle over what one lawmaker described as \"the gazillion dollar question\" on AI:Who gets to write the rules for a technology that could pose an existential threat to humanity?Why it matters: Nearly every House committee wants a piece of the action, leading to an unusually public fight as Speaker-designate Hakeem Jeffries (D-N.Y.) deliberates how to divvy up jurisdiction.Jeffries, who has the ultimate decision-making power and has said he is still discussing t",
+      "published": "2026-12-16 00:54 UTC",
+      "pub_dt": "2026-12-16T00:54:01+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "published": "2026-12-15 23:48 UTC",
+      "pub_dt": "2026-12-15T23:48:41+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
+      "published": "2026-12-15 23:41 UTC",
+      "pub_dt": "2026-12-15T23:41:39+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "published": "2026-12-15 23:35 UTC",
+      "pub_dt": "2026-12-15T23:35:00+00:00"
+    },
+    {
+      "source": "Qwen GitHub",
+      "title": "Qwen Code Desktop v0.30.3",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.3",
+      "summary": "What's Changed\n\nfeat(web-shell,serve): add Update Branch and Dismiss Requested Changes to session PR details by @wenshao in #20346\nfix(web-shell): remove duplicate PR refresh bindings from the session header by @yiliang114 in #20775\nfeat(core,cli): auto-compact session on repetitive tool-call rejections (#20673) by @yiliang114 in #20686\nperf(managed-agent): commit final Hosted output with its assistant message by @doudouOUC in #20724\nfix(cli): run ACP cron and background results as the Goal's ne",
+      "published": "2026-12-15 21:55 UTC",
+      "pub_dt": "2026-12-15T21:55:07+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web [&#8230;]",
+      "published": "2026-12-15 21:45 UTC",
+      "pub_dt": "2026-12-15T21:45:14+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "published": "2026-12-15 21:34 UTC",
+      "pub_dt": "2026-12-15T21:34:10+00:00"
+    },
+    {
+      "source": "ZDNet AI",
+      "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
+      "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
+      "summary": "The new Gemini AI agent can proactively write your emails, manage your calendar, and even call businesses for you. Here’s how.",
+      "published": "2026-12-15 21:23 UTC",
+      "pub_dt": "2026-12-15T21:23:38+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement [&#8230;]",
+      "published": "2026-12-15 21:09 UTC",
+      "pub_dt": "2026-12-15T21:09:49+00:00"
     }
   ]
 }
