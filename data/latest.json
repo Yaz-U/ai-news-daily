@@ -1,242 +1,229 @@
 {
-  "timestamp": "2026-12-16T18:24:31.630299+09:00",
-  "time_slot": "夜",
+  "timestamp": "2026-12-17T10:41:02.855757+09:00",
+  "time_slot": "朝",
   "summary": {
-    "headline": "AIの意思決定モデルと自動化基盤が移行する現場",
-    "thesis": "フロンティアモデルの高度化は、単なる能力向上ではなく、「人間の判断コスト」と「自律型エージェントの運用制御」を巡る実務的な主導権の争点へとシフトしている。",
-    "opening": "【結論】AI競争の主軸は、汎用的な知能の高さを示すフェーズから、実運用における意思決定モデルの制御と、開発・テストの自動化インフラを誰が握るかという局面に移行した。本稿では、OpenAIの動向やGoogle DeepMindの新モデル、オープンソースの自動化ツール群、そして規制やセキュリティテスト市場の動きを束ね、今日の材料が示す競争のルール変更を読み解く。単なる機能の優劣ではなく、コストや流通、安全性の担保を巡る構造変化をビジネスパーソンの視点から捉え直す。",
-    "what_happened": "【事実】OpenAIは公式ブログにおいて、アドバイスを受け取るコストと人間による最終的な「判断（judgement）」の間に残る余地について「The judgement bubble」で分析するとともに、GPT-6 Cyberを用いた動的な脆弱性解析（Dynamic Weird Machine Programming）によりNGINXのHTTP/2の脆弱性を評価した事例を公開した。また、CNBCの報道によれば、OpenAIのSam Altman氏とGreg Brockman氏はワシントンD.C.で安全性基準や連邦新機関の設立に向けた規制の枠組み作りを模索している。一方、Google DeepMindは科学研究を加速させる「Gemini 4」およびフロンティア意思決定モデルである「Gemini Decision 2」を発表し、科学分野でのAI利用データ（AI in Science: Early insights）や経済アトラス（AI & Economy ATLAS v2.0）を公開した。開発者エコシステム側では、Qwenの「Qwen Code Desktop v0.30.3」がWebシェルやセッション管理の改善をリリースし、OpenClaw（v2026.12.15-beta.2等）はACP（Agent Client Protocol）を通じたエージェントの割り込み制御やGatewayの再起動機能を拡張している。さらに、AIの不正・脆弱性テストを手がけるスタートアップのIrregularが2億ドルを調達したことが報じられている。",
-    "why_now": "【解釈】今回の動きは、AIの価値が「推論の出力精度」そのものから、「複雑化するエージェントの自律稼働をどう管理・監査するか」という運用レイヤーへ移動していることを示している。OpenAIが高度なサイバー脆弱性評価と連邦規制への働きかけを同時に進める背景には、システムが自律的に脆弱性を突くリスクが高まる中で、安全性の主導権を握り、監査機関や大企業へのロックインを強める狙いがある。他方で、Google DeepMindは「Gemini Decision 2」や科学分野への特化を通じて、実社会の巨大な意思決定プロセスや研究開発データにモデルを深く組み込もうとしている。また、OpenClawやQwen Codeに見られるエージェントの割り込み・セッション管理の進化は、開発現場において人間がAIを「監視する存在」から「リアルタイムで方向修正するディレクター」へと役割を変えつつあることを物語っている。テスト自動化やセキュリティを担うIrregularの巨額調達も含め、市場は「生成するAI」から「制御・検証するAI」へ資本を投下し始めている。",
-    "counterpoint": "【反証・留保】この見立てが過大評価であるとするならば、それはエージェントの自律制御やセキュリティテストの需要が、個別の開発現場のニッチな課題にとどまり、全社的なITインフラの標準として定着しなかった場合である。また、政府主導の規制やAI安全基準の策定が政治的な停滞に陥ったり、主要プレイヤー間の法規制を巡る利害対立によって標準化が遅れたりすれば、オープンソースのエージェントツール群や中国発の軽量・高速な開発環境（Qwen等）がフラグメント（断片化）されたまま普及し、中央集権的なプラットフォーマーの統制力が相対的に低下する可能性もある。",
-    "japan_impact": "【日本の実務への示唆】日本企業は、生成AIの「導入による効率化」の検証を終え、今後は「自律型エージェントの誤作動リスク」と「意思決定プロセスの監査体制」の構築にリソースを振り向ける必要がある。特に、OpenClawやQwen Codeで見られるような、エージェントの実行中に人間が割り込んで指示を修正する運用インターフェースや、セキュリティテストツール（Irregular等に代表される検証体制）の導入を前提とした開発ガバナンスの見直しが急務となる。単にAPIを組み込むだけでなく、エージェントが下す判断のプロセスやコスト構造をどうモニタリングするかという調達・管理基準の策定に直ちに着手すべきである。",
+    "headline": "AI競争の重心は、サイバー防衛と半導体供給網の現実戦へ",
+    "thesis": "AI競争の主戦場は汎用モデルの性能向上から、サイバー防衛や半導体供給網、エージェントの実装といった実務インフラの確保へ移行している。",
+    "opening": "【結論】AI業界の競争は、単なるモデルの性能（知能の高さ）の追求から、高度なサイバー防衛の適用、半導体の物理的供給網、そして自律型エージェントの運用インフラをめぐる実戦フェーズへ移行した。本稿では、Googleによる「Gemini Titanium」の投入や、テキサス州における半導体投資、中国AI企業の置かれた環境、そしてエージェントツールやオープンソースの更新情報などの一次情報を束ね、今日の競争軸がどこで変わり始めたかを読み解く。もはや「どれだけ賢いか」ではなく、「誰がインフラとセキュリティの主導権を握るか」が問われている。",
+    "what_happened": "【事実】Google DeepMindおよびGoogleは、最先端のサイバー防衛モデル「Gemini Titanium」を発表した。CNBC報道によれば、同モデルはアクセスが限定され、サイバーセキュリティ企業Wiz等の買収を通じた顧客提供が想定されている。また、CNBCおよびニューヨーク・タイムズによると、テキサス州ではサムスンが半導体工場に1330億ドル規模の投資を行うなど、米国本土での半導体製造能力の拡張が進んでいる一方で、ニューヨーク・タイムズは中国のAI企業がNVIDIA製チップの輸出規制により国産設計・製造の遅れと「大砲の餌食」になる懸念を報じている。さらに、米国の複数州がOpenAIやAnthropicなどを「超危険活動」として提訴したことが報じられている。オープンソースおよび開発ツールの領域では、Qwen Codeのv0.30.5がWeb Shellや計画モードの導入を行い、OpenClawのv2026.12.13およびベータ版がエージェントの通知や通知制御の改善を行っている。また、MITテクノロジーレビューやAxiosは、AI時代における企業データの安全性、ポスト量子暗号、およびソフトウェアベンダーの暗号化の脆弱性について指摘している。",
+    "why_now": "【解釈】今回の動きは、AIの価値が「研究室での推論能力の向上」から「実世界でのリスク管理とインフラの強靭性」へと完全にシフトしたことを示している。GoogleのGemini Titaniumの投入は、AIが攻撃だけでなく防衛やセキュリティという実需に直接組み込まれ始めたことを意味する。同時に、テキサス州への巨額の半導体投資と中国企業への禁輸措置は、計算資源の物理的偏在を決定づけており、計算資源のアクセス権がそのまま競争優位を左右する構造が固定化されつつある。さらに、エージェントツール（Qwen CodeやOpenClaw）の相次ぐアップデートは、人間が手動でコードを叩く段階から、AIエージェントが計画・実行・マージを自律的に回すワークフローへの移行を加速させている。規制や訴訟の動きも含め、AIは法や物理インフラの制約のなかで再定義される段階に入った。",
+    "counterpoint": "【反証・留保】この見立てが過大評価であると言えるのは、これらのセキュリティ対策やインフラ投資が実ビジネスで広く機能する前に、法的な訴訟リスクや暗号化の脆弱性（Axiosが報じたように94%の企業が未対応のベンダーに依存している点など）によって導入が全面的な足止めを食らった場合である。また、中国企業が独自のエコシステムや調達網の迂回によって予想外の巻き返しを見せ、計算資源の独占体制に揺らぎが生じた場合、米国主導のインフラ囲い込みという前提は崩れることになる。",
+    "japan_impact": "【日本の実務への示唆】日本企業は、単に最先端のLLM（大規模言語モデル）のAPI性能を比較・評価する段階を終わりにし、自社のインフラとデータセキュリティの再点検を急ぐべきである。特に、AIエージェントの社内導入を進めるにあたっては、ツールの自動実行権限やセキュリティ要件（ポスト量子暗号やサイバー防衛の文脈を含む）、そして依存するベンダーの暗号化対応状況の精査が急務となる。クラウドへの全面依存からハイブリッドやオンプレミスを含めたインフラ設計の見直しが求められる。",
     "company_positions": [
       {
-        "company": "OpenAI",
-        "status": "高度なサイバー攻撃・脆弱性評価の自動化を進めつつ、ワシントンD.C.での規制枠組みの主導を試みている。",
-        "implication": "安全性の基準作りをリードすることで、技術的優位性を法規制やプラットフォームの信頼性に結びつけ、エンタープライズ市場での囲い込みを強める狙いがある。"
-      },
-      {
         "company": "Google / DeepMind",
-        "status": "「Gemini 4」や「Gemini Decision 2」を通じ、科学研究およびフロンティアの意思決定領域への適用を加速させている。",
-        "implication": "単なる汎用チャットボットから脱却し、専門的な科学データや経済アトラスを基盤とした高単価な意思決定インフラとしての地位を固めつつある。"
+        "status": "サイバー防衛特化型の最先端モデル「Gemini Titanium」を発表し、限定的なパートナーおよびサイバーセキュリティ企業経由での提供を表明。",
+        "implication": "一般的なチャット性能の競争から抜け出し、エンタープライズのセキュリティや防衛という高単価かつ不可欠な領域で優位性を築きつつある。"
       },
       {
-        "company": "OpenClaw / Qwen陣営",
-        "status": "オープンソースおよびデスクトップ環境において、エージェントの割り込み制御やセッション自動化機能を矢継ぎ早に実装している。",
-        "implication": "開発現場におけるエージェントの「実用的な運用性」を高めることで、クローズドな商用モデルに対抗する実務的な流通経路を確保している。"
+        "company": "Qwen (Alibaba系) / OpenClaw",
+        "status": "Qwen Code v0.30.5やOpenClawの継続的なリリースにより、Web Shell、計画モード、エージェント間の自動通知制御などの開発・運用機能を強化。",
+        "implication": "AIを単なる対話インターフェースではなく、自律的な開発・作業エージェントとして実務に組み込むための実用性を高めている。"
       }
     ],
     "next_signals": [
-      "米連邦機関や規制当局によるAI安全基準および新機関設立の具体的な法案化の動き",
-      "オープンソースのエージェントクライアント（OpenClaw等）におけるエンタープライズ向けガバナンス機能の拡張度合い",
-      "Googleの「Gemini Decision 2」や科学特化モデルの外部企業における実導入事例と費用対効果の開示"
+      "Gemini Titaniumの限定公開から一般企業への展開スピードと、実際のサイバー防衛での導入実績",
+      "米国本土における半導体製造施設の稼働スケジュールと中国企業の調達・国産化の進捗",
+      "州によるAI企業への「超危険活動」提訴に関する司法判断の動向"
     ],
     "sources": [
       {
-        "title": "OpenAI News｜The judgement bubble",
-        "url": "https://openai.com/index/the-judgement-bubble"
+        "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+        "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
       },
       {
-        "title": "Qwen GitHub｜Qwen Code Desktop v0.30.3",
-        "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.3"
+        "title": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion",
+        "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html"
       },
       {
-        "title": "OpenAI News｜Dynamic Weird Machine Programming",
-        "url": "https://openai.com/index/dynamic-weird-machine-programming"
+        "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+        "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html"
       },
       {
-        "title": "Google DeepMind｜Gemini Decision 2: A frontier decision model",
-        "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+        "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
+        "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
       },
       {
-        "title": "OpenClaw GitHub｜openclaw 2026.12.15-beta.1",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.1"
-      },
-      {
-        "title": "CNBC Tech｜OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-        "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
-      },
-      {
-        "title": "CNBC Tech｜AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-        "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html"
+        "title": "Qwen Code Release v0.30.5",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5"
       }
     ],
-    "news_summary": "フロンティアモデルの高度化は、単なる能力向上ではなく、「人間の判断コスト」と「自律型エージェントの運用制御」を巡る実務的な主導権の争点へとシフトしている。\n\n【事実】OpenAIは公式ブログにおいて、アドバイスを受け取るコストと人間による最終的な「判断（judgement）」の間に残る余地について「The judgement bubble」で分析するとともに、GPT-6 Cyberを用いた動的な脆弱性解析（Dynamic Weird Machine Programming）によりNGINXのHTTP/2の脆弱性を評価した事例を公開した。また、CNBCの報道によれば、OpenAIのSam Altman氏とGreg Brockman氏はワシントンD.C.で安全性基準や連邦新機関の設立に向けた規制の枠組み作りを模索している。一方、Google DeepMindは科学研究を加速させる「Gemini 4」およびフロンティア意思決定モデルである「Gemini Decision 2」を発表し、科学分野でのAI利用データ（AI in Science: Early insights）や経済アトラス（AI & Economy ATLAS v2.0）を公開した。開発者エコシステム側では、Qwenの「Qwen Code Desktop v0.30.3」がWebシェルやセッション管理の改善をリリースし、OpenClaw（v2026.12.15-beta.2等）はACP（Agent Client Protocol）を通じたエージェントの割り込み制御やGatewayの再起動機能を拡張している。さらに、AIの不正・脆弱性テストを手がけるスタートアップのIrregularが2億ドルを調達したことが報じられている。",
-    "opinion_summary": "【解釈】今回の動きは、AIの価値が「推論の出力精度」そのものから、「複雑化するエージェントの自律稼働をどう管理・監査するか」という運用レイヤーへ移動していることを示している。OpenAIが高度なサイバー脆弱性評価と連邦規制への働きかけを同時に進める背景には、システムが自律的に脆弱性を突くリスクが高まる中で、安全性の主導権を握り、監査機関や大企業へのロックインを強める狙いがある。他方で、Google DeepMindは「Gemini Decision 2」や科学分野への特化を通じて、実社会の巨大な意思決定プロセスや研究開発データにモデルを深く組み込もうとしている。また、OpenClawやQwen Codeに見られるエージェントの割り込み・セッション管理の進化は、開発現場において人間がAIを「監視する存在」から「リアルタイムで方向修正するディレクター」へと役割を変えつつあることを物語っている。テスト自動化やセキュリティを担うIrregularの巨額調達も含め、市場は「生成するAI」から「制御・検証するAI」へ資本を投下し始めている。",
+    "news_summary": "AI競争の主戦場は汎用モデルの性能向上から、サイバー防衛や半導体供給網、エージェントの実装といった実務インフラの確保へ移行している。\n\n【事実】Google DeepMindおよびGoogleは、最先端のサイバー防衛モデル「Gemini Titanium」を発表した。CNBC報道によれば、同モデルはアクセスが限定され、サイバーセキュリティ企業Wiz等の買収を通じた顧客提供が想定されている。また、CNBCおよびニューヨーク・タイムズによると、テキサス州ではサムスンが半導体工場に1330億ドル規模の投資を行うなど、米国本土での半導体製造能力の拡張が進んでいる一方で、ニューヨーク・タイムズは中国のAI企業がNVIDIA製チップの輸出規制により国産設計・製造の遅れと「大砲の餌食」になる懸念を報じている。さらに、米国の複数州がOpenAIやAnthropicなどを「超危険活動」として提訴したことが報じられている。オープンソースおよび開発ツールの領域では、Qwen Codeのv0.30.5がWeb Shellや計画モードの導入を行い、OpenClawのv2026.12.13およびベータ版がエージェントの通知や通知制御の改善を行っている。また、MITテクノロジーレビューやAxiosは、AI時代における企業データの安全性、ポスト量子暗号、およびソフトウェアベンダーの暗号化の脆弱性について指摘している。",
+    "opinion_summary": "【解釈】今回の動きは、AIの価値が「研究室での推論能力の向上」から「実世界でのリスク管理とインフラの強靭性」へと完全にシフトしたことを示している。GoogleのGemini Titaniumの投入は、AIが攻撃だけでなく防衛やセキュリティという実需に直接組み込まれ始めたことを意味する。同時に、テキサス州への巨額の半導体投資と中国企業への禁輸措置は、計算資源の物理的偏在を決定づけており、計算資源のアクセス権がそのまま競争優位を左右する構造が固定化されつつある。さらに、エージェントツール（Qwen CodeやOpenClaw）の相次ぐアップデートは、人間が手動でコードを叩く段階から、AIエージェントが計画・実行・マージを自律的に回すワークフローへの移行を加速させている。規制や訴訟の動きも含め、AIは法や物理インフラの制約のなかで再定義される段階に入った。",
     "sentiment": {
       "positive": "",
-      "negative": "【反証・留保】この見立てが過大評価であるとするならば、それはエージェントの自律制御やセキュリティテストの需要が、個別の開発現場のニッチな課題にとどまり、全社的なITインフラの標準として定着しなかった場合である。また、政府主導の規制やAI安全基準の策定が政治的な停滞に陥ったり、主要プレイヤー間の法規制を巡る利害対立によって標準化が遅れたりすれば、オープンソースのエージェントツール群や中国発の軽量・高速な開発環境（Qwen等）がフラグメント（断片化）されたまま普及し、中央集権的なプラットフォーマーの統制力が相対的に低下する可能性もある。",
+      "negative": "【反証・留保】この見立てが過大評価であると言えるのは、これらのセキュリティ対策やインフラ投資が実ビジネスで広く機能する前に、法的な訴訟リスクや暗号化の脆弱性（Axiosが報じたように94%の企業が未対応のベンダーに依存している点など）によって導入が全面的な足止めを食らった場合である。また、中国企業が独自のエコシステムや調達網の迂回によって予想外の巻き返しを見せ、計算資源の独占体制に揺らぎが生じた場合、米国主導のインフラ囲い込みという前提は崩れることになる。",
       "neutral": "事実と分析を分けて掲載しています。"
     },
     "top_articles": [
       {
         "rank": 1,
-        "title": "OpenAI News｜The judgement bubble",
-        "source": "OpenAI News",
-        "url": "https://openai.com/index/the-judgement-bubble",
-        "point": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with s"
+        "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+        "source": "CNBC Tech",
+        "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+        "point": "Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through t"
       },
       {
         "rank": 2,
-        "title": "Qwen GitHub｜Qwen Code Desktop v0.30.3",
-        "source": "Qwen GitHub",
-        "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.3",
-        "point": "What's Changed\n\nfeat(web-shell,serve): add Update Branch and Dismiss Requested Changes to session PR details by @wenshao"
+        "title": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion",
+        "source": "NYTimes Technology",
+        "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
+        "point": "The planned facilities are the latest milestones in a long-running effort to move more semiconductor manufacturing into "
       },
       {
         "rank": 3,
-        "title": "OpenAI News｜Dynamic Weird Machine Programming",
-        "source": "OpenAI News",
-        "url": "https://openai.com/index/dynamic-weird-machine-programming",
-        "point": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be"
+        "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+        "source": "NYTimes Technology",
+        "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+        "point": "With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporti"
       },
       {
         "rank": 4,
-        "title": "Google DeepMind｜Gemini Decision 2: A frontier decision model",
-        "source": "Google DeepMind",
-        "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-        "point": ""
+        "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
+        "source": "NYTimes Technology",
+        "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+        "point": "A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop t"
       },
       {
         "rank": 5,
-        "title": "OpenClaw GitHub｜openclaw 2026.12.15-beta.1",
-        "source": "OpenClaw GitHub",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.1",
-        "point": "2026.12.15-beta.1\nHighlights\n\nOn iPhone, open Side Chat from a saved chat to ask a question about the conversation witho"
+        "title": "Qwen Code Release v0.30.5",
+        "source": "Qwen GitHub",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5",
+        "point": "Highlights\n\nWeb Shell now opens pull requests in an in-app detail view with changed files and CI status, plus Merge, Aut"
       }
     ],
     "joho_picks": [
       {
-        "headline": "AIの意思決定モデルと自動化基盤が移行する現場",
+        "headline": "AI競争の重心は、サイバー防衛と半導体供給網の現実戦へ",
         "source_title": "中心テーマ型編集記事",
-        "source_url": "https://openai.com/index/the-judgement-bubble",
+        "source_url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
         "source_name": "AI News Daily編集部",
-        "body": "【結論】AI競争の主軸は、汎用的な知能の高さを示すフェーズから、実運用における意思決定モデルの制御と、開発・テストの自動化インフラを誰が握るかという局面に移行した。本稿では、OpenAIの動向やGoogle DeepMindの新モデル、オープンソースの自動化ツール群、そして規制やセキュリティテスト市場の動きを束ね、今日の材料が示す競争のルール変更を読み解く。単なる機能の優劣ではなく、コストや流通、安全性の担保を巡る構造変化をビジネスパーソンの視点から捉え直す。\n\n【事実】OpenAIは公式ブログにおいて、アドバイスを受け取るコストと人間による最終的な「判断（judgement）」の間に残る余地について「The judgement bubble」で分析するとともに、GPT-6 Cyberを用いた動的な脆弱性解析（Dynamic Weird Machine Programming）によりNGINXのHTTP/2の脆弱性を評価した事例を公開した。また、CNBCの報道によれば、OpenAIのSam Altman氏とGreg Brockman氏はワシントンD.C.で安全性基準や連邦新機関の設立に向けた規制の枠組み作りを模索している。一方、Google DeepMindは科学研究を加速させる「Gemini 4」およびフロンティア意思決定モデルである「Gemini Decision 2」を発表し、科学分野でのAI利用データ（AI in Science: Early insights）や経済アトラス（AI & Economy ATLAS v2.0）を公開した。開発者エコシステム側では、Qwenの「Qwen Code Desktop v0.30.3」がWebシェルやセッション管理の改善をリリースし、OpenClaw（v2026.12.15-beta.2等）はACP（Agent Client Protocol）を通じたエージェントの割り込み制御やGatewayの再起動機能を拡張している。さらに、AIの不正・脆弱性テストを手がけるスタートアップのIrregularが2億ドルを調達したことが報じられている。\n\n【解釈】今回の動きは、AIの価値が「推論の出力精度」そのものから、「複雑化するエージェントの自律稼働をどう管理・監査するか」という運用レイヤーへ移動していることを示している。OpenAIが高度なサイバー脆弱性評価と連邦規制への働きかけを同時に進める背景には、システムが自律的に脆弱性を突くリスクが高まる中で、安全性の主導権を握り、監査機関や大企業へのロックインを強める狙いがある。他方で、Google DeepMindは「Gemini Decision 2」や科学分野への特化を通じて、実社会の巨大な意思決定プロセスや研究開発データにモデルを深く組み込もうとしている。また、OpenClawやQwen Codeに見られるエージェントの割り込み・セッション管理の進化は、開発現場において人間がAIを「監視する存在」から「リアルタイムで方向修正するディレクター」へと役割を変えつつあることを物語っている。テスト自動化やセキュリティを担うIrregularの巨額調達も含め、市場は「生成するAI」から「制御・検証するAI」へ資本を投下し始めている。\n\n【競争の構図】\n【OpenAI】\n高度なサイバー攻撃・脆弱性評価の自動化を進めつつ、ワシントンD.C.での規制枠組みの主導を試みている。\n→ 安全性の基準作りをリードすることで、技術的優位性を法規制やプラットフォームの信頼性に結びつけ、エンタープライズ市場での囲い込みを強める狙いがある。\n\n【Google / DeepMind】\n「Gemini 4」や「Gemini Decision 2」を通じ、科学研究およびフロンティアの意思決定領域への適用を加速させている。\n→ 単なる汎用チャットボットから脱却し、専門的な科学データや経済アトラスを基盤とした高単価な意思決定インフラとしての地位を固めつつある。\n\n【OpenClaw / Qwen陣営】\nオープンソースおよびデスクトップ環境において、エージェントの割り込み制御やセッション自動化機能を矢継ぎ早に実装している。\n→ 開発現場におけるエージェントの「実用的な運用性」を高めることで、クローズドな商用モデルに対抗する実務的な流通経路を確保している。",
-        "why_matters": "【日本の実務への示唆】日本企業は、生成AIの「導入による効率化」の検証を終え、今後は「自律型エージェントの誤作動リスク」と「意思決定プロセスの監査体制」の構築にリソースを振り向ける必要がある。特に、OpenClawやQwen Codeで見られるような、エージェントの実行中に人間が割り込んで指示を修正する運用インターフェースや、セキュリティテストツール（Irregular等に代表される検証体制）の導入を前提とした開発ガバナンスの見直しが急務となる。単にAPIを組み込むだけでなく、エージェントが下す判断のプロセスやコスト構造をどうモニタリングするかという調達・管理基準の策定に直ちに着手すべきである。\n\n【反証・留保】この見立てが過大評価であるとするならば、それはエージェントの自律制御やセキュリティテストの需要が、個別の開発現場のニッチな課題にとどまり、全社的なITインフラの標準として定着しなかった場合である。また、政府主導の規制やAI安全基準の策定が政治的な停滞に陥ったり、主要プレイヤー間の法規制を巡る利害対立によって標準化が遅れたりすれば、オープンソースのエージェントツール群や中国発の軽量・高速な開発環境（Qwen等）がフラグメント（断片化）されたまま普及し、中央集権的なプラットフォーマーの統制力が相対的に低下する可能性もある。",
-        "context": "【次の観測点】\n・米連邦機関や規制当局によるAI安全基準および新機関設立の具体的な法案化の動き\n・オープンソースのエージェントクライアント（OpenClaw等）におけるエンタープライズ向けガバナンス機能の拡張度合い\n・Googleの「Gemini Decision 2」や科学特化モデルの外部企業における実導入事例と費用対効果の開示"
+        "body": "【結論】AI業界の競争は、単なるモデルの性能（知能の高さ）の追求から、高度なサイバー防衛の適用、半導体の物理的供給網、そして自律型エージェントの運用インフラをめぐる実戦フェーズへ移行した。本稿では、Googleによる「Gemini Titanium」の投入や、テキサス州における半導体投資、中国AI企業の置かれた環境、そしてエージェントツールやオープンソースの更新情報などの一次情報を束ね、今日の競争軸がどこで変わり始めたかを読み解く。もはや「どれだけ賢いか」ではなく、「誰がインフラとセキュリティの主導権を握るか」が問われている。\n\n【事実】Google DeepMindおよびGoogleは、最先端のサイバー防衛モデル「Gemini Titanium」を発表した。CNBC報道によれば、同モデルはアクセスが限定され、サイバーセキュリティ企業Wiz等の買収を通じた顧客提供が想定されている。また、CNBCおよびニューヨーク・タイムズによると、テキサス州ではサムスンが半導体工場に1330億ドル規模の投資を行うなど、米国本土での半導体製造能力の拡張が進んでいる一方で、ニューヨーク・タイムズは中国のAI企業がNVIDIA製チップの輸出規制により国産設計・製造の遅れと「大砲の餌食」になる懸念を報じている。さらに、米国の複数州がOpenAIやAnthropicなどを「超危険活動」として提訴したことが報じられている。オープンソースおよび開発ツールの領域では、Qwen Codeのv0.30.5がWeb Shellや計画モードの導入を行い、OpenClawのv2026.12.13およびベータ版がエージェントの通知や通知制御の改善を行っている。また、MITテクノロジーレビューやAxiosは、AI時代における企業データの安全性、ポスト量子暗号、およびソフトウェアベンダーの暗号化の脆弱性について指摘している。\n\n【解釈】今回の動きは、AIの価値が「研究室での推論能力の向上」から「実世界でのリスク管理とインフラの強靭性」へと完全にシフトしたことを示している。GoogleのGemini Titaniumの投入は、AIが攻撃だけでなく防衛やセキュリティという実需に直接組み込まれ始めたことを意味する。同時に、テキサス州への巨額の半導体投資と中国企業への禁輸措置は、計算資源の物理的偏在を決定づけており、計算資源のアクセス権がそのまま競争優位を左右する構造が固定化されつつある。さらに、エージェントツール（Qwen CodeやOpenClaw）の相次ぐアップデートは、人間が手動でコードを叩く段階から、AIエージェントが計画・実行・マージを自律的に回すワークフローへの移行を加速させている。規制や訴訟の動きも含め、AIは法や物理インフラの制約のなかで再定義される段階に入った。\n\n【競争の構図】\n【Google / DeepMind】\nサイバー防衛特化型の最先端モデル「Gemini Titanium」を発表し、限定的なパートナーおよびサイバーセキュリティ企業経由での提供を表明。\n→ 一般的なチャット性能の競争から抜け出し、エンタープライズのセキュリティや防衛という高単価かつ不可欠な領域で優位性を築きつつある。\n\n【Qwen (Alibaba系) / OpenClaw】\nQwen Code v0.30.5やOpenClawの継続的なリリースにより、Web Shell、計画モード、エージェント間の自動通知制御などの開発・運用機能を強化。\n→ AIを単なる対話インターフェースではなく、自律的な開発・作業エージェントとして実務に組み込むための実用性を高めている。",
+        "why_matters": "【日本の実務への示唆】日本企業は、単に最先端のLLM（大規模言語モデル）のAPI性能を比較・評価する段階を終わりにし、自社のインフラとデータセキュリティの再点検を急ぐべきである。特に、AIエージェントの社内導入を進めるにあたっては、ツールの自動実行権限やセキュリティ要件（ポスト量子暗号やサイバー防衛の文脈を含む）、そして依存するベンダーの暗号化対応状況の精査が急務となる。クラウドへの全面依存からハイブリッドやオンプレミスを含めたインフラ設計の見直しが求められる。\n\n【反証・留保】この見立てが過大評価であると言えるのは、これらのセキュリティ対策やインフラ投資が実ビジネスで広く機能する前に、法的な訴訟リスクや暗号化の脆弱性（Axiosが報じたように94%の企業が未対応のベンダーに依存している点など）によって導入が全面的な足止めを食らった場合である。また、中国企業が独自のエコシステムや調達網の迂回によって予想外の巻き返しを見せ、計算資源の独占体制に揺らぎが生じた場合、米国主導のインフラ囲い込みという前提は崩れることになる。",
+        "context": "【次の観測点】\n・Gemini Titaniumの限定公開から一般企業への展開スピードと、実際のサイバー防衛での導入実績\n・米国本土における半導体製造施設の稼働スケジュールと中国企業の調達・国産化の進捗\n・州によるAI企業への「超危険活動」提訴に関する司法判断の動向"
       }
     ]
   },
   "raw_articles": [
     {
-      "source": "InfoQ AI/ML",
-      "title": "Article: Building Privacy-Aware MCP Servers: An Engineering Runbook",
-      "url": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "summary": "This article examines privacy risks in MCP servers that return more personal data than a task requires. It presents a six-stage runbook covering classification, purpose-scoped tools, response schemas and limits, model-boundary controls, audit logging, and canary tests in CI. A synthetic customer-support example and reference implementation demonstrate how these measures reduce data exposure. By Adwait Arun Sathe, Saurabh Yergattikar",
-      "published": "2026-12-16 09:00 UTC",
-      "pub_dt": "2026-12-16T09:00:00+00:00"
-    },
-    {
-      "source": "OpenClaw GitHub",
-      "title": "v2026.12.13",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.13",
-      "summary": "OpenClaw 2026.12.13",
-      "published": "2026-12-16 08:12 UTC",
-      "pub_dt": "2026-12-16T08:12:23+00:00"
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-      "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-      "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
-      "published": "2026-12-16 07:25 UTC",
-      "pub_dt": "2026-12-16T07:25:17+00:00"
-    },
-    {
-      "source": "Analytics Vidhya",
-      "title": "Sarvam’s Token Factory: Strategic Pivot or Distraction?",
-      "url": "https://www.analyticsvidhya.com/blog/2026/12/sarvam-token-factory-strategic-pivot/",
-      "summary": "IndiaAI Mission backed Sarvam with 4,096 GPUs to build a sovereign foundation model for India. But in November, Sarvam also entered the inference market, offering access to models it largely did not train. Was this a strategic expansion or a distraction from its original mission? With inference sold at published prices, the answer can be [&#8230;]\nThe post Sarvam&#8217;s Token Factory: Strategic Pivot or Distraction? appeared first on Analytics Vidhya.",
-      "published": "2026-12-16 05:37 UTC",
-      "pub_dt": "2026-12-16T05:37:45+00:00"
-    },
-    {
-      "source": "OpenClaw GitHub",
-      "title": "openclaw 2026.12.15-beta.2",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.2",
-      "summary": "2026.12.15-beta.2\nHighlights\n\nIf a delivery check is still retrying, OpenClaw waits for the result instead of sending you a second copy of the reply. (#201525) Thanks @etzelm.\nScheduled jobs that run in a named session now send results and failure alerts back to the chat where you created them. (#223071) Thanks @obviyus.\nThe Gateway can restart after an unclean exit with sessions-as-user enabled. (#222611) Related #222583 Thanks @daniel-lxs.\n\nChanges\n\nPhone notifications forwarded to an agent ar",
-      "published": "2026-12-16 05:30 UTC",
-      "pub_dt": "2026-12-16T05:30:18+00:00"
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-      "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-      "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
-      "published": "2026-12-16 02:54 UTC",
-      "pub_dt": "2026-12-16T02:54:29+00:00"
-    },
-    {
-      "source": "Axios",
-      "title": "\"Gazillion dollar question\": Inside Dems' messy fight over who will write the rules on AI",
-      "url": "https://www.axios.com/2026/12/16/ai-house-democrats-select-committee-jeffries",
-      "summary": "Democrats are engulfed in a power struggle over what one lawmaker described as \"the gazillion dollar question\" on AI:Who gets to write the rules for a technology that could pose an existential threat to humanity?Why it matters: Nearly every House committee wants a piece of the action, leading to an unusually public fight as Speaker-designate Hakeem Jeffries (D-N.Y.) deliberates how to divvy up jurisdiction.Jeffries, who has the ultimate decision-making power and has said he is still discussing t",
-      "published": "2026-12-16 00:54 UTC",
-      "pub_dt": "2026-12-16T00:54:01+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-      "published": "2026-12-15 23:48 UTC",
-      "pub_dt": "2026-12-15T23:48:41+00:00"
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-      "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
-      "published": "2026-12-15 23:41 UTC",
-      "pub_dt": "2026-12-15T23:41:39+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-      "published": "2026-12-15 23:35 UTC",
-      "pub_dt": "2026-12-15T23:35:00+00:00"
-    },
-    {
       "source": "Qwen GitHub",
-      "title": "Qwen Code Desktop v0.30.3",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.3",
-      "summary": "What's Changed\n\nfeat(web-shell,serve): add Update Branch and Dismiss Requested Changes to session PR details by @wenshao in #20346\nfix(web-shell): remove duplicate PR refresh bindings from the session header by @yiliang114 in #20775\nfeat(core,cli): auto-compact session on repetitive tool-call rejections (#20673) by @yiliang114 in #20686\nperf(managed-agent): commit final Hosted output with its assistant message by @doudouOUC in #20724\nfix(cli): run ACP cron and background results as the Goal's ne",
-      "published": "2026-12-15 21:55 UTC",
-      "pub_dt": "2026-12-15T21:55:07+00:00"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Gemini’s computer use is now free on Mac",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web [&#8230;]",
-      "published": "2026-12-15 21:45 UTC",
-      "pub_dt": "2026-12-15T21:45:14+00:00"
+      "title": "Release v0.30.5",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5",
+      "summary": "Highlights\n\nWeb Shell now opens pull requests in an in-app detail view with changed files and CI status, plus Merge, Auto-merge, and Draft PR support. (#20625, #20790)\nQwen Code can proactively enter read-only Plan mode when scope or approach is ambiguous, then restore the previous permission after plan approval. (#20716)\nPostToolUse hooks can return updatedToolOutput with llmContent to replace the tool output the model sees, while tool effects and display stay unchanged. (#20848)\nMCP prompts/li",
+      "published": "2026-12-17 01:22 UTC",
+      "pub_dt": "2026-12-17T01:22:48+00:00"
     },
     {
       "source": "TechCrunch AI",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-      "published": "2026-12-15 21:34 UTC",
-      "pub_dt": "2026-12-15T21:34:10+00:00"
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "published": "2026-12-17 01:09 UTC",
+      "pub_dt": "2026-12-17T01:09:22+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet",
+      "url": "https://www.cnbc.com/2026/12/16/jim-cramer-says-hes-eyeing-anthropic-but-wouldnt-pull-the-trigger-just-yet.html",
+      "summary": "CNBC's Jim Cramer said investors considering owning Anthropic for the long term, should wait for a pullback.",
+      "published": "2026-12-17 00:27 UTC",
+      "pub_dt": "2026-12-17T00:27:43+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "published": "2026-12-17 00:21 UTC",
+      "pub_dt": "2026-12-17T00:21:58+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+      "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+      "summary": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
+      "published": "2026-12-16 23:11 UTC",
+      "pub_dt": "2026-12-16T23:11:24+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion",
+      "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
+      "summary": "The planned facilities are the latest milestones in a long-running effort to move more semiconductor manufacturing into the United States.",
+      "published": "2026-12-16 22:37 UTC",
+      "pub_dt": "2026-12-16T22:37:16+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+      "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+      "summary": "Samsung ups Texas spend to $133 billion for three new U.S. chip plants as Texas fab race heats up.",
+      "published": "2026-12-16 21:58 UTC",
+      "pub_dt": "2026-12-16T21:58:12+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
+      "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+      "summary": "A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.",
+      "published": "2026-12-16 21:10 UTC",
+      "pub_dt": "2026-12-16T21:10:09+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+      "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+      "summary": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
+      "published": "2026-12-16 20:56 UTC",
+      "pub_dt": "2026-12-16T20:56:02+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "published": "2026-12-16 20:48 UTC",
+      "pub_dt": "2026-12-16T20:48:54+00:00"
+    },
+    {
+      "source": "Wired",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+      "published": "2026-12-16 20:45 UTC",
+      "pub_dt": "2026-12-16T20:45:00+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "published": "2026-12-16 20:40 UTC",
+      "pub_dt": "2026-12-16T20:40:00+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "published": "2026-12-16 20:38 UTC",
+      "pub_dt": "2026-12-16T20:38:07+00:00"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "summary": "",
+      "published": "2026-12-16 20:03 UTC",
+      "pub_dt": "2026-12-16T20:03:38+00:00"
     },
     {
       "source": "ZDNet AI",
-      "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
-      "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
-      "summary": "The new Gemini AI agent can proactively write your emails, manage your calendar, and even call businesses for you. Here’s how.",
-      "published": "2026-12-15 21:23 UTC",
-      "pub_dt": "2026-12-15T21:23:38+00:00"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement [&#8230;]",
-      "published": "2026-12-15 21:09 UTC",
-      "pub_dt": "2026-12-15T21:09:49+00:00"
+      "title": "Strava’s new chatbot will discuss your fitness data with you",
+      "url": "https://www.zdnet.com/health/ask-strava-beta-chat-data-insights/",
+      "summary": "No longer just a social media app for runners, Strava now has an AI chatbot.",
+      "published": "2026-12-16 19:47 UTC",
+      "pub_dt": "2026-12-16T19:47:11+00:00"
     }
   ]
 }
