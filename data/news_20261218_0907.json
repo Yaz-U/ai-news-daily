@@ -1,0 +1,212 @@
+{
+  "timestamp": "2026-12-18T09:07:10.226725+09:00",
+  "time_slot": "朝",
+  "summary": {
+    "headline": "輸出規制の抜け穴とエージェント実用化の現実",
+    "thesis": "半導体輸出規制の政治的摩擦と、金融や開発現場におけるAIエージェントの実装が本格化し、AI産業の主導権争いは地政学と実務適用の両面で新たな段階に入った。",
+    "opening": "【結論】AI産業の主導権争いは、単なるモデルの性能競争から「地政学的なハードウェア統制」と「現場の業務プロセスへのエージェント実装」という二つの現実的な戦場へと移行した。本日の材料を読み解くと、米国の輸出規制を巡る政治的攻防が厳しさを増す一方で、金融機関や開発現場ではAIエージェントが具体的な業務プロセスに入り込み、価値を生み出す段階に達していることが浮き彫りになる。技術の目新しさを競うフェーズは過ぎ、国家の統制と現場の生産性が交差する場所で競争のルールが書き換わりつつある。",
+    "what_happened": "【事実】本日の主要な動きは、半導体輸出規制を巡る米国の政治的対立と、AIエージェントの現場実装に関する事例に大別される。Axiosやニューヨーク・タイムズの報道によれば、商務長官のハワード・ルトニック氏は議会聴聞会で、エヌビディア製チップの中国への密輸阻止を巡る対応について追及を受け、輸出管理対象のチップに遠隔で無効化（ブリック）するソフトウェアの義務付けを検討していると表明した。中国側の企業は、国内のチップ設計・製造が追いつかない中で新たな米国規制による閉塞感を募らせている。一方で、実務面では導入の動きが加速している。CNBCによると、JPMorganは1万1,000人を超える富裕層向けアドバイザーに25種類以上のAIエージェントを配備し、トップバンカーの行動を模倣させる体制を整えた。また、オープンソースや開発者コミュニティでは、Qwen Codeがプルリクエストの自動管理機能や計画モードを拡充し、OpenClawもAIエージェントやツール向けのプレーンなマークダウン形式での変更履歴提供など、自律型ワークフローを支えるアップデートを重ねている。さらにAnthropicは、生物学的標的のインデックス公開と研究資金の拠出を発表し、医療・科学分野でのエージェントの活用領域を広げている。",
+    "why_now": "【解釈】今回の変化は、AI産業が「計算資源の物理的統制」と「現場業務のシステム統合」という、避けて通れないインフラと流通の制約に直面していることを示している。半導体輸出規制において、政府がハードウェアの流通経路だけでなく「ブリック（無効化）」というソフトウェア的制約まで持ち出そうとしている点は、サプライチェーンの安全保障に対する米国の介入が不可逆的な水準に達したことを意味する。中国企業が「大砲の餌食」となる危機感を抱く中、グローバルな半導体供給網の分断は決定的なものになりつつある。他方で、JPMorganのような金融機関や、Qwen Codeなどの開発ツールにおけるエージェントの実装は、単なるチャットボットの域を超え、人間の業務プロセスの代行やワークフローへの組み込みが進んでいることを示す。計算資源の調達が地政学リスクによって制限されるからこそ、手元にあるリソースで最大の生産性を生み出すエージェントの最適化と流通の主導権争いが、各社の命運を分ける要因となっている。",
+    "counterpoint": "【反証・留保】この見立てを過大評価しないための条件として、ハードウェアの輸出規制やブリック構想が技術的・実効的にどこまで担保できるかという問題がある。もし遠隔無効化の仕組みが回避可能であったり、中国国内の半導体代替開発が想定以上のスピードで進んだ場合、米国の統制による市場の分断効果は薄れる。また、金融や開発現場に投入されたAIエージェントが、実際の収益貢献やコスト削減という具体的な数字として証明されなければ、今回の導入ブームは一時的な実証実験の域を出ず、投資回収への懸念から市場のトーンは急速に冷え込む可能性がある。規制の穴抜けやエージェントの実用上の限界が露呈すれば、現在の競争構造の前提は大きく崩れることになる。",
+    "japan_impact": "【日本の実務への示唆】日本企業は、半導体の調達環境の厳格化と、業務プロセスへのエージェント導入の双方に対する現実的な判断が求められる。第一に、米国の輸出管理やサプライチェーンの変動が、間接的に日本の調達コストや半導体関連企業の事業計画に与える影響を再点検する必要がある。第二に、JPMorganや開発ツールの事例に見るように、AIの活用は「対話型ツールの導入」から「業務プロセスを自律的に回すエージェントの組み込み」へとシフトしている。日本企業は、自社のどの定型業務や開発フローにエージェントを配置すれば実質的な生産性向上につながるかを見極め、部分的な実証から本格的なシステム統合へと舵を切るタイミングにきている。",
+    "company_positions": [
+      {
+        "company": "NVIDIA / 米国商務省陣営",
+        "status": "輸出管理の徹底に加え、密輸されたチップを遠隔で無効化するソフトウェア義務付けの検討など、ハードウェア流通に対する統制を一段と強化している。",
+        "implication": "地政学的なリスク管理のコストが企業側に強く求められる一方、グローバル市場でのサプライチェーン支配力を維持・貫徹しようとする圧力が強まる。"
+      },
+      {
+        "company": "JPMorgan",
+        "status": "富裕層向けアドバイザー1万1,000人超に対し、25種類以上のAIエージェントを配備し、トップバンカーの行動規範をシステムとして実装している。",
+        "implication": "金融という厳格な規制と高い専門性が求められる領域において、AIエージェントが個人の業務効率化を超えて組織の標準装備となる実例を示している。"
+      },
+      {
+        "company": "Qwen / 中国AI陣営",
+        "status": "コード生成やプルリクエスト管理、計画モードの拡充など、開発支援エージェントとしての実用機能を継続的にアップデートしている。",
+        "implication": "ハードウェアの調達制限が強まる環境下において、ソフトウェアの最適化と自律型ワークフローの効率化で生き残り図るアプローチを鮮明にしている。"
+      }
+    ],
+    "next_signals": [
+      "米国商務省によるチップ遠隔無効化（ブリック）技術の具体的な法制化と、半導体メーカーの対応",
+      "JPMorganをはじめとする金融機関におけるAIエージェント導入後の具体的な生産性・収益改善の数値",
+      "中国国内のAI企業および半導体関連企業による米国規制への代替策と独自エコシステムの進捗"
+    ],
+    "sources": [
+      {
+        "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+        "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+      },
+      {
+        "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+        "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
+      },
+      {
+        "title": "Release v0.30.5 - Qwen GitHub",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5"
+      }
+    ],
+    "news_summary": "半導体輸出規制の政治的摩擦と、金融や開発現場におけるAIエージェントの実装が本格化し、AI産業の主導権争いは地政学と実務適用の両面で新たな段階に入った。\n\n【事実】本日の主要な動きは、半導体輸出規制を巡る米国の政治的対立と、AIエージェントの現場実装に関する事例に大別される。Axiosやニューヨーク・タイムズの報道によれば、商務長官のハワード・ルトニック氏は議会聴聞会で、エヌビディア製チップの中国への密輸阻止を巡る対応について追及を受け、輸出管理対象のチップに遠隔で無効化（ブリック）するソフトウェアの義務付けを検討していると表明した。中国側の企業は、国内のチップ設計・製造が追いつかない中で新たな米国規制による閉塞感を募らせている。一方で、実務面では導入の動きが加速している。CNBCによると、JPMorganは1万1,000人を超える富裕層向けアドバイザーに25種類以上のAIエージェントを配備し、トップバンカーの行動を模倣させる体制を整えた。また、オープンソースや開発者コミュニティでは、Qwen Codeがプルリクエストの自動管理機能や計画モードを拡充し、OpenClawもAIエージェントやツール向けのプレーンなマークダウン形式での変更履歴提供など、自律型ワークフローを支えるアップデートを重ねている。さらにAnthropicは、生物学的標的のインデックス公開と研究資金の拠出を発表し、医療・科学分野でのエージェントの活用領域を広げている。",
+    "opinion_summary": "【解釈】今回の変化は、AI産業が「計算資源の物理的統制」と「現場業務のシステム統合」という、避けて通れないインフラと流通の制約に直面していることを示している。半導体輸出規制において、政府がハードウェアの流通経路だけでなく「ブリック（無効化）」というソフトウェア的制約まで持ち出そうとしている点は、サプライチェーンの安全保障に対する米国の介入が不可逆的な水準に達したことを意味する。中国企業が「大砲の餌食」となる危機感を抱く中、グローバルな半導体供給網の分断は決定的なものになりつつある。他方で、JPMorganのような金融機関や、Qwen Codeなどの開発ツールにおけるエージェントの実装は、単なるチャットボットの域を超え、人間の業務プロセスの代行やワークフローへの組み込みが進んでいることを示す。計算資源の調達が地政学リスクによって制限されるからこそ、手元にあるリソースで最大の生産性を生み出すエージェントの最適化と流通の主導権争いが、各社の命運を分ける要因となっている。",
+    "sentiment": {
+      "positive": "",
+      "negative": "【反証・留保】この見立てを過大評価しないための条件として、ハードウェアの輸出規制やブリック構想が技術的・実効的にどこまで担保できるかという問題がある。もし遠隔無効化の仕組みが回避可能であったり、中国国内の半導体代替開発が想定以上のスピードで進んだ場合、米国の統制による市場の分断効果は薄れる。また、金融や開発現場に投入されたAIエージェントが、実際の収益貢献やコスト削減という具体的な数字として証明されなければ、今回の導入ブームは一時的な実証実験の域を出ず、投資回収への懸念から市場のトーンは急速に冷え込む可能性がある。規制の穴抜けやエージェントの実用上の限界が露呈すれば、現在の競争構造の前提は大きく崩れることになる。",
+      "neutral": "事実と分析を分けて掲載しています。"
+    },
+    "top_articles": [
+      {
+        "rank": 1,
+        "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+        "point": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if th"
+      },
+      {
+        "rank": 2,
+        "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+        "source": "CNBC Tech",
+        "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+        "point": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the "
+      },
+      {
+        "rank": 3,
+        "title": "Release v0.30.5 - Qwen GitHub",
+        "source": "Qwen GitHub",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5",
+        "point": "Highlights\n\nWeb Shell now opens pull requests in an in-app detail view with changed files and CI status, plus Merge, Aut"
+      }
+    ],
+    "joho_picks": [
+      {
+        "headline": "輸出規制の抜け穴とエージェント実用化の現実",
+        "source_title": "中心テーマ型編集記事",
+        "source_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+        "source_name": "AI News Daily編集部",
+        "body": "【結論】AI産業の主導権争いは、単なるモデルの性能競争から「地政学的なハードウェア統制」と「現場の業務プロセスへのエージェント実装」という二つの現実的な戦場へと移行した。本日の材料を読み解くと、米国の輸出規制を巡る政治的攻防が厳しさを増す一方で、金融機関や開発現場ではAIエージェントが具体的な業務プロセスに入り込み、価値を生み出す段階に達していることが浮き彫りになる。技術の目新しさを競うフェーズは過ぎ、国家の統制と現場の生産性が交差する場所で競争のルールが書き換わりつつある。\n\n【事実】本日の主要な動きは、半導体輸出規制を巡る米国の政治的対立と、AIエージェントの現場実装に関する事例に大別される。Axiosやニューヨーク・タイムズの報道によれば、商務長官のハワード・ルトニック氏は議会聴聞会で、エヌビディア製チップの中国への密輸阻止を巡る対応について追及を受け、輸出管理対象のチップに遠隔で無効化（ブリック）するソフトウェアの義務付けを検討していると表明した。中国側の企業は、国内のチップ設計・製造が追いつかない中で新たな米国規制による閉塞感を募らせている。一方で、実務面では導入の動きが加速している。CNBCによると、JPMorganは1万1,000人を超える富裕層向けアドバイザーに25種類以上のAIエージェントを配備し、トップバンカーの行動を模倣させる体制を整えた。また、オープンソースや開発者コミュニティでは、Qwen Codeがプルリクエストの自動管理機能や計画モードを拡充し、OpenClawもAIエージェントやツール向けのプレーンなマークダウン形式での変更履歴提供など、自律型ワークフローを支えるアップデートを重ねている。さらにAnthropicは、生物学的標的のインデックス公開と研究資金の拠出を発表し、医療・科学分野でのエージェントの活用領域を広げている。\n\n【解釈】今回の変化は、AI産業が「計算資源の物理的統制」と「現場業務のシステム統合」という、避けて通れないインフラと流通の制約に直面していることを示している。半導体輸出規制において、政府がハードウェアの流通経路だけでなく「ブリック（無効化）」というソフトウェア的制約まで持ち出そうとしている点は、サプライチェーンの安全保障に対する米国の介入が不可逆的な水準に達したことを意味する。中国企業が「大砲の餌食」となる危機感を抱く中、グローバルな半導体供給網の分断は決定的なものになりつつある。他方で、JPMorganのような金融機関や、Qwen Codeなどの開発ツールにおけるエージェントの実装は、単なるチャットボットの域を超え、人間の業務プロセスの代行やワークフローへの組み込みが進んでいることを示す。計算資源の調達が地政学リスクによって制限されるからこそ、手元にあるリソースで最大の生産性を生み出すエージェントの最適化と流通の主導権争いが、各社の命運を分ける要因となっている。\n\n【競争の構図】\n【NVIDIA / 米国商務省陣営】\n輸出管理の徹底に加え、密輸されたチップを遠隔で無効化するソフトウェア義務付けの検討など、ハードウェア流通に対する統制を一段と強化している。\n→ 地政学的なリスク管理のコストが企業側に強く求められる一方、グローバル市場でのサプライチェーン支配力を維持・貫徹しようとする圧力が強まる。\n\n【JPMorgan】\n富裕層向けアドバイザー1万1,000人超に対し、25種類以上のAIエージェントを配備し、トップバンカーの行動規範をシステムとして実装している。\n→ 金融という厳格な規制と高い専門性が求められる領域において、AIエージェントが個人の業務効率化を超えて組織の標準装備となる実例を示している。\n\n【Qwen / 中国AI陣営】\nコード生成やプルリクエスト管理、計画モードの拡充など、開発支援エージェントとしての実用機能を継続的にアップデートしている。\n→ ハードウェアの調達制限が強まる環境下において、ソフトウェアの最適化と自律型ワークフローの効率化で生き残り図るアプローチを鮮明にしている。",
+        "why_matters": "【日本の実務への示唆】日本企業は、半導体の調達環境の厳格化と、業務プロセスへのエージェント導入の双方に対する現実的な判断が求められる。第一に、米国の輸出管理やサプライチェーンの変動が、間接的に日本の調達コストや半導体関連企業の事業計画に与える影響を再点検する必要がある。第二に、JPMorganや開発ツールの事例に見るように、AIの活用は「対話型ツールの導入」から「業務プロセスを自律的に回すエージェントの組み込み」へとシフトしている。日本企業は、自社のどの定型業務や開発フローにエージェントを配置すれば実質的な生産性向上につながるかを見極め、部分的な実証から本格的なシステム統合へと舵を切るタイミングにきている。\n\n【反証・留保】この見立てを過大評価しないための条件として、ハードウェアの輸出規制やブリック構想が技術的・実効的にどこまで担保できるかという問題がある。もし遠隔無効化の仕組みが回避可能であったり、中国国内の半導体代替開発が想定以上のスピードで進んだ場合、米国の統制による市場の分断効果は薄れる。また、金融や開発現場に投入されたAIエージェントが、実際の収益貢献やコスト削減という具体的な数字として証明されなければ、今回の導入ブームは一時的な実証実験の域を出ず、投資回収への懸念から市場のトーンは急速に冷え込む可能性がある。規制の穴抜けやエージェントの実用上の限界が露呈すれば、現在の競争構造の前提は大きく崩れることになる。",
+        "context": "【次の観測点】\n・米国商務省によるチップ遠隔無効化（ブリック）技術の具体的な法制化と、半導体メーカーの対応\n・JPMorganをはじめとする金融機関におけるAIエージェント導入後の具体的な生産性・収益改善の数値\n・中国国内のAI企業および半導体関連企業による米国規制への代替策と独自エコシステムの進捗"
+      }
+    ]
+  },
+  "raw_articles": [
+    {
+      "source": "CNBC Tech",
+      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+      "published": "2026-12-17 23:21 UTC",
+      "pub_dt": "2026-12-17T23:21:06+00:00"
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "summary": "",
+      "published": "2026-12-17 22:51 UTC",
+      "pub_dt": "2026-12-17T22:51:03+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips",
+      "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html",
+      "summary": "The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action. Senators didn’t buy it.",
+      "published": "2026-12-17 22:29 UTC",
+      "pub_dt": "2026-12-17T22:29:44+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, [&#8230;]",
+      "published": "2026-12-17 21:56 UTC",
+      "pub_dt": "2026-12-17T21:56:23+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
+      "url": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html",
+      "summary": "The commerce secretary sought to deflect blame during bipartisan questioning and said he believed Alice Huang, the former Megaspeed executive who had an affair with Nvidia’s chief executive, would soon be indicted.",
+      "published": "2026-12-17 21:24 UTC",
+      "pub_dt": "2026-12-17T21:24:03+00:00"
+    },
+    {
+      "source": "Wired",
+      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+      "published": "2026-12-17 21:19 UTC",
+      "pub_dt": "2026-12-17T21:19:42+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+      "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+      "published": "2026-12-17 21:15 UTC",
+      "pub_dt": "2026-12-17T21:15:30+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "AG Blanche says he has no knowledge on Alice Huang indictment",
+      "url": "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony",
+      "summary": "Attorney General Todd Blanche distanced himself Thursday from Commerce Secretary Howard Lutnick's testimony that an indictment for Alice Huang, the suspected Chinese spy with whom Nvidia's CEO had an affair, was imminent, multiple outlets reported.Why it matters: During a bipartisan grilling, Lutnick made news when he said Alice Huang and her partner Kang Wei would be indicted \"very soon.\"Driving the news: \"He very well could be completely right,\" Blanche reportedly told journalists, but he adde",
+      "published": "2026-12-17 20:53 UTC",
+      "pub_dt": "2026-12-17T20:53:43+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "published": "2026-12-17 20:52 UTC",
+      "pub_dt": "2026-12-17T20:52:29+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "Senators Ask Nvidia’s Board and Others to Testify",
+      "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
+      "summary": "Some are for closed-door interviews. The Senate Banking Committee also requested Nvidia’s general counsel and a Commerce Department official to appear in a public hearing.",
+      "published": "2026-12-17 20:50 UTC",
+      "pub_dt": "2026-12-17T20:50:30+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
+      "url": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
+      "summary": "The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.",
+      "published": "2026-12-17 20:24 UTC",
+      "pub_dt": "2026-12-17T20:24:05+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "published": "2026-12-17 19:55 UTC",
+      "pub_dt": "2026-12-17T19:55:41+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+      "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+      "summary": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"",
+      "published": "2026-12-17 19:53 UTC",
+      "pub_dt": "2026-12-17T19:53:03+00:00"
+    },
+    {
+      "source": "Wired",
+      "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
+      "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
+      "summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.",
+      "published": "2026-12-17 19:36 UTC",
+      "pub_dt": "2026-12-17T19:36:49+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries [&#8230;]",
+      "published": "2026-12-17 19:30 UTC",
+      "pub_dt": "2026-12-17T19:30:32+00:00"
+    }
+  ]
+}
