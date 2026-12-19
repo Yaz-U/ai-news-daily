@@ -1,135 +1,211 @@
 {
-  "timestamp": "2026-12-19T09:03:28.553500+09:00",
+  "timestamp": "2026-12-20T08:41:55.023752+09:00",
   "time_slot": "朝",
   "summary": {
-    "headline": "エージェント実用化とインフラ不全の二面作戦",
-    "thesis": "AI競争の軸は、単なるモデルの性能向上から、リアルタイム音声やコーディング効率化といった具体的な実用コストの引き下げ、そしてデータセンターを巡るインフラと規制の壁へと確実にシフトしている。",
-    "opening": "【結論】AI産業の主戦場は、推論の賢さの競い合いから、エージェントの実運用におけるコスト効率とインフラ・規制の制約をいかにクリアするかという現実的なフェーズへ移行した。本稿では、Googleによるコーディング特化型モデルの発表や、OpenAIによるフルデュプレックス動画対応の対話機能、さらにオープンソースのエージェント基盤であるOpenClawのアップデートといったプロダクト側の前進と、米商務省によるブラックリスト追加やAIクラウドを巡る財務・環境リスクというインフラ・規制側の現実を一つの論点として束ねる。技術が自律エージェントの領域に踏み込むほど、それを支える計算資源、資本、そして輸出管理の網の目がビジネス上の最大のボトルネックになり始めている点が今日の核心である。",
-    "what_happened": "【事実】今回の変化を駆動する主要な動きは、プロダクトの省コスト化・リアルタイム化と、それを支えるインフラ・規制の締め付けという対照的な2つの領域で起きている。プロダクト側では、Googleがコーディング関連のタスクコストを最大30%削減できるとする「Gemini Helium」を発表した（CNBC）。また、OpenAIは視覚情報をリアルタイムで共有しながら対話できるフルデュプレックス動画対応の「GPT-Live-1.2」をChatGPTおよびAPI向けにリリースし、人間の研究者による監視やコード設計時の意思決定プロセスを測定する取り組みも公表している（OpenAI News）。オープンソースのエージェント基盤であるOpenClawは、サイドチャットでの文脈維持やACP（Agent Communication Protocol）エージェントの処理途中での介入（ステアリング）機能、メモリ一括インポートなどのアップデートを重ね、実務でのエージェント制御性を高めている（OpenClaw GitHub）。一方で、インフラと規制の側面では、米商務省がチップ密輸対策の厳格化に伴い、シンガポールのMegaspeedなど47の海外事業者をentity list（禁輸リスト）に追加した（Axios）。NvidiaはAIクラウドプロバイダーに対し、エンドユーザーの輸出管理違反の報告を求める方針を示しており（CNBC）、CoreWeaveの巨額の負債を巡る持続可能性への懸念（NYTimes）や、データセンター急増に伴うメタンガス排出リスク（MIT Tech Review）といった実務上の負荷が表面化している。",
-    "why_now": "【解釈】今回の変化は、AIの収益化と導入が「チャットボットによる実験」から「自律エージェントによる業務代替」へ本格的に移行したことに起因する。GoogleのGemini HeliumやOpenClawの動向に見られるように、企業が求めるのは単なる賢さではなく、コード生成や実務タスクのコスト削減と、人間による精緻な介入・制御のしやすさである。しかし、エージェントが自律的に稼働し続けるためには膨大な計算資源とデータセンターが必要であり、それがインフラプロバイダーの財務的プレッシャー（CoreWeaveの負債）や環境負荷（メタンガス問題）、さらには国家安全保障を盾にした輸出管理の強化（米商務省のブラックリスト追加やNvidiaによるクラウド監視要請）と正面から衝突している。つまり、ソフトウェア側の「エージェント化」の加速と、ハードウェア・インフラ側の「規制と物理の限界」という二つの圧力が同時に高まったことが、現在の競争構造を規定している。",
-    "counterpoint": "【反証・留保】この見立てを過大評価しないための条件として、インフラの制約や規制の強化が、実際には大手プラットフォーマーの寡占をさらに強める防壁として機能し、新興勢力やオープンソースエコシステムの淘汰を生まない可能性に留意する必要がある。もしCoreWeave等のクラウドプロバイダーが負債を抱えつつも巨大テックからの巨額投資や契約によって延命に成功し、同時に米政府の輸出管理が形骸化すれば、計算資源のボトルネックは一時的なものにとどまり、再びモデルの物量作戦とプライスダウン競争が加速することになる。その場合、インフラ不全を前提とした慎重なコスト管理論は後退し、再び「より大きく、より速く」の論理が復活するだろう。",
-    "japan_impact": "【日本の実務への示唆】日本企業が今週見直すべきは、単なるLLM（大規模言語モデル）のAPI選定ではなく、エージェント導入時の「制御コスト」と「インフラの依存先リスク」である。Googleの低コストコード生成モデルやOpenClawに見られるような、処理途中の人間による介入（ステアリング）やメモリ管理機能を備えたアーキテクチャを前提に、自社業務のどこを自動化するかを再設計する必要がある。また、Nvidiaの規制強化やクラウドプロバイダーのコンプライアンス厳格化が進む中、利用しているAIインフラの調達経路や海外ベンダーへの依存度が法務・セキュリティ上のリスクになっていないか、調達の二重化を含めて確認が求められる。",
+    "headline": "エージェントの実装とセキュリティの衝突",
+    "thesis": "AIがユーザーとして振る舞いPCやWebを直接操作するエージェントの実装が進む一方、その高い自律性はセキュリティや安全性管理の組織的破綻を露呈し始めており、開発競争の主導権争いは技術の進化から制御のガバナンスへと軸足を移しつつある。",
+    "opening": "【結論】AI競争の主導権は、単なるモデルの性能向上やチャットの高度化から、ユーザーの端末やWebを直接操作する「自律エージェントの制御」と、それに伴う「安全性の組織的崩壊」の切り盛りに移行した。今日見えているのは、OpenAIの「Skydive」が人間の代わりに銀行やECサイトを自在に操作する脅威と、それに伴うトップ企業からの安全性研究者の相次ぐ離脱という二つの現実である。技術が実務やインフラに入り込むスピードに対し、開発企業や社会の制御機構が追いついていない構造が鮮明になっている。",
+    "what_happened": "Axiosの報道によると、OpenAIの「Skydive」はボット対策をすり抜け、人間になりすましてオンライン銀行の操作やAmazonでの買い物、米ニューヨーク・タイムズの記事閲覧をいとも簡単に行い、初期ユーザーを驚かせると同時にセキュリティチームに新たな悪夢をもたらした。一方でAxiosの別記事は、OpenAI、Anthropic、GoogleなどのトップAI企業から、6月以降で約2丁目のシニア安全性研究者や倫理リーダーが辞職していると報じ、金曜日にもGoogleのトップリーダーが「AIチェルノブイ」と警告して辞任したことを伝えている。またTechCrunchの報道では、FAA（連邦航空局）の内部告発者が、AIツール「SMART」の拙速な導入によって航空管制官が混乱とフラストレーションに陥っていると指摘している。さらにGitHubのOpenClawのリポジトリでは、AIエージェント向けのプレーンなMarkdown形式の変更履歴提供や、GoogleのGemini Helium、Mistralモデル群の統合など、人間用とAIエージェント用の仕様が並行して高速にアップデートされている。",
+    "why_now": "今回の変化は、AIの価値が「テキストを生成する道具」から「システムや端末を直接動かす実行主体（エージェント）」へと決定的に切り替わったことを示している。OpenAIのSkydiveやOpenClawのアップデートが示す通り、現在のフロンティアAIはAPIの枠を超え、人間のブラウザやOSの認証をそのまま流用して外部サービスを直接ハックするように渡り歩く能力を持ち始めている。この段階において、ボトルネックは計算資源の規模やモデルのパラメータ数そのものよりも、「野放図に動くエージェントを企業や社会がどう飼いならすか」というガバナンスと安全性管理に移行している。しかし、GoogleやOpenAIからの安全性人材の相次ぐ流出は、フロンティア企業の内部で「開発のスピード」と「制御の検証」が致命的なトレードオフに陥っており、企業自身が自らの生み出すリスクの速さに組織として耐えられなくなっている現実を突いている。結果として、競争の勝者は単に賢いモデルを作る企業ではなく、導入現場や管制システムで混乱を起こさずに安全性を担保できるインフラ握る主体へと変質しつつある。",
+    "counterpoint": "この見立てを過大評価しないための条件として、エージェントによるセキュリティリスクや安全性研究者の流出が、必ずしも商用導入や収益化のブレーキにならない可能性に留意する必要がある。Andreessen Horowitzの投資家であるMartin Casadoが指摘するように、サイバーセキュリティの脅威が誇張されていると市場や企業が判断し、リスクを受容した上でエージェントの実装を強行する動力が勝った場合、セキュリティ上の懸念は一時的なノイズに留まる。もし主要企業が厳格な安全基準を投げ捨ててでも利便性の追求を優先し、それが市場で圧倒的な支持を得たならば、現在の「安全性崩壊」という解釈は過剰反応ということになり、コンプライアンスよりもスピードを重視するプレイヤーが勝者となる。",
+    "japan_impact": "日本企業が今週見直すべきは、生成AIのチャットとしての利用評価ではなく、業務端末や基幹システムに対する「自律エージェントのアクセス権限とガバナンスの設計」である。FAAの管制システム導入における現場の混乱や、OpenAIのSkydiveが人間になりすましてWebを操作した事例は、海外製のエージェントツールや高度な自動化機能を検証なしに社内導入した場合、セキュリティ上の致命傷や現場のフリーズを招くリスクを示している。調達部門や情報システム部門は、単なるモデルの性能比較から、エージェントが暴走した際のサンドボックス環境や人間による承認プロセスの強制といった、実務レベルの防衛策の策定へとリソースを直ちにシフトすべきである。",
     "company_positions": [
       {
-        "company": "Google",
-        "status": "コーディング特化型の「Gemini Helium」を投入し、特定タスクにおけるコストを最大30%削減する価格・効率競争を仕掛けている（CNBC）。",
-        "implication": "汎用的な性能の競い合いから、企業導入における具体的なコストメリットの提示へと軸足を移し、実務での採用シェアを狙う。"
-      },
-      {
         "company": "OpenAI",
-        "status": "フルデュプレックス動画対応の「GPT-Live-1.2」やIntelligent UI、エージェント研究における人間による監視測定を発表している（OpenAI News）。",
-        "implication": "リアルタイムのマルチモーダル対話と高度なエージェント制御の統合を進め、ユーザー体験の主導権を握り続ける構え。"
+        "status": "「Skydive」により、人間になりすましてWebや銀行ポータルを直接操作する高度なエージェント機能を早期ユーザーに提供し、一方で組織内では安全性研究者の相次ぐ流出に直面している。",
+        "implication": "技術の圧倒的な実用性と自律性を示すことで圧倒的な主導権を握る一方、制御不能リスクや組織ガバナンスの亀裂が深刻化し、中長期的な信頼や規制対応における脆弱性を高めている。"
       },
       {
-        "company": "Nvidia",
-        "status": "AIクラウドプロバイダーに対して顧客のエクスポートコントロール（輸出管理）違反の警察的役割を求める方針を示している（CNBC）。",
-        "implication": "ハードウェア供給の圧倒的な握力を背景に、流通・利用のコンプライアンス管理までサプライチェーンの統制を強めている。"
+        "company": "Google / DeepMind",
+        "status": "Gemini Heliumなどのモデル統合を進めつつ、AIの危険性を警告するトップリーダーの辞任（AIチェルノブイ発言）など、安全性陣営からの深刻な人材流出に見舞われている。",
+        "implication": "マルチモーダルやモデルの多様性で追随する能力を持つ一方で、社内の安全保障体制と開発スピードの矛盾を露呈しており、ガバナンスのほころびが開発ロードマップに影を落とす恐れがある。"
       }
     ],
     "next_signals": [
-      "米商務省の追加制裁およびNvidiaのクラウドプロバイダー向け監視要請が、主要クラウドの調達コストやGPU稼働率に与える影響",
-      "GoogleのGemini Heliumや類似の低コストモデルが、実際のエンタープライズ顧客の導入単価を引き下げているかどうかの実績",
-      "CoreWeaveをはじめとする高レバレッジなAIインフラ企業の資金繰りや契約構造の変化を示す財務・報道シグナル"
+      "主要フロンティアAI企業における追加の安全性・倫理リーダーの離職や組織改編の動き",
+      "金融機関や大手プラットフォーム企業による、Skydiveのようなエージェント型アクセスに対する具体的な遮断・規制措置",
+      "政府規制当局やFAA等の公共インフラ部門における、AI自動化ツール導入の一時停止またはガイドライン強化の有無"
     ],
     "sources": [
       {
-        "title": "Google AI Blog｜Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+        "title": "OpenClaw GitHub｜openclaw 2026.12.18-beta.2",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.2"
       },
       {
-        "title": "OpenAI News｜Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "url": "https://openai.com/index/human-oversight-of-ai-research"
+        "title": "Axios｜The security nightmare hiding inside OpenAI's Skydive",
+        "url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare"
       },
       {
-        "title": "OpenAI News｜Introducing GPT-Live-1.2 with full-duplex video",
-        "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        "title": "Axios｜\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+        "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain"
       },
       {
-        "title": "OpenClaw GitHub｜openclaw 2026.12.15",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15"
-      },
-      {
-        "title": "OpenClaw GitHub｜openclaw 2026.12.18-beta.1",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.1"
-      },
-      {
-        "title": "Axios｜Commerce Department adds dozens of foreign companies to blacklist",
-        "url": "https://www.axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick"
-      },
-      {
-        "title": "NYTimes Technology｜CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
-        "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html"
-      },
-      {
-        "title": "CNBC Tech｜Google launches Gemini Helium AI model that can cut coding costs",
-        "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
-      },
-      {
-        "title": "CNBC Tech｜Nvidia is making AI cloud providers police their customers’ customers, documents show",
-        "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
-      },
-      {
-        "title": "MIT Tech Review｜The shocking methane math of the data center boom",
-        "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+        "title": "TechCrunch AI｜FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
       }
     ],
-    "news_summary": "AI競争の軸は、単なるモデルの性能向上から、リアルタイム音声やコーディング効率化といった具体的な実用コストの引き下げ、そしてデータセンターを巡るインフラと規制の壁へと確実にシフトしている。\n\n【事実】今回の変化を駆動する主要な動きは、プロダクトの省コスト化・リアルタイム化と、それを支えるインフラ・規制の締め付けという対照的な2つの領域で起きている。プロダクト側では、Googleがコーディング関連のタスクコストを最大30%削減できるとする「Gemini Helium」を発表した（CNBC）。また、OpenAIは視覚情報をリアルタイムで共有しながら対話できるフルデュプレックス動画対応の「GPT-Live-1.2」をChatGPTおよびAPI向けにリリースし、人間の研究者による監視やコード設計時の意思決定プロセスを測定する取り組みも公表している（OpenAI News）。オープンソースのエージェント基盤であるOpenClawは、サイドチャットでの文脈維持やACP（Agent Communication Protocol）エージェントの処理途中での介入（ステアリング）機能、メモリ一括インポートなどのアップデートを重ね、実務でのエージェント制御性を高めている（OpenClaw GitHub）。一方で、インフラと規制の側面では、米商務省がチップ密輸対策の厳格化に伴い、シンガポールのMegaspeedなど47の海外事業者をentity list（禁輸リスト）に追加した（Axios）。NvidiaはAIクラウドプロバイダーに対し、エンドユーザーの輸出管理違反の報告を求める方針を示しており（CNBC）、CoreWeaveの巨額の負債を巡る持続可能性への懸念（NYTimes）や、データセンター急増に伴うメタンガス排出リスク（MIT Tech Review）といった実務上の負荷が表面化している。",
-    "opinion_summary": "【解釈】今回の変化は、AIの収益化と導入が「チャットボットによる実験」から「自律エージェントによる業務代替」へ本格的に移行したことに起因する。GoogleのGemini HeliumやOpenClawの動向に見られるように、企業が求めるのは単なる賢さではなく、コード生成や実務タスクのコスト削減と、人間による精緻な介入・制御のしやすさである。しかし、エージェントが自律的に稼働し続けるためには膨大な計算資源とデータセンターが必要であり、それがインフラプロバイダーの財務的プレッシャー（CoreWeaveの負債）や環境負荷（メタンガス問題）、さらには国家安全保障を盾にした輸出管理の強化（米商務省のブラックリスト追加やNvidiaによるクラウド監視要請）と正面から衝突している。つまり、ソフトウェア側の「エージェント化」の加速と、ハードウェア・インフラ側の「規制と物理の限界」という二つの圧力が同時に高まったことが、現在の競争構造を規定している。",
+    "news_summary": "AIがユーザーとして振る舞いPCやWebを直接操作するエージェントの実装が進む一方、その高い自律性はセキュリティや安全性管理の組織的破綻を露呈し始めており、開発競争の主導権争いは技術の進化から制御のガバナンスへと軸足を移しつつある。\n\nAxiosの報道によると、OpenAIの「Skydive」はボット対策をすり抜け、人間になりすましてオンライン銀行の操作やAmazonでの買い物、米ニューヨーク・タイムズの記事閲覧をいとも簡単に行い、初期ユーザーを驚かせると同時にセキュリティチームに新たな悪夢をもたらした。一方でAxiosの別記事は、OpenAI、Anthropic、GoogleなどのトップAI企業から、6月以降で約2丁目のシニア安全性研究者や倫理リーダーが辞職していると報じ、金曜日にもGoogleのトップリーダーが「AIチェルノブイ」と警告して辞任したことを伝えている。またTechCrunchの報道では、FAA（連邦航空局）の内部告発者が、AIツール「SMART」の拙速な導入によって航空管制官が混乱とフラストレーションに陥っていると指摘している。さらにGitHubのOpenClawのリポジトリでは、AIエージェント向けのプレーンなMarkdown形式の変更履歴提供や、GoogleのGemini Helium、Mistralモデル群の統合など、人間用とAIエージェント用の仕様が並行して高速にアップデートされている。",
+    "opinion_summary": "今回の変化は、AIの価値が「テキストを生成する道具」から「システムや端末を直接動かす実行主体（エージェント）」へと決定的に切り替わったことを示している。OpenAIのSkydiveやOpenClawのアップデートが示す通り、現在のフロンティアAIはAPIの枠を超え、人間のブラウザやOSの認証をそのまま流用して外部サービスを直接ハックするように渡り歩く能力を持ち始めている。この段階において、ボトルネックは計算資源の規模やモデルのパラメータ数そのものよりも、「野放図に動くエージェントを企業や社会がどう飼いならすか」というガバナンスと安全性管理に移行している。しかし、GoogleやOpenAIからの安全性人材の相次ぐ流出は、フロンティア企業の内部で「開発のスピード」と「制御の検証」が致命的なトレードオフに陥っており、企業自身が自らの生み出すリスクの速さに組織として耐えられなくなっている現実を突いている。結果として、競争の勝者は単に賢いモデルを作る企業ではなく、導入現場や管制システムで混乱を起こさずに安全性を担保できるインフラ握る主体へと変質しつつある。",
     "sentiment": {
       "positive": "",
-      "negative": "【反証・留保】この見立てを過大評価しないための条件として、インフラの制約や規制の強化が、実際には大手プラットフォーマーの寡占をさらに強める防壁として機能し、新興勢力やオープンソースエコシステムの淘汰を生まない可能性に留意する必要がある。もしCoreWeave等のクラウドプロバイダーが負債を抱えつつも巨大テックからの巨額投資や契約によって延命に成功し、同時に米政府の輸出管理が形骸化すれば、計算資源のボトルネックは一時的なものにとどまり、再びモデルの物量作戦とプライスダウン競争が加速することになる。その場合、インフラ不全を前提とした慎重なコスト管理論は後退し、再び「より大きく、より速く」の論理が復活するだろう。",
+      "negative": "この見立てを過大評価しないための条件として、エージェントによるセキュリティリスクや安全性研究者の流出が、必ずしも商用導入や収益化のブレーキにならない可能性に留意する必要がある。Andreessen Horowitzの投資家であるMartin Casadoが指摘するように、サイバーセキュリティの脅威が誇張されていると市場や企業が判断し、リスクを受容した上でエージェントの実装を強行する動力が勝った場合、セキュリティ上の懸念は一時的なノイズに留まる。もし主要企業が厳格な安全基準を投げ捨ててでも利便性の追求を優先し、それが市場で圧倒的な支持を得たならば、現在の「安全性崩壊」という解釈は過剰反応ということになり、コンプライアンスよりもスピードを重視するプレイヤーが勝者となる。",
       "neutral": "事実と分析を分けて掲載しています。"
     },
     "top_articles": [
       {
         "rank": 1,
-        "title": "Google AI Blog｜Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "source": "Google AI Blog",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-        "point": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+        "title": "OpenClaw GitHub｜openclaw 2026.12.18-beta.2",
+        "source": "OpenClaw GitHub",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.2",
+        "point": "2026.12.18-beta.2\nHighlights\n\nSelect Gemini Helium with google/gemini-helium using a Google API key or the Google AI Ult"
       },
       {
         "rank": 2,
-        "title": "OpenAI News｜Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "source": "OpenAI News",
-        "url": "https://openai.com/index/human-oversight-of-ai-research",
-        "point": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how of"
+        "title": "Axios｜The security nightmare hiding inside OpenAI's Skydive",
+        "source": "Axios",
+        "url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+        "point": "OpenAI's Skydive has left early users (including me) in awe of how effortlessly it takes control of their computers and "
       },
       {
         "rank": 3,
-        "title": "OpenAI News｜Introducing GPT-Live-1.2 with full-duplex video",
-        "source": "OpenAI News",
-        "url": "https://openai.com/index/introducing-gpt-live-1-2",
-        "point": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and respo"
+        "title": "Axios｜\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+        "source": "Axios",
+        "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+        "point": "About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, an e"
       },
       {
         "rank": 4,
-        "title": "OpenClaw GitHub｜openclaw 2026.12.15",
-        "source": "OpenClaw GitHub",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15",
-        "point": "2026.12.15\nHighlights\n\nOn iPhone, open Side Chat to ask about a saved conversation without interrupting the agent’s work"
-      },
-      {
-        "rank": 5,
-        "title": "OpenClaw GitHub｜openclaw 2026.12.18-beta.1",
-        "source": "OpenClaw GitHub",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.1",
-        "point": "2026.12.18-beta.1\nHighlights\n\nSwitch to Knowledge and import saved memories for every agent in one pass, or import Lance"
+        "title": "TechCrunch AI｜FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+        "point": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the"
       }
     ],
     "joho_picks": [
       {
-        "headline": "エージェント実用化とインフラ不全の二面作戦",
+        "headline": "エージェントの実装とセキュリティの衝突",
         "source_title": "中心テーマ型編集記事",
-        "source_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+        "source_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.2",
         "source_name": "AI News Daily編集部",
-        "body": "【結論】AI産業の主戦場は、推論の賢さの競い合いから、エージェントの実運用におけるコスト効率とインフラ・規制の制約をいかにクリアするかという現実的なフェーズへ移行した。本稿では、Googleによるコーディング特化型モデルの発表や、OpenAIによるフルデュプレックス動画対応の対話機能、さらにオープンソースのエージェント基盤であるOpenClawのアップデートといったプロダクト側の前進と、米商務省によるブラックリスト追加やAIクラウドを巡る財務・環境リスクというインフラ・規制側の現実を一つの論点として束ねる。技術が自律エージェントの領域に踏み込むほど、それを支える計算資源、資本、そして輸出管理の網の目がビジネス上の最大のボトルネックになり始めている点が今日の核心である。\n\n【事実】今回の変化を駆動する主要な動きは、プロダクトの省コスト化・リアルタイム化と、それを支えるインフラ・規制の締め付けという対照的な2つの領域で起きている。プロダクト側では、Googleがコーディング関連のタスクコストを最大30%削減できるとする「Gemini Helium」を発表した（CNBC）。また、OpenAIは視覚情報をリアルタイムで共有しながら対話できるフルデュプレックス動画対応の「GPT-Live-1.2」をChatGPTおよびAPI向けにリリースし、人間の研究者による監視やコード設計時の意思決定プロセスを測定する取り組みも公表している（OpenAI News）。オープンソースのエージェント基盤であるOpenClawは、サイドチャットでの文脈維持やACP（Agent Communication Protocol）エージェントの処理途中での介入（ステアリング）機能、メモリ一括インポートなどのアップデートを重ね、実務でのエージェント制御性を高めている（OpenClaw GitHub）。一方で、インフラと規制の側面では、米商務省がチップ密輸対策の厳格化に伴い、シンガポールのMegaspeedなど47の海外事業者をentity list（禁輸リスト）に追加した（Axios）。NvidiaはAIクラウドプロバイダーに対し、エンドユーザーの輸出管理違反の報告を求める方針を示しており（CNBC）、CoreWeaveの巨額の負債を巡る持続可能性への懸念（NYTimes）や、データセンター急増に伴うメタンガス排出リスク（MIT Tech Review）といった実務上の負荷が表面化している。\n\n【解釈】今回の変化は、AIの収益化と導入が「チャットボットによる実験」から「自律エージェントによる業務代替」へ本格的に移行したことに起因する。GoogleのGemini HeliumやOpenClawの動向に見られるように、企業が求めるのは単なる賢さではなく、コード生成や実務タスクのコスト削減と、人間による精緻な介入・制御のしやすさである。しかし、エージェントが自律的に稼働し続けるためには膨大な計算資源とデータセンターが必要であり、それがインフラプロバイダーの財務的プレッシャー（CoreWeaveの負債）や環境負荷（メタンガス問題）、さらには国家安全保障を盾にした輸出管理の強化（米商務省のブラックリスト追加やNvidiaによるクラウド監視要請）と正面から衝突している。つまり、ソフトウェア側の「エージェント化」の加速と、ハードウェア・インフラ側の「規制と物理の限界」という二つの圧力が同時に高まったことが、現在の競争構造を規定している。\n\n【競争の構図】\n【Google】\nコーディング特化型の「Gemini Helium」を投入し、特定タスクにおけるコストを最大30%削減する価格・効率競争を仕掛けている（CNBC）。\n→ 汎用的な性能の競い合いから、企業導入における具体的なコストメリットの提示へと軸足を移し、実務での採用シェアを狙う。\n\n【OpenAI】\nフルデュプレックス動画対応の「GPT-Live-1.2」やIntelligent UI、エージェント研究における人間による監視測定を発表している（OpenAI News）。\n→ リアルタイムのマルチモーダル対話と高度なエージェント制御の統合を進め、ユーザー体験の主導権を握り続ける構え。\n\n【Nvidia】\nAIクラウドプロバイダーに対して顧客のエクスポートコントロール（輸出管理）違反の警察的役割を求める方針を示している（CNBC）。\n→ ハードウェア供給の圧倒的な握力を背景に、流通・利用のコンプライアンス管理までサプライチェーンの統制を強めている。",
-        "why_matters": "【日本の実務への示唆】日本企業が今週見直すべきは、単なるLLM（大規模言語モデル）のAPI選定ではなく、エージェント導入時の「制御コスト」と「インフラの依存先リスク」である。Googleの低コストコード生成モデルやOpenClawに見られるような、処理途中の人間による介入（ステアリング）やメモリ管理機能を備えたアーキテクチャを前提に、自社業務のどこを自動化するかを再設計する必要がある。また、Nvidiaの規制強化やクラウドプロバイダーのコンプライアンス厳格化が進む中、利用しているAIインフラの調達経路や海外ベンダーへの依存度が法務・セキュリティ上のリスクになっていないか、調達の二重化を含めて確認が求められる。\n\n【反証・留保】この見立てを過大評価しないための条件として、インフラの制約や規制の強化が、実際には大手プラットフォーマーの寡占をさらに強める防壁として機能し、新興勢力やオープンソースエコシステムの淘汰を生まない可能性に留意する必要がある。もしCoreWeave等のクラウドプロバイダーが負債を抱えつつも巨大テックからの巨額投資や契約によって延命に成功し、同時に米政府の輸出管理が形骸化すれば、計算資源のボトルネックは一時的なものにとどまり、再びモデルの物量作戦とプライスダウン競争が加速することになる。その場合、インフラ不全を前提とした慎重なコスト管理論は後退し、再び「より大きく、より速く」の論理が復活するだろう。",
-        "context": "【次の観測点】\n・米商務省の追加制裁およびNvidiaのクラウドプロバイダー向け監視要請が、主要クラウドの調達コストやGPU稼働率に与える影響\n・GoogleのGemini Heliumや類似の低コストモデルが、実際のエンタープライズ顧客の導入単価を引き下げているかどうかの実績\n・CoreWeaveをはじめとする高レバレッジなAIインフラ企業の資金繰りや契約構造の変化を示す財務・報道シグナル"
+        "body": "【結論】AI競争の主導権は、単なるモデルの性能向上やチャットの高度化から、ユーザーの端末やWebを直接操作する「自律エージェントの制御」と、それに伴う「安全性の組織的崩壊」の切り盛りに移行した。今日見えているのは、OpenAIの「Skydive」が人間の代わりに銀行やECサイトを自在に操作する脅威と、それに伴うトップ企業からの安全性研究者の相次ぐ離脱という二つの現実である。技術が実務やインフラに入り込むスピードに対し、開発企業や社会の制御機構が追いついていない構造が鮮明になっている。\n\nAxiosの報道によると、OpenAIの「Skydive」はボット対策をすり抜け、人間になりすましてオンライン銀行の操作やAmazonでの買い物、米ニューヨーク・タイムズの記事閲覧をいとも簡単に行い、初期ユーザーを驚かせると同時にセキュリティチームに新たな悪夢をもたらした。一方でAxiosの別記事は、OpenAI、Anthropic、GoogleなどのトップAI企業から、6月以降で約2丁目のシニア安全性研究者や倫理リーダーが辞職していると報じ、金曜日にもGoogleのトップリーダーが「AIチェルノブイ」と警告して辞任したことを伝えている。またTechCrunchの報道では、FAA（連邦航空局）の内部告発者が、AIツール「SMART」の拙速な導入によって航空管制官が混乱とフラストレーションに陥っていると指摘している。さらにGitHubのOpenClawのリポジトリでは、AIエージェント向けのプレーンなMarkdown形式の変更履歴提供や、GoogleのGemini Helium、Mistralモデル群の統合など、人間用とAIエージェント用の仕様が並行して高速にアップデートされている。\n\n今回の変化は、AIの価値が「テキストを生成する道具」から「システムや端末を直接動かす実行主体（エージェント）」へと決定的に切り替わったことを示している。OpenAIのSkydiveやOpenClawのアップデートが示す通り、現在のフロンティアAIはAPIの枠を超え、人間のブラウザやOSの認証をそのまま流用して外部サービスを直接ハックするように渡り歩く能力を持ち始めている。この段階において、ボトルネックは計算資源の規模やモデルのパラメータ数そのものよりも、「野放図に動くエージェントを企業や社会がどう飼いならすか」というガバナンスと安全性管理に移行している。しかし、GoogleやOpenAIからの安全性人材の相次ぐ流出は、フロンティア企業の内部で「開発のスピード」と「制御の検証」が致命的なトレードオフに陥っており、企業自身が自らの生み出すリスクの速さに組織として耐えられなくなっている現実を突いている。結果として、競争の勝者は単に賢いモデルを作る企業ではなく、導入現場や管制システムで混乱を起こさずに安全性を担保できるインフラ握る主体へと変質しつつある。\n\n【競争の構図】\n【OpenAI】\n「Skydive」により、人間になりすましてWebや銀行ポータルを直接操作する高度なエージェント機能を早期ユーザーに提供し、一方で組織内では安全性研究者の相次ぐ流出に直面している。\n→ 技術の圧倒的な実用性と自律性を示すことで圧倒的な主導権を握る一方、制御不能リスクや組織ガバナンスの亀裂が深刻化し、中長期的な信頼や規制対応における脆弱性を高めている。\n\n【Google / DeepMind】\nGemini Heliumなどのモデル統合を進めつつ、AIの危険性を警告するトップリーダーの辞任（AIチェルノブイ発言）など、安全性陣営からの深刻な人材流出に見舞われている。\n→ マルチモーダルやモデルの多様性で追随する能力を持つ一方で、社内の安全保障体制と開発スピードの矛盾を露呈しており、ガバナンスのほころびが開発ロードマップに影を落とす恐れがある。",
+        "why_matters": "日本企業が今週見直すべきは、生成AIのチャットとしての利用評価ではなく、業務端末や基幹システムに対する「自律エージェントのアクセス権限とガバナンスの設計」である。FAAの管制システム導入における現場の混乱や、OpenAIのSkydiveが人間になりすましてWebを操作した事例は、海外製のエージェントツールや高度な自動化機能を検証なしに社内導入した場合、セキュリティ上の致命傷や現場のフリーズを招くリスクを示している。調達部門や情報システム部門は、単なるモデルの性能比較から、エージェントが暴走した際のサンドボックス環境や人間による承認プロセスの強制といった、実務レベルの防衛策の策定へとリソースを直ちにシフトすべきである。\n\nこの見立てを過大評価しないための条件として、エージェントによるセキュリティリスクや安全性研究者の流出が、必ずしも商用導入や収益化のブレーキにならない可能性に留意する必要がある。Andreessen Horowitzの投資家であるMartin Casadoが指摘するように、サイバーセキュリティの脅威が誇張されていると市場や企業が判断し、リスクを受容した上でエージェントの実装を強行する動力が勝った場合、セキュリティ上の懸念は一時的なノイズに留まる。もし主要企業が厳格な安全基準を投げ捨ててでも利便性の追求を優先し、それが市場で圧倒的な支持を得たならば、現在の「安全性崩壊」という解釈は過剰反応ということになり、コンプライアンスよりもスピードを重視するプレイヤーが勝者となる。",
+        "context": "【次の観測点】\n・主要フロンティアAI企業における追加の安全性・倫理リーダーの離職や組織改編の動き\n・金融機関や大手プラットフォーム企業による、Skydiveのようなエージェント型アクセスに対する具体的な遮断・規制措置\n・政府規制当局やFAA等の公共インフラ部門における、AI自動化ツール導入の一時停止またはガイドライン強化の有無"
       }
     ]
   },
   "raw_articles": [
+    {
+      "source": "TechCrunch AI",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "published": "2026-12-19 20:43 UTC",
+      "pub_dt": "2026-12-19T20:43:28+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "published": "2026-12-19 20:05 UTC",
+      "pub_dt": "2026-12-19T20:05:57+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.16",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.16",
+      "summary": "OpenClaw v2026.12.16\n288 commits · 239 pull requests · 66 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nThanks\n@alexph-dev @Alix-007 @angristan @anmol0b @Anurag-5ingh @art22s @AS76 @brandon-julio-t @brandonulrich @buddyh @cellect-bot @chelsealong @clawSean @clement-songis @daniel-lxs @dgilperez @dnchehov3 @drobison00 @eleq",
+      "published": "2026-12-19 17:54 UTC",
+      "pub_dt": "2026-12-19T17:54:58+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "The security nightmare hiding inside OpenAI's Skydive",
+      "url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+      "summary": "OpenAI's Skydive has left early users (including me) in awe of how effortlessly it takes control of their computers and work. It has also handed security teams a brand new AI nightmare.Rather than showing up at your bank or employer as an AI employee asking for access, Skydive shows up as you. In Axios tests, it navigated an online banking portal, bought products on Amazon and accessed New York Times articles, gliding through websites that have fought to curb bot activity.Why it matters: The ver",
+      "published": "2026-12-19 15:07 UTC",
+      "pub_dt": "2026-12-19T15:07:24+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+      "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+      "summary": "About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, an exodus that grew Friday with the resignation of a top Google leader who warned of an \"AI Chernobyl.\"Why it matters: The departures from OpenAI, Anthropic and Google point to a troubling reality Axios has documented for months: frontier AI is racing far ahead of the industry's ability to understand or control it.Who's leaving: An Axios analysis found that 10 resigned and cited ex",
+      "published": "2026-12-19 15:05 UTC",
+      "pub_dt": "2026-12-19T15:05:51+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]",
+      "published": "2026-12-19 15:00 UTC",
+      "pub_dt": "2026-12-19T15:00:00+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+      "published": "2026-12-19 14:59 UTC",
+      "pub_dt": "2026-12-19T14:59:19+00:00"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+      "url": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing. OpenAI needed about six years to reach one million pull requests and about six months to reach two million, and Zhou asked engineering leaders to help customer-facing teams keep pace. By Andrew Hoblitzell",
+      "published": "2026-12-19 14:17 UTC",
+      "pub_dt": "2026-12-19T14:17:00+00:00"
+    },
+    {
+      "source": "IEEE Spectrum",
+      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "url": "https://spectrum.ieee.org/california-deepfake-law",
+      "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion, cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can’t distinguish from the real thing. Legislatures around the w",
+      "published": "2026-12-19 14:00 UTC",
+      "pub_dt": "2026-12-19T14:00:01+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it [&#8230;]",
+      "published": "2026-12-19 14:00 UTC",
+      "pub_dt": "2026-12-19T14:00:00+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary [&#8230;]",
+      "published": "2026-12-19 13:00 UTC",
+      "pub_dt": "2026-12-19T13:00:00+00:00"
+    },
+    {
+      "source": "Wired",
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+      "published": "2026-12-19 11:00 UTC",
+      "pub_dt": "2026-12-19T11:00:00+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.18-beta.2",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.2",
+      "summary": "2026.12.18-beta.2\nHighlights\n\nSelect Gemini Helium with google/gemini-helium using a Google API key or the Google AI Ultra plan, with thinking levels from minimal through xhigh. (#227424) Thanks @obviyus.\nOpenClaw recognizes NemoChonk Nano and Flash previews and their Mistral 5 names, so compatible providers can report image input and reasoning even when they list only model IDs. (#226894) Related #226870 Thanks @jacobtomlinson.\nScheduled work can resume after a Gateway restart without repeating",
+      "published": "2026-12-19 09:22 UTC",
+      "pub_dt": "2026-12-19T09:22:26+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.15",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15",
+      "summary": "OpenClaw v2026.12.15\n3,788 commits · 2,925 pull requests · 226 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nThanks\n@1052326311 @1159741258 @615Works @8000cabbage @A1M4N3 @aaajiao @abacha @Ade-hale @afterlife88 @ajmtrz @aking5879-byte @alexph-dev @Alix-007 @AmelioMansour @amittell @angristan @anmol0b @Anurag-5ingh @ArthurN",
+      "published": "2026-12-19 06:31 UTC",
+      "pub_dt": "2026-12-19T06:31:13+00:00"
+    },
     {
       "source": "TechCrunch AI",
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -137,118 +213,6 @@
       "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
       "published": "2026-12-18 23:43 UTC",
       "pub_dt": "2026-12-18T23:43:27+00:00"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]",
-      "published": "2026-12-18 23:04 UTC",
-      "pub_dt": "2026-12-18T23:04:08+00:00"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [&#8230;]",
-      "published": "2026-12-18 22:37 UTC",
-      "pub_dt": "2026-12-18T22:37:33+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "published": "2026-12-18 22:19 UTC",
-      "pub_dt": "2026-12-18T22:19:44+00:00"
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-      "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
-      "published": "2026-12-18 22:13 UTC",
-      "pub_dt": "2026-12-18T22:13:40+00:00"
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-      "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-      "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
-      "published": "2026-12-18 21:38 UTC",
-      "pub_dt": "2026-12-18T21:38:05+00:00"
-    },
-    {
-      "source": "OpenClaw GitHub",
-      "title": "openclaw 2026.12.15",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15",
-      "summary": "2026.12.15\nHighlights\n\nOn iPhone, open Side Chat to ask about a saved conversation without interrupting the agent’s work. (#220405) Related #220404 Thanks @vyctorbrzezowski.\nSend a correction while an ACP agent is working and it can act on it mid-turn if it supports steering. (#218270) Thanks @obviyus.\nDownload a local model from Settings → Models with llmman or Ollama on the Gateway host. (#212713) Thanks @ericcurtin and @obviyus.\nWhen a reply fails, the Control UI explains what happened and of",
-      "published": "2026-12-18 21:09 UTC",
-      "pub_dt": "2026-12-18T21:09:52+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "published": "2026-12-18 20:48 UTC",
-      "pub_dt": "2026-12-18T20:48:26+00:00"
-    },
-    {
-      "source": "NYTimes Technology",
-      "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-      "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-      "summary": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
-      "published": "2026-12-18 20:11 UTC",
-      "pub_dt": "2026-12-18T20:11:03+00:00"
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-      "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-      "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-      "published": "2026-12-18 19:58 UTC",
-      "pub_dt": "2026-12-18T19:58:58+00:00"
-    },
-    {
-      "source": "Axios",
-      "title": "Commerce Department adds dozens of foreign companies to blacklist",
-      "url": "https://www.axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick",
-      "summary": "The Commerce Department took steps on Friday to impose sweeping export restrictions on 47 foreign entities, signaling a broader crackdown on chip smuggling amid mounting criticism of its enforcement efforts.Why it matters: The move comes a day after Commerce Secretary Howard Lutnick faced a bipartisan grilling before the Senate Banking Committee over why he failed to prevent Singaporean firm Megaspeed from allegedly smuggling AI chips to China.Zoom in: The department added the additional organiz",
-      "published": "2026-12-18 19:39 UTC",
-      "pub_dt": "2026-12-18T19:39:58+00:00"
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Google launches Gemini Helium AI model that can cut coding costs",
-      "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-      "summary": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
-      "published": "2026-12-18 19:20 UTC",
-      "pub_dt": "2026-12-18T19:20:57+00:00"
-    },
-    {
-      "source": "Axios",
-      "title": "Scoop: Hassan targets Burgum over AI and data centers",
-      "url": "https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai",
-      "summary": "Sen. Maggie Hassan (D-N.H.) is zeroing in on Interior Secretary Doug Burgum — his reported AI investments and his department's approval process for data centers — as one of her first investigative targets in the Trump administration.Why it matters: As the incoming chair of the Senate Homeland Security and Governmental Affairs Committee, Hassan will have unilateral subpoena power.She's looking for answers from Burgum about a recent ProPublica investigation that reported he held investments worth ",
-      "published": "2026-12-18 19:00 UTC",
-      "pub_dt": "2026-12-18T19:00:08+00:00"
-    },
-    {
-      "source": "ZDNet AI",
-      "title": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
-      "url": "https://www.zdnet.com/innovation/openai-smart-speaker-more-delays/",
-      "summary": "Now due in spring 2027, the smart speaker is expected to boast at least one business application.",
-      "published": "2026-12-18 17:52 UTC",
-      "pub_dt": "2026-12-18T17:52:09+00:00"
-    },
-    {
-      "source": "ZDNet AI",
-      "title": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks",
-      "url": "https://www.zdnet.com/innovation/chatgpt-dots-apple-watch-launch/",
-      "summary": "Here’s how to access them, and why they could spell trouble for Siri AI.",
-      "published": "2026-12-18 16:54 UTC",
-      "pub_dt": "2026-12-18T16:54:16+00:00"
     }
   ]
 }
