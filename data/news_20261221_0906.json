@@ -1,0 +1,223 @@
+{
+  "timestamp": "2026-12-21T09:06:29.803333+09:00",
+  "time_slot": "朝",
+  "summary": {
+    "headline": "AIの競争軸が「モデル性能」から「利用規制と囲い込み」へ変転",
+    "thesis": "Anthropicの学習制限や米国の半導体規制を通じ、AIの主導権争いは単なる性能競争から、インフラと利用法のガバナンスを巡る囲い込みフェーズへと移行している。",
+    "opening": "【結論】本日の材料から見えてくるのは、AI産業における競争の主軸が、単なるモデルの賢さや機能の派手さから、「誰がインフラと利用のルールを握るか」という構造的な囲い込みへと完全にシフトしたという事実である。これまでAIの進化速度そのものが市場の関心を一身に集めていたが、足元では米国の法規制の締め付けや、先進プレイヤーによる利用制限が同時に表面化している。本稿では、Anthropicによるモデル学習利用のブロック方針や、米上院での半導体輸出管理法案の可決、そしてオープンソースおよびデスクトップ型エージェントの現場での実装スピードという一見バラバラの事象を束ね、今日のAI市場を動かす真の緊張関係を読み解く。",
+    "what_happened": "【事実】本日の主要な動きは、政策、企業戦略、そしてオープンソース実装の3つのレイヤーで起きた具体的な変化に集約される。第一に、政策・規制面では、CNBCおよびTechCrunchの報道によれば、米上院がAI Overwatch Actなどの重要条項を含む新しいAIチップ輸出管理法案を可決し、下院への送付を行った。またAxiosのインタビューにおいて、元CIAアナリストのエルッサ・スロットキン上院議員が今後12から18ヶ月以内のサイバーまたはAI版9/11への警戒感を示し、単一の委員会による強力なAI規制権限の付与を推進している。第二に、企業戦略のレイヤーでは、CNBCおよびAxiosが報じた通り、Anthropicが自社の対話AI「Claude」を新たなAIモデルの事前学習（プレトレーニング）に用いることをブロックする方針を打ち出した。この動きに対し、Nvidiaのジェンスン・フアン氏らが批判的な見解を示しており、業界内ではこれが「次世代のブレイクスルーを自社に独占するための引き上げ（階段外し）」ではないかという批判が渦巻いている。第三に、オープンソースおよび実用化のレイヤーでは、QwenのGitHubリポジトリ（v0.30.9およびv0.30.8）において、スタンドアロンでのマネージドエージェントの事前温めプール実装により、コールドブートの780ミリ秒から13.2ミリ秒へのレイテンシ劇的短縮が図られた。さらにWired誌の検証では、OpenAIのデスクトップエージェントがユーザーのiPhone上でチャット対応や買い物交渉を実用レベルで高速に実行していることが示されている。",
+    "why_now": "【解釈】今回の変化が動かしているのは、AIの「計算資源の調達可能性」と「知見の私有化」という、産業の土台をなす利権構造である。AnthropicによるClaudeの学習ブロックは、AIモデルが次の自己改良型モデルを生み出す「再帰的ループ」の独占を意味しており、オープンサイエンスの旗を降ろしてでも先行者利益を防衛するフェーズに入ったことを示唆する。これに同調するかのように米上院で通過した半導体輸出管理法案は、ハードウェアの物理的な移動とアクセスを国家安全保障の枠組みで完全に閉ざすものであり、計算資源のグローバルな流動性に決定的な制限を加える。結果として、最先端のモデル開発は少数のプレイヤーの要塞に閉じこもらざるを得なくなり、オープンソース陣営や実用エージェントを提供するプレイヤーとの間で、二極化が急速に進むことになる。この環境下では、純粋なアルゴリズムの優劣よりも、規制をいかに回避または適応し、手元のデスクトップやローカル環境でどれだけ低遅延なエージェントを回せるかが、事業者の生き残りを分ける実質的な競争ルールとなりつつある。",
+    "counterpoint": "【反証・留保】この「囲い込みと規制の強化が主導権を決定づける」という見立てが崩れる条件は、米国以外の地域におけるオープンソースモデルの圧倒的な自律的進化、および規制の枠外でのエコシステム形成である。もしAnthropicやOpenAIなどの主要プレイヤーによるアクセス制限が、逆にオープンソースコミュニティや中国勢（Qwen等）の結束を強め、ライセンスや規制に縛られない安価かつ高性能な代替ランタイムが一斉に普及した場合、西側の囲い込み戦略は機能不全に陥る。また、米国内の政治情勢の変化や政権移行によって、スロットキン議員らが推し進める強力な一元規制や輸出管理法案が骨抜きにされた場合、再び資本力にモノを言わせた力技のスケール競争へと市場が回帰する可能性も残されている。",
+    "japan_impact": "【日本の実務への示唆】日本企業が今週見直すべきは、単なる「どのLLMをAPI経由で使うか」という表層的なベンチマーク評価ではなく、自社のインフラ調達リスクと、エージェントの実装アーキテクチャである。米国の輸出管理法案の厳格化と先進モデルの学習ブロックの動きは、将来的にサードパーティ製APIへの過度な依存が、地政学的リスクや突然の利用規約変更によって事業停止に直結する脆弱性を抱えていることを意味する。実務においては、Qwen等の軽量マネージドエージェントやローカルランタイムの高速化技術に見られるように、自社環境やプライベートクラウド上でローカルプロセスとしてエージェントを自律稼働させる検証を急ぐべきである。また、規制強化の波が日本国内の法制化やデータ流通に及ぼす影響を見越し、調達先のマルチ化とコンプライアンス体制の再点検を今すぐ行うべき局面にある。",
+    "company_positions": [
+      {
+        "company": "Anthropic",
+        "status": "自社モデルClaudeを用いた新規AIモデルの事前学習のブロック方針を明確化し、批判を浴びつつも知見の囲い込みを断行している。",
+        "implication": "安全性と優位性の維持を名目に後発の追随を阻む一方、オープン性を重視する開発者コミュニティからの反発を買い、エコシステム全体の求心力を失うリスクを抱える。"
+      },
+      {
+        "company": "Qwen（Alibaba陣営）",
+        "status": "Qwen Code Desktopやマネージドエージェントのプリウォーミング実装を進め、ローカル環境での高速な動作と統合を加速させている。",
+        "implication": "西側の厳しい輸出管理や利用制限の網の目を縫うように、実用的なエージェント開発環境を軽量かつ低遅延で提供し、開発者層を着実に囲い込む。"
+      },
+      {
+        "company": "OpenAI",
+        "status": "デスクトップエージェント（Skydive等）を個人のモバイルやデスクトップ端末に直接解き放ち、実務や交渉の自動化を進めている。",
+        "implication": "APIの呼び出しを越えてユーザーの端末上の操作主導権を握ることで、プラットフォームとしての存在感を決定づけようとしている。"
+      }
+    ],
+    "next_signals": [
+      "米下院におけるAIチップ輸出管理法案の正式可決および成立の有無",
+      "Anthropicの学習ブロック方針に対抗するオープンソース側からの代替事前学習フレームワークの登場",
+      "Qwen等のローカルマネージドエージェント関連リポジトリにおける商用導入事例の拡大スピード"
+    ],
+    "sources": [
+      {
+        "title": "Qwen GitHub｜Release v0.30.9",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9"
+      },
+      {
+        "title": "CNBC Tech｜Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+        "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+      },
+      {
+        "title": "Axios｜Anthropic's critics say it's trying to keep the next AI breakthrough for itself",
+        "url": "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai"
+      },
+      {
+        "title": "Wired｜I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+        "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"
+      }
+    ],
+    "news_summary": "Anthropicの学習制限や米国の半導体規制を通じ、AIの主導権争いは単なる性能競争から、インフラと利用法のガバナンスを巡る囲い込みフェーズへと移行している。\n\n【事実】本日の主要な動きは、政策、企業戦略、そしてオープンソース実装の3つのレイヤーで起きた具体的な変化に集約される。第一に、政策・規制面では、CNBCおよびTechCrunchの報道によれば、米上院がAI Overwatch Actなどの重要条項を含む新しいAIチップ輸出管理法案を可決し、下院への送付を行った。またAxiosのインタビューにおいて、元CIAアナリストのエルッサ・スロットキン上院議員が今後12から18ヶ月以内のサイバーまたはAI版9/11への警戒感を示し、単一の委員会による強力なAI規制権限の付与を推進している。第二に、企業戦略のレイヤーでは、CNBCおよびAxiosが報じた通り、Anthropicが自社の対話AI「Claude」を新たなAIモデルの事前学習（プレトレーニング）に用いることをブロックする方針を打ち出した。この動きに対し、Nvidiaのジェンスン・フアン氏らが批判的な見解を示しており、業界内ではこれが「次世代のブレイクスルーを自社に独占するための引き上げ（階段外し）」ではないかという批判が渦巻いている。第三に、オープンソースおよび実用化のレイヤーでは、QwenのGitHubリポジトリ（v0.30.9およびv0.30.8）において、スタンドアロンでのマネージドエージェントの事前温めプール実装により、コールドブートの780ミリ秒から13.2ミリ秒へのレイテンシ劇的短縮が図られた。さらにWired誌の検証では、OpenAIのデスクトップエージェントがユーザーのiPhone上でチャット対応や買い物交渉を実用レベルで高速に実行していることが示されている。",
+    "opinion_summary": "【解釈】今回の変化が動かしているのは、AIの「計算資源の調達可能性」と「知見の私有化」という、産業の土台をなす利権構造である。AnthropicによるClaudeの学習ブロックは、AIモデルが次の自己改良型モデルを生み出す「再帰的ループ」の独占を意味しており、オープンサイエンスの旗を降ろしてでも先行者利益を防衛するフェーズに入ったことを示唆する。これに同調するかのように米上院で通過した半導体輸出管理法案は、ハードウェアの物理的な移動とアクセスを国家安全保障の枠組みで完全に閉ざすものであり、計算資源のグローバルな流動性に決定的な制限を加える。結果として、最先端のモデル開発は少数のプレイヤーの要塞に閉じこもらざるを得なくなり、オープンソース陣営や実用エージェントを提供するプレイヤーとの間で、二極化が急速に進むことになる。この環境下では、純粋なアルゴリズムの優劣よりも、規制をいかに回避または適応し、手元のデスクトップやローカル環境でどれだけ低遅延なエージェントを回せるかが、事業者の生き残りを分ける実質的な競争ルールとなりつつある。",
+    "sentiment": {
+      "positive": "",
+      "negative": "【反証・留保】この「囲い込みと規制の強化が主導権を決定づける」という見立てが崩れる条件は、米国以外の地域におけるオープンソースモデルの圧倒的な自律的進化、および規制の枠外でのエコシステム形成である。もしAnthropicやOpenAIなどの主要プレイヤーによるアクセス制限が、逆にオープンソースコミュニティや中国勢（Qwen等）の結束を強め、ライセンスや規制に縛られない安価かつ高性能な代替ランタイムが一斉に普及した場合、西側の囲い込み戦略は機能不全に陥る。また、米国内の政治情勢の変化や政権移行によって、スロットキン議員らが推し進める強力な一元規制や輸出管理法案が骨抜きにされた場合、再び資本力にモノを言わせた力技のスケール競争へと市場が回帰する可能性も残されている。",
+      "neutral": "事実と分析を分けて掲載しています。"
+    },
+    "top_articles": [
+      {
+        "rank": 1,
+        "title": "Qwen GitHub｜Release v0.30.9",
+        "source": "Qwen GitHub",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+        "point": "Highlights\n\nAOT installs now run JavaScript workers with the bundled interpreter, keep CLI relaunches on the compiled ap"
+      },
+      {
+        "rank": 2,
+        "title": "CNBC Tech｜Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+        "source": "CNBC Tech",
+        "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+        "point": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act"
+      },
+      {
+        "rank": 3,
+        "title": "Axios｜Anthropic's critics say it's trying to keep the next AI breakthrough for itself",
+        "source": "Axios",
+        "url": "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai",
+        "point": "For the first time since his sex scandal came to light, Nvidia's Jensen Huang is speaking out about someone else's behav"
+      },
+      {
+        "rank": 4,
+        "title": "Wired｜I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+        "source": "Wired",
+        "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+        "point": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary "
+      }
+    ],
+    "joho_picks": [
+      {
+        "headline": "AIの競争軸が「モデル性能」から「利用規制と囲い込み」へ変転",
+        "source_title": "中心テーマ型編集記事",
+        "source_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+        "source_name": "AI News Daily編集部",
+        "body": "【結論】本日の材料から見えてくるのは、AI産業における競争の主軸が、単なるモデルの賢さや機能の派手さから、「誰がインフラと利用のルールを握るか」という構造的な囲い込みへと完全にシフトしたという事実である。これまでAIの進化速度そのものが市場の関心を一身に集めていたが、足元では米国の法規制の締め付けや、先進プレイヤーによる利用制限が同時に表面化している。本稿では、Anthropicによるモデル学習利用のブロック方針や、米上院での半導体輸出管理法案の可決、そしてオープンソースおよびデスクトップ型エージェントの現場での実装スピードという一見バラバラの事象を束ね、今日のAI市場を動かす真の緊張関係を読み解く。\n\n【事実】本日の主要な動きは、政策、企業戦略、そしてオープンソース実装の3つのレイヤーで起きた具体的な変化に集約される。第一に、政策・規制面では、CNBCおよびTechCrunchの報道によれば、米上院がAI Overwatch Actなどの重要条項を含む新しいAIチップ輸出管理法案を可決し、下院への送付を行った。またAxiosのインタビューにおいて、元CIAアナリストのエルッサ・スロットキン上院議員が今後12から18ヶ月以内のサイバーまたはAI版9/11への警戒感を示し、単一の委員会による強力なAI規制権限の付与を推進している。第二に、企業戦略のレイヤーでは、CNBCおよびAxiosが報じた通り、Anthropicが自社の対話AI「Claude」を新たなAIモデルの事前学習（プレトレーニング）に用いることをブロックする方針を打ち出した。この動きに対し、Nvidiaのジェンスン・フアン氏らが批判的な見解を示しており、業界内ではこれが「次世代のブレイクスルーを自社に独占するための引き上げ（階段外し）」ではないかという批判が渦巻いている。第三に、オープンソースおよび実用化のレイヤーでは、QwenのGitHubリポジトリ（v0.30.9およびv0.30.8）において、スタンドアロンでのマネージドエージェントの事前温めプール実装により、コールドブートの780ミリ秒から13.2ミリ秒へのレイテンシ劇的短縮が図られた。さらにWired誌の検証では、OpenAIのデスクトップエージェントがユーザーのiPhone上でチャット対応や買い物交渉を実用レベルで高速に実行していることが示されている。\n\n【解釈】今回の変化が動かしているのは、AIの「計算資源の調達可能性」と「知見の私有化」という、産業の土台をなす利権構造である。AnthropicによるClaudeの学習ブロックは、AIモデルが次の自己改良型モデルを生み出す「再帰的ループ」の独占を意味しており、オープンサイエンスの旗を降ろしてでも先行者利益を防衛するフェーズに入ったことを示唆する。これに同調するかのように米上院で通過した半導体輸出管理法案は、ハードウェアの物理的な移動とアクセスを国家安全保障の枠組みで完全に閉ざすものであり、計算資源のグローバルな流動性に決定的な制限を加える。結果として、最先端のモデル開発は少数のプレイヤーの要塞に閉じこもらざるを得なくなり、オープンソース陣営や実用エージェントを提供するプレイヤーとの間で、二極化が急速に進むことになる。この環境下では、純粋なアルゴリズムの優劣よりも、規制をいかに回避または適応し、手元のデスクトップやローカル環境でどれだけ低遅延なエージェントを回せるかが、事業者の生き残りを分ける実質的な競争ルールとなりつつある。\n\n【競争の構図】\n【Anthropic】\n自社モデルClaudeを用いた新規AIモデルの事前学習のブロック方針を明確化し、批判を浴びつつも知見の囲い込みを断行している。\n→ 安全性と優位性の維持を名目に後発の追随を阻む一方、オープン性を重視する開発者コミュニティからの反発を買い、エコシステム全体の求心力を失うリスクを抱える。\n\n【Qwen（Alibaba陣営）】\nQwen Code Desktopやマネージドエージェントのプリウォーミング実装を進め、ローカル環境での高速な動作と統合を加速させている。\n→ 西側の厳しい輸出管理や利用制限の網の目を縫うように、実用的なエージェント開発環境を軽量かつ低遅延で提供し、開発者層を着実に囲い込む。\n\n【OpenAI】\nデスクトップエージェント（Skydive等）を個人のモバイルやデスクトップ端末に直接解き放ち、実務や交渉の自動化を進めている。\n→ APIの呼び出しを越えてユーザーの端末上の操作主導権を握ることで、プラットフォームとしての存在感を決定づけようとしている。",
+        "why_matters": "【日本の実務への示唆】日本企業が今週見直すべきは、単なる「どのLLMをAPI経由で使うか」という表層的なベンチマーク評価ではなく、自社のインフラ調達リスクと、エージェントの実装アーキテクチャである。米国の輸出管理法案の厳格化と先進モデルの学習ブロックの動きは、将来的にサードパーティ製APIへの過度な依存が、地政学的リスクや突然の利用規約変更によって事業停止に直結する脆弱性を抱えていることを意味する。実務においては、Qwen等の軽量マネージドエージェントやローカルランタイムの高速化技術に見られるように、自社環境やプライベートクラウド上でローカルプロセスとしてエージェントを自律稼働させる検証を急ぐべきである。また、規制強化の波が日本国内の法制化やデータ流通に及ぼす影響を見越し、調達先のマルチ化とコンプライアンス体制の再点検を今すぐ行うべき局面にある。\n\n【反証・留保】この「囲い込みと規制の強化が主導権を決定づける」という見立てが崩れる条件は、米国以外の地域におけるオープンソースモデルの圧倒的な自律的進化、および規制の枠外でのエコシステム形成である。もしAnthropicやOpenAIなどの主要プレイヤーによるアクセス制限が、逆にオープンソースコミュニティや中国勢（Qwen等）の結束を強め、ライセンスや規制に縛られない安価かつ高性能な代替ランタイムが一斉に普及した場合、西側の囲い込み戦略は機能不全に陥る。また、米国内の政治情勢の変化や政権移行によって、スロットキン議員らが推し進める強力な一元規制や輸出管理法案が骨抜きにされた場合、再び資本力にモノを言わせた力技のスケール競争へと市場が回帰する可能性も残されている。",
+        "context": "【次の観測点】\n・米下院におけるAIチップ輸出管理法案の正式可決および成立の有無\n・Anthropicの学習ブロック方針に対抗するオープンソース側からの代替事前学習フレームワークの登場\n・Qwen等のローカルマネージドエージェント関連リポジトリにおける商用導入事例の拡大スピード"
+      }
+    ]
+  },
+  "raw_articles": [
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.16",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.16",
+      "summary": "OpenClaw v2026.12.16\n288 commits · 239 pull requests · 66 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nThanks\n@alexph-dev @Alix-007 @angristan @anmol0b @Anurag-5ingh @art22s @AS76 @brandon-julio-t @brandonulrich @buddyh @cellect-bot @chelsealong @clawSean @clement-songis @daniel-lxs @dgilperez @dnchehov3 @drobison00 @eleq",
+      "published": "2026-12-20 22:13 UTC",
+      "pub_dt": "2026-12-20T22:13:02+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "published": "2026-12-20 21:48 UTC",
+      "pub_dt": "2026-12-20T21:48:42+00:00"
+    },
+    {
+      "source": "Qwen GitHub",
+      "title": "Qwen Code Desktop v0.30.9",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.9",
+      "summary": "What's Changed\n\nfix(serve): dedupe incomplete history report by workspace by @he-yufeng in #21362\nfix(cli): run JavaScript workers with the bundled interpreter in AOT installs by @yiliang114 in #21495\nfeat(web-shell): open the PR decision console in place and surface sandboxed verification verdicts by @wenshao in #21433\nfeat(managed-agent,web-shell): add Managed Usage &amp; Time tool timing, turn timeline, and dogfooding component timings by @wenshao in #21243\nfeat(serve): add built-in DingTalk ",
+      "published": "2026-12-20 21:16 UTC",
+      "pub_dt": "2026-12-20T21:16:18+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "summary": "The House could take up the bill on Monday.",
+      "published": "2026-12-20 21:05 UTC",
+      "pub_dt": "2026-12-20T21:05:06+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "published": "2026-12-20 20:06 UTC",
+      "pub_dt": "2026-12-20T20:06:14+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+      "published": "2026-12-20 19:30 UTC",
+      "pub_dt": "2026-12-20T19:30:58+00:00"
+    },
+    {
+      "source": "Qwen GitHub",
+      "title": "Release v0.30.9",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+      "summary": "Highlights\n\nAOT installs now run JavaScript workers with the bundled interpreter, keep CLI relaunches on the compiled app, and report a missing interpreter instead of recursing. (#21495)\nqwen serve now supports built-in DingTalk OAuth 2.0 login end to end, including the Web Shell login gate and 401 re-login banner on desktop and mobile. (#21517)\nAdds an opt-in pre-warmed standby worker pool for local-process managed agents, cutting ready handoff to 13.2 ms median versus a 780 ms cold boot. (#215",
+      "published": "2026-12-20 19:01 UTC",
+      "pub_dt": "2026-12-20T19:01:48+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "published": "2026-12-20 17:26 UTC",
+      "pub_dt": "2026-12-20T17:26:34+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "published": "2026-12-20 16:10 UTC",
+      "pub_dt": "2026-12-20T16:10:00+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "Axios interview: Sen. Elissa Slotkin warns of cyber 9/11, prods Congress to act",
+      "url": "https://www.axios.com/2026/12/20/elissa-slotkin-ai-911-congress-regulation",
+      "summary": "Sen. Elissa Slotkin (D-Mich.), a former CIA analyst who'll be front and center in Washington's great AI debate when Democrats take control of Congress in 14 days, tells me America could be headed for a \"cyber or AI 9/11\" in the next 12 to 18 months.Why it matters: Senate Democrats have endorsed Slotkin's proposal to give a single congressional committee sweeping authority to write AI legislation, potentially accelerating Washington's response to the technology.Congress has been \"delinquent up he",
+      "published": "2026-12-20 16:02 UTC",
+      "pub_dt": "2026-12-20T16:02:21+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself",
+      "url": "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai",
+      "summary": "For the first time since his sex scandal came to light, Nvidia's Jensen Huang is speaking out about someone else's behavior — tacitly criticizing Anthropic for restricting Claude's use for research.He joins an increasingly large and angry chorus.Why it matters: A Friday night post from an Anthropic co-founder has angered the AI Twitterati, who see the industry's dominant player trying to pull up the stairs behind them and keep others from building.Tech heavyweights don't use the word \"monopoly\" ",
+      "published": "2026-12-20 15:39 UTC",
+      "pub_dt": "2026-12-20T15:39:05+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "America's competing visions of Jesus enter the AI age",
+      "url": "https://www.axios.com/2026/12/20/americas-competing-visions-jesus-ai-age-hollywood",
+      "summary": "AI lets Christians, with a few keystrokes, do what artists have done for centuries: create Jesus in their own image.Why it matters: The fight over what Jesus looks like has long doubled as a battle over who gets to claim him. And now AI gives more people a say as Christianity's demographic center shifts away from Europe.Driving the news: A Catholic church in Durham, North Carolina, displayed an AI-generated image of the Nativity last Christmas, according to research for November's American Acade",
+      "published": "2026-12-20 14:15 UTC",
+      "pub_dt": "2026-12-20T14:15:43+00:00"
+    },
+    {
+      "source": "Wired",
+      "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+      "url": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
+      "summary": "Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop.",
+      "published": "2026-12-20 12:00 UTC",
+      "pub_dt": "2026-12-20T12:00:00+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]",
+      "published": "2026-12-20 11:59 UTC",
+      "pub_dt": "2026-12-20T11:59:15+00:00"
+    },
+    {
+      "source": "Wired",
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "published": "2026-12-20 10:30 UTC",
+      "pub_dt": "2026-12-20T10:30:00+00:00"
+    }
+  ]
+}
