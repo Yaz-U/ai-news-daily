@@ -1,0 +1,223 @@
+{
+  "timestamp": "2026-12-24T10:04:55.103594+09:00",
+  "time_slot": "朝",
+  "summary": {
+    "headline": "エージェント社会と地政学が同時に揺さぶる分水嶺",
+    "thesis": "AIは「対話ツール」から自律駆動するエージェントへと主戦場を移し、同時に米国の半導体規制と貿易摩擦がハードウェアの流通構造を脅かしている。技術の自律性と国家間の分断が同時に進行する中、実務者はインフラとセキュリティの前提を根本から見直す必要がある。",
+    "opening": "【結論】AI競争の主導権は単なるモデルの性能比較から、「エージェントによる自律的な業務遂行」と「地政学的リスクに左右されないハードウェア確保」の二大軸へと完全に移行した。本稿では、AnthropicやGoogleのエージェント実用化の動きと、米議会の半導体輸出規制法案およびトランプ大統領の動向を一つの緊張感ある問いとして束ねる。技術が人間を置いて自走し始める一方で、それを支える半導体サプライチェーンは国家間の対立によって不安定さを増している。この乖離が、ビジネスパーソンの投資と調達の判断基準をどこへ導くのかを読み解く。",
+    "what_happened": "【事実】足元の動向は、ソフトウェアレイヤーの自律化とハードウェアを巡る政治的緊張の双方向で進行している。TechCrunchの報道によれば、Anthropic社内では何万ものAIエージェントが業務を駆動させ、人間がそれに追いつく構図が生まれている。また、GoogleはGmailやMaps、Calendarなどの自社サービスを統合して高速化する新しい「Gemini agent」を一般向けに展開し始めた（NYTimes）。一方でハードウェアとインフラの領域では、米議会が可決した「Export Controls Modernization Act（輸出管理近代化法）」などのAIチップ輸出規制強化が、半導体株の下落を引き起こし、中国やオランダのASMLなど同盟国からの反発を招いている（NYTimes、CNBC）。これに対しトランプ大統領は、さらなる規制が株式市場の混乱や貿易戦争を招くとして拒否権を示唆し、米中間の貿易休戦協定を7月10日まで延長する事態となっている（CNBC、Axios）。さらにセキュリティ分野では、AIを活用したハッキングの急増によりCloudflareへの攻撃対応要請が3,000%急増し、AIによる暗号解読の生存期間が6ヶ月未満に縮小しているとの指摘もなされている（Axios、TechCrunch）。",
+    "why_now": "【解釈】今回の変化の本質は、「AIの利用価値が、人間が指示を出すチャット型から、システムやエージェントが自律的に動く実務型へ不可逆的にシフトした点」にある。Anthropic社内の実態やGoogleのGeminiエージェントの展開は、AIが単なる補助輪ではなく、組織のワークフローや日常のインフラそのものを動かす主役に変わったことを示している。しかし、この高度な計算資源と自律駆動の裏腹で、物理的なインフラである半導体のサプライチェーンは米国の輸出規制という政治的リスクに直接さらされている。半導体株の急落やASMLのロビー活動、そして大統領による拒否権示唆の背景にあるのは、「AIの進化スピード」と「国家安全保障に基づく供給制限」というアクセルとブレーキの深刻な矛盾である。さらに、AIハッキングの急増と暗号解読のリスク短縮は、エージェントが自律化するほどセキュリティの脆弱性がシステム全体の致命傷になることを意味しており、収益化や導入の前提そのものを揺さぶっている。",
+    "counterpoint": "【反証・留保】この見立てが過大評価に終わる条件は、第一に米国と中国の間で半導体規制を巡る妥協点が形成され、ハードウェアの流通コストと供給安定性が完全に回復した場合である。もしトランプ大統領が輸出規制法案に正式に拒否権を発動し、サプライチェーンの分断が回避されれば、インフラ調達のリスクは後退し、従来型の資本投下が再開される。第二に、AIエージェントの自律駆動やハッキングの脅威が現場の誇大広告であり、実務における導入障壁やガバナンス上の制約によって限定的な普及にとどまる場合、セキュリティの急進的な見直しやエージェント中心の組織論は時期尚早な議論となる。",
+    "japan_impact": "【日本の実務への示唆】日本企業は、単なる生成AIの業務効率化（チャットボットの導入など）の検証を早急に終了し、「AIエージェントが直接社内システムや外部APIを操作する前提でのセキュリティとインフラの再設計」に着手すべきである。特に、暗号化の寿命短縮やAIハッキングの急増（Cloudflareの事例など）を踏まえ、機密データの保管場所やアクセス権限のガバナンスを見直す必要がある。また、米国の半導体規制と貿易摩擦の動向に左右されないよう、GPU等の計算資源の調達先やクラウドベンダーの契約において地政学的なリスクヘッジを組み込むことが不可欠である。",
+    "company_positions": [
+      {
+        "company": "Anthropic",
+        "status": "社内で数万ものAIエージェントが業務を駆動させ、人間が追いつく体制に移行している（TechCrunch）。",
+        "implication": "「人間がプロンプトを入力する」段階を飛び越し、組織運営そのものをエージェントに委ねる先進モデルの実験場として、他社に対する大きな先行優位を持つ一方で、ガバナンスの喪失リスクと背中合わせにある。"
+      },
+      {
+        "company": "Google",
+        "status": "Gmail、Maps、Calendarなどの自社サービスを統合・高速化する「Gemini agent」を一般向けに投入した（NYTimes）。",
+        "implication": "既存の巨大なプラットフォーム流通網とエージェント機能を直結させることで、日常的な消費者・実務の導線における主導権を確実に握りに行く布陣となっている。"
+      },
+      {
+        "company": "ASML",
+        "status": "米国の対中AIチップおよび製造装置の輸出規制強化に対し、強力なロビー活動を展開して反発している（CNBC）。",
+        "implication": "地政学的規制の直接的なターゲットとしてサプライチェーン上のボトルネックを握っており、米国の政治動向によって収益構造と販売戦略が大きく左右される脆弱性を抱える。"
+      }
+    ],
+    "next_signals": [
+      "トランプ政権による半導体輸出規制法案への正式な拒否権発動の有無と、米中貿易休戦期間（7月10日まで）の追加交渉の行方",
+      "AnthropicやGoogleのエージェント機能の法人向け導入におけるセキュリティインシデントやガバナンス上のトラブル発生状況",
+      "AIによる暗号解読の加速に対応した主要IT・金融インフラの暗号規格移行スケジュールの大幅な前倒し観測"
+    ],
+    "sources": [
+      {
+        "title": "NYTimes Technology｜Google’s A.I. Agent Has Arrived. Try These 5 Tasks.",
+        "url": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html"
+      },
+      {
+        "title": "TechCrunch AI｜Inside Anthropic, AI agents run the show and humans try to catch up",
+        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+      },
+      {
+        "title": "Axios｜Trump warns China chip curbs could force trade war, hinting at veto",
+        "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto"
+      },
+      {
+        "title": "CNBC Tech｜ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+        "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+      }
+    ],
+    "news_summary": "AIは「対話ツール」から自律駆動するエージェントへと主戦場を移し、同時に米国の半導体規制と貿易摩擦がハードウェアの流通構造を脅かしている。技術の自律性と国家間の分断が同時に進行する中、実務者はインフラとセキュリティの前提を根本から見直す必要がある。\n\n【事実】足元の動向は、ソフトウェアレイヤーの自律化とハードウェアを巡る政治的緊張の双方向で進行している。TechCrunchの報道によれば、Anthropic社内では何万ものAIエージェントが業務を駆動させ、人間がそれに追いつく構図が生まれている。また、GoogleはGmailやMaps、Calendarなどの自社サービスを統合して高速化する新しい「Gemini agent」を一般向けに展開し始めた（NYTimes）。一方でハードウェアとインフラの領域では、米議会が可決した「Export Controls Modernization Act（輸出管理近代化法）」などのAIチップ輸出規制強化が、半導体株の下落を引き起こし、中国やオランダのASMLなど同盟国からの反発を招いている（NYTimes、CNBC）。これに対しトランプ大統領は、さらなる規制が株式市場の混乱や貿易戦争を招くとして拒否権を示唆し、米中間の貿易休戦協定を7月10日まで延長する事態となっている（CNBC、Axios）。さらにセキュリティ分野では、AIを活用したハッキングの急増によりCloudflareへの攻撃対応要請が3,000%急増し、AIによる暗号解読の生存期間が6ヶ月未満に縮小しているとの指摘もなされている（Axios、TechCrunch）。",
+    "opinion_summary": "【解釈】今回の変化の本質は、「AIの利用価値が、人間が指示を出すチャット型から、システムやエージェントが自律的に動く実務型へ不可逆的にシフトした点」にある。Anthropic社内の実態やGoogleのGeminiエージェントの展開は、AIが単なる補助輪ではなく、組織のワークフローや日常のインフラそのものを動かす主役に変わったことを示している。しかし、この高度な計算資源と自律駆動の裏腹で、物理的なインフラである半導体のサプライチェーンは米国の輸出規制という政治的リスクに直接さらされている。半導体株の急落やASMLのロビー活動、そして大統領による拒否権示唆の背景にあるのは、「AIの進化スピード」と「国家安全保障に基づく供給制限」というアクセルとブレーキの深刻な矛盾である。さらに、AIハッキングの急増と暗号解読のリスク短縮は、エージェントが自律化するほどセキュリティの脆弱性がシステム全体の致命傷になることを意味しており、収益化や導入の前提そのものを揺さぶっている。",
+    "sentiment": {
+      "positive": "",
+      "negative": "【反証・留保】この見立てが過大評価に終わる条件は、第一に米国と中国の間で半導体規制を巡る妥協点が形成され、ハードウェアの流通コストと供給安定性が完全に回復した場合である。もしトランプ大統領が輸出規制法案に正式に拒否権を発動し、サプライチェーンの分断が回避されれば、インフラ調達のリスクは後退し、従来型の資本投下が再開される。第二に、AIエージェントの自律駆動やハッキングの脅威が現場の誇大広告であり、実務における導入障壁やガバナンス上の制約によって限定的な普及にとどまる場合、セキュリティの急進的な見直しやエージェント中心の組織論は時期尚早な議論となる。",
+      "neutral": "事実と分析を分けて掲載しています。"
+    },
+    "top_articles": [
+      {
+        "rank": 1,
+        "title": "NYTimes Technology｜Google’s A.I. Agent Has Arrived. Try These 5 Tasks.",
+        "source": "NYTimes Technology",
+        "url": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html",
+        "point": "Google’s new Gemini agent can speed up and enhance the way we use the company’s services, including Gmail, Maps and Cale"
+      },
+      {
+        "rank": 2,
+        "title": "TechCrunch AI｜Inside Anthropic, AI agents run the show and humans try to catch up",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+        "point": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to cat"
+      },
+      {
+        "rank": 3,
+        "title": "Axios｜Trump warns China chip curbs could force trade war, hinting at veto",
+        "source": "Axios",
+        "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto",
+        "point": "President Trump warned that a new package of curbs on chip exports could hurt the stock market and cause a trade war wit"
+      },
+      {
+        "rank": 4,
+        "title": "CNBC Tech｜ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+        "source": "CNBC Tech",
+        "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+        "point": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking mac"
+      }
+    ],
+    "joho_picks": [
+      {
+        "headline": "エージェント社会と地政学が同時に揺さぶる分水嶺",
+        "source_title": "中心テーマ型編集記事",
+        "source_url": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html",
+        "source_name": "AI News Daily編集部",
+        "body": "【結論】AI競争の主導権は単なるモデルの性能比較から、「エージェントによる自律的な業務遂行」と「地政学的リスクに左右されないハードウェア確保」の二大軸へと完全に移行した。本稿では、AnthropicやGoogleのエージェント実用化の動きと、米議会の半導体輸出規制法案およびトランプ大統領の動向を一つの緊張感ある問いとして束ねる。技術が人間を置いて自走し始める一方で、それを支える半導体サプライチェーンは国家間の対立によって不安定さを増している。この乖離が、ビジネスパーソンの投資と調達の判断基準をどこへ導くのかを読み解く。\n\n【事実】足元の動向は、ソフトウェアレイヤーの自律化とハードウェアを巡る政治的緊張の双方向で進行している。TechCrunchの報道によれば、Anthropic社内では何万ものAIエージェントが業務を駆動させ、人間がそれに追いつく構図が生まれている。また、GoogleはGmailやMaps、Calendarなどの自社サービスを統合して高速化する新しい「Gemini agent」を一般向けに展開し始めた（NYTimes）。一方でハードウェアとインフラの領域では、米議会が可決した「Export Controls Modernization Act（輸出管理近代化法）」などのAIチップ輸出規制強化が、半導体株の下落を引き起こし、中国やオランダのASMLなど同盟国からの反発を招いている（NYTimes、CNBC）。これに対しトランプ大統領は、さらなる規制が株式市場の混乱や貿易戦争を招くとして拒否権を示唆し、米中間の貿易休戦協定を7月10日まで延長する事態となっている（CNBC、Axios）。さらにセキュリティ分野では、AIを活用したハッキングの急増によりCloudflareへの攻撃対応要請が3,000%急増し、AIによる暗号解読の生存期間が6ヶ月未満に縮小しているとの指摘もなされている（Axios、TechCrunch）。\n\n【解釈】今回の変化の本質は、「AIの利用価値が、人間が指示を出すチャット型から、システムやエージェントが自律的に動く実務型へ不可逆的にシフトした点」にある。Anthropic社内の実態やGoogleのGeminiエージェントの展開は、AIが単なる補助輪ではなく、組織のワークフローや日常のインフラそのものを動かす主役に変わったことを示している。しかし、この高度な計算資源と自律駆動の裏腹で、物理的なインフラである半導体のサプライチェーンは米国の輸出規制という政治的リスクに直接さらされている。半導体株の急落やASMLのロビー活動、そして大統領による拒否権示唆の背景にあるのは、「AIの進化スピード」と「国家安全保障に基づく供給制限」というアクセルとブレーキの深刻な矛盾である。さらに、AIハッキングの急増と暗号解読のリスク短縮は、エージェントが自律化するほどセキュリティの脆弱性がシステム全体の致命傷になることを意味しており、収益化や導入の前提そのものを揺さぶっている。\n\n【競争の構図】\n【Anthropic】\n社内で数万ものAIエージェントが業務を駆動させ、人間が追いつく体制に移行している（TechCrunch）。\n→ 「人間がプロンプトを入力する」段階を飛び越し、組織運営そのものをエージェントに委ねる先進モデルの実験場として、他社に対する大きな先行優位を持つ一方で、ガバナンスの喪失リスクと背中合わせにある。\n\n【Google】\nGmail、Maps、Calendarなどの自社サービスを統合・高速化する「Gemini agent」を一般向けに投入した（NYTimes）。\n→ 既存の巨大なプラットフォーム流通網とエージェント機能を直結させることで、日常的な消費者・実務の導線における主導権を確実に握りに行く布陣となっている。\n\n【ASML】\n米国の対中AIチップおよび製造装置の輸出規制強化に対し、強力なロビー活動を展開して反発している（CNBC）。\n→ 地政学的規制の直接的なターゲットとしてサプライチェーン上のボトルネックを握っており、米国の政治動向によって収益構造と販売戦略が大きく左右される脆弱性を抱える。",
+        "why_matters": "【日本の実務への示唆】日本企業は、単なる生成AIの業務効率化（チャットボットの導入など）の検証を早急に終了し、「AIエージェントが直接社内システムや外部APIを操作する前提でのセキュリティとインフラの再設計」に着手すべきである。特に、暗号化の寿命短縮やAIハッキングの急増（Cloudflareの事例など）を踏まえ、機密データの保管場所やアクセス権限のガバナンスを見直す必要がある。また、米国の半導体規制と貿易摩擦の動向に左右されないよう、GPU等の計算資源の調達先やクラウドベンダーの契約において地政学的なリスクヘッジを組み込むことが不可欠である。\n\n【反証・留保】この見立てが過大評価に終わる条件は、第一に米国と中国の間で半導体規制を巡る妥協点が形成され、ハードウェアの流通コストと供給安定性が完全に回復した場合である。もしトランプ大統領が輸出規制法案に正式に拒否権を発動し、サプライチェーンの分断が回避されれば、インフラ調達のリスクは後退し、従来型の資本投下が再開される。第二に、AIエージェントの自律駆動やハッキングの脅威が現場の誇大広告であり、実務における導入障壁やガバナンス上の制約によって限定的な普及にとどまる場合、セキュリティの急進的な見直しやエージェント中心の組織論は時期尚早な議論となる。",
+        "context": "【次の観測点】\n・トランプ政権による半導体輸出規制法案への正式な拒否権発動の有無と、米中貿易休戦期間（7月10日まで）の追加交渉の行方\n・AnthropicやGoogleのエージェント機能の法人向け導入におけるセキュリティインシデントやガバナンス上のトラブル発生状況\n・AIによる暗号解読の加速に対応した主要IT・金融インフラの暗号規格移行スケジュールの大幅な前倒し観測"
+      }
+    ]
+  },
+  "raw_articles": [
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.19",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.19",
+      "summary": "OpenClaw v2026.12.19\n295 commits · 273 pull requests · 98 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nComplete contribution record\nThanks\n@1159741258 @a9ia @abacha @Abitamim @alexeysophia @alexph-dev @alieralex @Alix-007 @AMANKUMAR7777 @angristan @aniruddhaadak80 @anmol0b @Anurag-5ingh @anyech @arturict @AS76 @astorozhev",
+      "published": "2026-12-24 00:51 UTC",
+      "pub_dt": "2026-12-24T00:51:38+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.18",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18",
+      "summary": "OpenClaw v2026.12.18\n3,088 commits · 2,221 pull requests · 210 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nComplete contribution record\nThanks\n@1159741258 @16525678 @A-Cepheus @abacha @abnan @aecom @afterlife88 @ajmtrz @ajperalta @Akhrameev @alainasclaw @AlexisBallo2 @alexph-dev @Alix-007 @AmelioMansour @Android-Login-An",
+      "published": "2026-12-24 00:14 UTC",
+      "pub_dt": "2026-12-24T00:14:11+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+      "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+      "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
+      "published": "2026-12-23 23:58 UTC",
+      "pub_dt": "2026-12-23T23:58:09+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "published": "2026-12-23 22:19 UTC",
+      "pub_dt": "2026-12-23T22:19:38+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+      "published": "2026-12-23 22:12 UTC",
+      "pub_dt": "2026-12-23T22:12:49+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "release-publish/755805ed44eb-1798064313",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/release-publish%2F755805ed44eb-1798064313",
+      "summary": "fix: stop blaming openclaw.json when OpenClaw can't access its state …",
+      "published": "2026-12-23 22:05 UTC",
+      "pub_dt": "2026-12-23T22:05:32+00:00"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
+      "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost savings from smart routing and named codebase readiness as the main bottleneck. By Mark Silvester",
+      "published": "2026-12-23 22:00 UTC",
+      "pub_dt": "2026-12-23T22:00:00+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+      "published": "2026-12-23 21:37 UTC",
+      "pub_dt": "2026-12-23T21:37:12+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks.",
+      "url": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html",
+      "summary": "Google’s new Gemini agent can speed up and enhance the way we use the company’s services, including Gmail, Maps and Calendar.",
+      "published": "2026-12-23 20:11 UTC",
+      "pub_dt": "2026-12-23T20:11:55+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "published": "2026-12-23 18:51 UTC",
+      "pub_dt": "2026-12-23T18:51:10+00:00"
+    },
+    {
+      "source": "ZDNet AI",
+      "title": "Whoop wants its AI agent to talk to your doctor – here’s how",
+      "url": "https://www.zdnet.com/health/whoop-ai-agent-doctor/",
+      "summary": "Fitness band maker Whoop is investing in advanced AI that could potentially forecast diseases.",
+      "published": "2026-12-23 17:29 UTC",
+      "pub_dt": "2026-12-23T17:29:40+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+      "published": "2026-12-23 17:10 UTC",
+      "pub_dt": "2026-12-23T17:10:38+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "published": "2026-12-23 16:43 UTC",
+      "pub_dt": "2026-12-23T16:43:29+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [&#8230;]",
+      "published": "2026-12-23 16:07 UTC",
+      "pub_dt": "2026-12-23T16:07:21+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [&#8230;]",
+      "published": "2026-12-23 15:13 UTC",
+      "pub_dt": "2026-12-23T15:13:22+00:00"
+    }
+  ]
+}
