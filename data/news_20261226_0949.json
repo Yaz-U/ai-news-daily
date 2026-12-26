@@ -1,0 +1,213 @@
+{
+  "timestamp": "2026-12-26T09:49:46.962471+09:00",
+  "time_slot": "朝",
+  "summary": {
+    "headline": "エージェント用仕様と高速化が進むAI開発現場",
+    "thesis": "AIの開発と実用化の主軸は単なるモデルの性能向上から、AIエージェント向けの機械可読な仕様策定や実行環境の最適化へとシフトしつつある。",
+    "opening": "【結論】AI競争の主戦場は、人間向けのモデル精度や機能の誇示から、AIエージェントが自律的に動きやすいインフラやデータ構造の整備へと移行している。本稿では、OpenClawのリリース動向やQwenのプレビュー版、データ処理ライブラリの更新などを通じて、開発現場の足元で何が変わっているのかを読み解く。単なる「賢さ」の勝負から、システム同士が連携し実務を回すための「流通・実行のルール」を誰が握るかのフェーズに入ったと言える。",
+    "what_happened": "【事実】オープンソースのAIエージェント基盤であるOpenClawは、2026年12月中旬から下旬にかけて矢継ぎ早にアップデートを重ねた。特筆すべきは、リリースノートを人間向けだけでなく、AIエージェントやツール向けのプレーンなMarkdown形式のチェンジログとして同時提供している点である（OpenClaw v2026.12.21等）。また、アップグレード失敗時のチャット履歴保持や自動化処理の再開機能などが継続的に強化されている。さらに、中国発のQwen関連では、Qwen CodeのBun AOTプレビュー版（bun-aot-preview-v0.31.1）が公開され、LinuxやmacOS環境でのスタンドアロンな実行性能とプレリリース管理の最適化が進められている。データ基盤側では、JVM向けApache ParquetリーダーであるHardwood 1.1がリリースされ、ローカルストレージやS3向けの並列ライター機能や高速化が追加された。これにより、AIが大量データを効率的に処理するためのデータパイプラインの整備が進んでいる。",
+    "why_now": "【解釈】これらの動きは、AIモデル単体の性能競争がコモディティ化しつつある中で、実務での「エージェント運用コストと信頼性」が次のボトルネックになっていることを示唆している。OpenClawが人間用と機械用のリリースノートを並行して用意しているのは、もはや開発ドキュメントの主たる読者が人間ではなく、タスクを自律遂行するAIエージェント自身になりつつあるためと読める。もしこの機械可読な仕様の標準化が進めば、開発ツールのエコシステムを握るプラットフォーマーが圧倒的な流通の主導権を得るだろう。ただし、これが単発の実験的ツールに終わるのか、企業の基幹システムに組み込まれる標準インフラになるのかは、エラーハンドリングの堅牢性とセキュリティ担保がどこまで実用レベルに達するかによる。",
+    "counterpoint": "【反証・留保】この見立てが過大評価である可能性は、エージェントの自律実行に伴うセキュリティリスクやエラーの連鎖によって、企業が導入に慎重な姿勢を崩さない場合に高まる。もし自動化プロセスのロールバックや例外処理の信頼性が現場の許容水準に届かなければ、人間が介在する従来のワークフローへの揺り戻しが起きるだろう。また、オープンソースのエージェント基盤が乱立状態のまま収束しなかった場合、特定のプラットフォームが主導権を握るシナリオは崩れ、断片化が進むことになる。",
+    "japan_impact": "【日本の実務への示唆】日本企業は、API経由でモデルを呼び出してチャットボットを作る段階から、AIエージェントがシステムやデータを直接読み書きする環境への備えを見直すべきである。特に、社内データやログをAIやエージェントが機械的に処理しやすい形式（Markdownや最適化されたデータフォーマット）で整備しているかどうかが、今後の自動化の成否を分ける。ツールのバージョンアップや仕様変更に追随できるエンジニアリング体制の確保が急務となる。",
+    "company_positions": [
+      {
+        "company": "OpenClaw陣営",
+        "status": "人間向けとAIエージェント向けのドキュメント同時提供や、チャット・自動化の復旧機能強化を連続リリースしている。",
+        "implication": "AIエージェントが自律的に開発・運用ツールを消費するエコシステムの標準を握る優位性がある一方で、頻繁な仕様変更が導入企業の運用負荷になる弱点も抱える。"
+      },
+      {
+        "company": "Qwen陣営（アリババ関連）",
+        "status": "Bun AOTを活用したプレビュー版の提供など、多様なOS環境でのコード実行と軽量なスタンドアロン展開を強化している。",
+        "implication": "ローカル環境や多様なインフラ上での実行効率を高めることで、特定のクラウドに縛られない開発者層を取り込む狙いがあると読める。"
+      }
+    ],
+    "next_signals": [
+      "AIエージェント向けの機械可読な仕様・ドキュメントフォーマットを標準化する動きの広がり",
+      "オープンソースのエージェント基盤におけるエンタープライズ向けセキュリティ・エラー復旧機能の実装スピード",
+      "ローカル実行型モデルやコード支援ツールにおけるパッケージングと実行速度の改善度合い"
+    ],
+    "sources": [
+      {
+        "title": "OpenClaw GitHub openclaw 2026.12.21",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21"
+      },
+      {
+        "title": "OpenClaw GitHub openclaw 2026.12.24-beta.1",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1"
+      },
+      {
+        "title": "OpenClaw GitHub openclaw 2026.12.20",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20"
+      },
+      {
+        "title": "Qwen GitHub Qwen Code Bun AOT Preview bun-aot-preview-v0.31.1",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1"
+      },
+      {
+        "title": "InfoQ AI/ML Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+        "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+      }
+    ],
+    "news_summary": "AIの開発と実用化の主軸は単なるモデルの性能向上から、AIエージェント向けの機械可読な仕様策定や実行環境の最適化へとシフトしつつある。\n\n【事実】オープンソースのAIエージェント基盤であるOpenClawは、2026年12月中旬から下旬にかけて矢継ぎ早にアップデートを重ねた。特筆すべきは、リリースノートを人間向けだけでなく、AIエージェントやツール向けのプレーンなMarkdown形式のチェンジログとして同時提供している点である（OpenClaw v2026.12.21等）。また、アップグレード失敗時のチャット履歴保持や自動化処理の再開機能などが継続的に強化されている。さらに、中国発のQwen関連では、Qwen CodeのBun AOTプレビュー版（bun-aot-preview-v0.31.1）が公開され、LinuxやmacOS環境でのスタンドアロンな実行性能とプレリリース管理の最適化が進められている。データ基盤側では、JVM向けApache ParquetリーダーであるHardwood 1.1がリリースされ、ローカルストレージやS3向けの並列ライター機能や高速化が追加された。これにより、AIが大量データを効率的に処理するためのデータパイプラインの整備が進んでいる。",
+    "opinion_summary": "【解釈】これらの動きは、AIモデル単体の性能競争がコモディティ化しつつある中で、実務での「エージェント運用コストと信頼性」が次のボトルネックになっていることを示唆している。OpenClawが人間用と機械用のリリースノートを並行して用意しているのは、もはや開発ドキュメントの主たる読者が人間ではなく、タスクを自律遂行するAIエージェント自身になりつつあるためと読める。もしこの機械可読な仕様の標準化が進めば、開発ツールのエコシステムを握るプラットフォーマーが圧倒的な流通の主導権を得るだろう。ただし、これが単発の実験的ツールに終わるのか、企業の基幹システムに組み込まれる標準インフラになるのかは、エラーハンドリングの堅牢性とセキュリティ担保がどこまで実用レベルに達するかによる。",
+    "sentiment": {
+      "positive": "",
+      "negative": "【反証・留保】この見立てが過大評価である可能性は、エージェントの自律実行に伴うセキュリティリスクやエラーの連鎖によって、企業が導入に慎重な姿勢を崩さない場合に高まる。もし自動化プロセスのロールバックや例外処理の信頼性が現場の許容水準に届かなければ、人間が介在する従来のワークフローへの揺り戻しが起きるだろう。また、オープンソースのエージェント基盤が乱立状態のまま収束しなかった場合、特定のプラットフォームが主導権を握るシナリオは崩れ、断片化が進むことになる。",
+      "neutral": "事実と分析を分けて掲載しています。"
+    },
+    "top_articles": [
+      {
+        "rank": 1,
+        "title": "OpenClaw GitHub openclaw 2026.12.21",
+        "source": "OpenClaw GitHub",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21",
+        "point": "OpenClaw v2026.12.21\n3,361 commits · 1,894 pull requests · 157 contributors\nChanges included in this release\nThe release"
+      },
+      {
+        "rank": 2,
+        "title": "OpenClaw GitHub openclaw 2026.12.24-beta.1",
+        "source": "OpenClaw GitHub",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1",
+        "point": "2026.12.24-beta.1\nHighlights\n\nIf an upgrade fails, rolling back now preserves your chats and restores HEARTBEAT.md. (#23"
+      },
+      {
+        "rank": 3,
+        "title": "OpenClaw GitHub openclaw 2026.12.20",
+        "source": "OpenClaw GitHub",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20",
+        "point": "OpenClaw v2026.12.20\n171 commits · 156 pull requests · 67 contributors\nChanges included in this release\nThe release note"
+      },
+      {
+        "rank": 4,
+        "title": "Qwen GitHub Qwen Code Bun AOT Preview bun-aot-preview-v0.31.1",
+        "source": "Qwen GitHub",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1",
+        "point": "Opt-in Bun AOT preview archives for Linux x64 (glibc), Linux arm64 (glibc), and macOS arm64 (Apple Developer ID Hardened"
+      },
+      {
+        "rank": 5,
+        "title": "InfoQ AI/ML Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+        "source": "InfoQ AI/ML",
+        "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "point": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existi"
+      }
+    ],
+    "joho_picks": [
+      {
+        "headline": "エージェント用仕様と高速化が進むAI開発現場",
+        "source_title": "中心テーマ型編集記事",
+        "source_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21",
+        "source_name": "AI News Daily編集部",
+        "body": "【結論】AI競争の主戦場は、人間向けのモデル精度や機能の誇示から、AIエージェントが自律的に動きやすいインフラやデータ構造の整備へと移行している。本稿では、OpenClawのリリース動向やQwenのプレビュー版、データ処理ライブラリの更新などを通じて、開発現場の足元で何が変わっているのかを読み解く。単なる「賢さ」の勝負から、システム同士が連携し実務を回すための「流通・実行のルール」を誰が握るかのフェーズに入ったと言える。\n\n【事実】オープンソースのAIエージェント基盤であるOpenClawは、2026年12月中旬から下旬にかけて矢継ぎ早にアップデートを重ねた。特筆すべきは、リリースノートを人間向けだけでなく、AIエージェントやツール向けのプレーンなMarkdown形式のチェンジログとして同時提供している点である（OpenClaw v2026.12.21等）。また、アップグレード失敗時のチャット履歴保持や自動化処理の再開機能などが継続的に強化されている。さらに、中国発のQwen関連では、Qwen CodeのBun AOTプレビュー版（bun-aot-preview-v0.31.1）が公開され、LinuxやmacOS環境でのスタンドアロンな実行性能とプレリリース管理の最適化が進められている。データ基盤側では、JVM向けApache ParquetリーダーであるHardwood 1.1がリリースされ、ローカルストレージやS3向けの並列ライター機能や高速化が追加された。これにより、AIが大量データを効率的に処理するためのデータパイプラインの整備が進んでいる。\n\n【解釈】これらの動きは、AIモデル単体の性能競争がコモディティ化しつつある中で、実務での「エージェント運用コストと信頼性」が次のボトルネックになっていることを示唆している。OpenClawが人間用と機械用のリリースノートを並行して用意しているのは、もはや開発ドキュメントの主たる読者が人間ではなく、タスクを自律遂行するAIエージェント自身になりつつあるためと読める。もしこの機械可読な仕様の標準化が進めば、開発ツールのエコシステムを握るプラットフォーマーが圧倒的な流通の主導権を得るだろう。ただし、これが単発の実験的ツールに終わるのか、企業の基幹システムに組み込まれる標準インフラになるのかは、エラーハンドリングの堅牢性とセキュリティ担保がどこまで実用レベルに達するかによる。\n\n【競争の構図】\n【OpenClaw陣営】\n人間向けとAIエージェント向けのドキュメント同時提供や、チャット・自動化の復旧機能強化を連続リリースしている。\n→ AIエージェントが自律的に開発・運用ツールを消費するエコシステムの標準を握る優位性がある一方で、頻繁な仕様変更が導入企業の運用負荷になる弱点も抱える。\n\n【Qwen陣営（アリババ関連）】\nBun AOTを活用したプレビュー版の提供など、多様なOS環境でのコード実行と軽量なスタンドアロン展開を強化している。\n→ ローカル環境や多様なインフラ上での実行効率を高めることで、特定のクラウドに縛られない開発者層を取り込む狙いがあると読める。",
+        "why_matters": "【日本の実務への示唆】日本企業は、API経由でモデルを呼び出してチャットボットを作る段階から、AIエージェントがシステムやデータを直接読み書きする環境への備えを見直すべきである。特に、社内データやログをAIやエージェントが機械的に処理しやすい形式（Markdownや最適化されたデータフォーマット）で整備しているかどうかが、今後の自動化の成否を分ける。ツールのバージョンアップや仕様変更に追随できるエンジニアリング体制の確保が急務となる。\n\n【反証・留保】この見立てが過大評価である可能性は、エージェントの自律実行に伴うセキュリティリスクやエラーの連鎖によって、企業が導入に慎重な姿勢を崩さない場合に高まる。もし自動化プロセスのロールバックや例外処理の信頼性が現場の許容水準に届かなければ、人間が介在する従来のワークフローへの揺り戻しが起きるだろう。また、オープンソースのエージェント基盤が乱立状態のまま収束しなかった場合、特定のプラットフォームが主導権を握るシナリオは崩れ、断片化が進むことになる。",
+        "context": "【次の観測点】\n・AIエージェント向けの機械可読な仕様・ドキュメントフォーマットを標準化する動きの広がり\n・オープンソースのエージェント基盤におけるエンタープライズ向けセキュリティ・エラー復旧機能の実装スピード\n・ローカル実行型モデルやコード支援ツールにおけるパッケージングと実行速度の改善度合い"
+      }
+    ]
+  },
+  "raw_articles": [
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.21",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21",
+      "summary": "OpenClaw v2026.12.21\n3,361 commits · 1,894 pull requests · 157 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nThanks\n@1052326311 @609NFT @a9ia @abacha @adapepper @AdsigneaOY @alexeysophia @alexph-dev @Alix-007 @alkor2000 @angristan @anmol0b @art22s @arturict @azuretek @Baumus @beckmoyon @bg4drl @Borewit @bounce12340 @brando",
+      "published": "2026-12-25 23:28 UTC",
+      "pub_dt": "2026-12-25T23:28:40+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "published": "2026-12-25 23:25 UTC",
+      "pub_dt": "2026-12-25T23:25:29+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.24-beta.1",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1",
+      "summary": "2026.12.24-beta.1\nHighlights\n\nIf an upgrade fails, rolling back now preserves your chats and restores HEARTBEAT.md. (#230670) (#214099) (Related #230341) Thanks @RomneyDa, @daniel-lxs, @BObereder, and @obviyus.\nChat now delivers the full answer after a partial send, includes files the agent revised after sending, and no longer reports a missing reply when a tool already delivered it. (#231811) (#231728) (#195909) Thanks @obviyus and @Hekzory.\nSend a message or run an automation to resume a conve",
+      "published": "2026-12-25 19:32 UTC",
+      "pub_dt": "2026-12-25T19:32:36+00:00"
+    },
+    {
+      "source": "Qwen GitHub",
+      "title": "Qwen Code Bun AOT Preview bun-aot-preview-v0.31.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1",
+      "summary": "Opt-in Bun AOT preview archives for Linux x64 (glibc), Linux arm64 (glibc), and macOS arm64 (Apple Developer ID Hardened Runtime signed and notarized), built from 283d97156aa18ffaaf4cd0ee9ac01cd4ac1c1acc (CLI version 0.31.1, Bun 1.5.0).\nThis prerelease uses an isolated bun-aot-preview-v* tag (--prerelease, not marked as latest) and does not replace or affect npm, classic Node.js standalone archives, OpenTUI previews, or Aliyun OSS release mirroring.\nHighlights since bun-aot-preview-v0.30.8\n\nThre",
+      "published": "2026-12-25 16:06 UTC",
+      "pub_dt": "2026-12-25T16:06:42+00:00"
+    },
+    {
+      "source": "Analytics Vidhya",
+      "title": "Claude Opus 5.6 and Sonnet 5.6: Same Price, Much Better Eyes",
+      "url": "https://www.analyticsvidhya.com/blog/2026/12/claude-opus-sonnet-5-6-review/",
+      "summary": "Give Claude Opus 5.6 a rough sketch and it can hand you back a working app. It can also model a bridge and solve a jigsaw using a mouse. It launched alongside Sonnet 5.6, and the price per token hasn&#8217;t changed for either model. The launch charts look great, but launch charts usually do. So [&#8230;]\nThe post Claude Opus 5.6 and Sonnet 5.6: Same Price, Much Better Eyes appeared first on Analytics Vidhya.",
+      "published": "2026-12-25 13:20 UTC",
+      "pub_dt": "2026-12-25T13:20:26+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "v2026.11.35",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.35",
+      "summary": "OpenClaw 2026.11.35",
+      "published": "2026-12-25 13:02 UTC",
+      "pub_dt": "2026-12-25T13:02:10+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "How America's shrinking child population is reshaping Christmas traditions",
+      "url": "https://www.axios.com/2026/12/25/christmas-fewer-children-diverse-shrinking",
+      "summary": "From the toys under the tree to the children in Nativity plays, Christmas offers a glimpse of how an aging, increasingly diverse America is reinventing its traditions as fewer families have kids at home.Why it matters: Nine in 10 U.S. adults celebrate Christmas, according to a Pew survey released this month. But American households have 1.8 million fewer children than in 2020.By the numbers: America's under-18 population fell 2.4% between April 2020 and July 2025, even as the overall population ",
+      "published": "2026-12-25 12:10 UTC",
+      "pub_dt": "2026-12-25T12:10:09+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+      "published": "2026-12-25 12:00 UTC",
+      "pub_dt": "2026-12-25T12:00:01+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
+      "published": "2026-12-25 12:00 UTC",
+      "pub_dt": "2026-12-25T12:00:00+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
+      "url": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+      "summary": "Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.",
+      "published": "2026-12-25 11:58 UTC",
+      "pub_dt": "2026-12-25T11:58:54+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.20",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20",
+      "summary": "OpenClaw v2026.12.20\n171 commits · 156 pull requests · 67 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nComplete contribution record\nThanks\n@Abitamim @alexph-dev @Alix-007 @anmol0b @arturict @brandon-julio-t @Cody-G-G @daniel-lxs @davidcittadini @dzianisv @eleqtrizit @ElNeMeR70 @ericcurtin @erywim @etzelm @freeqaz-openai @",
+      "published": "2026-12-25 11:54 UTC",
+      "pub_dt": "2026-12-25T11:54:52+00:00"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+      "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchmarks that caught a performance regression. Upgrading requires handling breaking changes, and ALP and ColumnWriter remain experimental. By Olimpiu Pop",
+      "published": "2026-12-25 06:06 UTC",
+      "pub_dt": "2026-12-25T06:06:00+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+      "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "summary": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
+      "published": "2026-12-25 01:00 UTC",
+      "pub_dt": "2026-12-25T01:00:01+00:00"
+    }
+  ]
+}
