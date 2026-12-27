@@ -1,213 +1,210 @@
 {
-  "timestamp": "2026-12-26T09:49:46.962471+09:00",
+  "timestamp": "2026-12-27T09:18:51.185780+09:00",
   "time_slot": "朝",
   "summary": {
-    "headline": "エージェント用仕様と高速化が進むAI開発現場",
-    "thesis": "AIの開発と実用化の主軸は単なるモデルの性能向上から、AIエージェント向けの機械可読な仕様策定や実行環境の最適化へとシフトしつつある。",
-    "opening": "【結論】AI競争の主戦場は、人間向けのモデル精度や機能の誇示から、AIエージェントが自律的に動きやすいインフラやデータ構造の整備へと移行している。本稿では、OpenClawのリリース動向やQwenのプレビュー版、データ処理ライブラリの更新などを通じて、開発現場の足元で何が変わっているのかを読み解く。単なる「賢さ」の勝負から、システム同士が連携し実務を回すための「流通・実行のルール」を誰が握るかのフェーズに入ったと言える。",
-    "what_happened": "【事実】オープンソースのAIエージェント基盤であるOpenClawは、2026年12月中旬から下旬にかけて矢継ぎ早にアップデートを重ねた。特筆すべきは、リリースノートを人間向けだけでなく、AIエージェントやツール向けのプレーンなMarkdown形式のチェンジログとして同時提供している点である（OpenClaw v2026.12.21等）。また、アップグレード失敗時のチャット履歴保持や自動化処理の再開機能などが継続的に強化されている。さらに、中国発のQwen関連では、Qwen CodeのBun AOTプレビュー版（bun-aot-preview-v0.31.1）が公開され、LinuxやmacOS環境でのスタンドアロンな実行性能とプレリリース管理の最適化が進められている。データ基盤側では、JVM向けApache ParquetリーダーであるHardwood 1.1がリリースされ、ローカルストレージやS3向けの並列ライター機能や高速化が追加された。これにより、AIが大量データを効率的に処理するためのデータパイプラインの整備が進んでいる。",
-    "why_now": "【解釈】これらの動きは、AIモデル単体の性能競争がコモディティ化しつつある中で、実務での「エージェント運用コストと信頼性」が次のボトルネックになっていることを示唆している。OpenClawが人間用と機械用のリリースノートを並行して用意しているのは、もはや開発ドキュメントの主たる読者が人間ではなく、タスクを自律遂行するAIエージェント自身になりつつあるためと読める。もしこの機械可読な仕様の標準化が進めば、開発ツールのエコシステムを握るプラットフォーマーが圧倒的な流通の主導権を得るだろう。ただし、これが単発の実験的ツールに終わるのか、企業の基幹システムに組み込まれる標準インフラになるのかは、エラーハンドリングの堅牢性とセキュリティ担保がどこまで実用レベルに達するかによる。",
-    "counterpoint": "【反証・留保】この見立てが過大評価である可能性は、エージェントの自律実行に伴うセキュリティリスクやエラーの連鎖によって、企業が導入に慎重な姿勢を崩さない場合に高まる。もし自動化プロセスのロールバックや例外処理の信頼性が現場の許容水準に届かなければ、人間が介在する従来のワークフローへの揺り戻しが起きるだろう。また、オープンソースのエージェント基盤が乱立状態のまま収束しなかった場合、特定のプラットフォームが主導権を握るシナリオは崩れ、断片化が進むことになる。",
-    "japan_impact": "【日本の実務への示唆】日本企業は、API経由でモデルを呼び出してチャットボットを作る段階から、AIエージェントがシステムやデータを直接読み書きする環境への備えを見直すべきである。特に、社内データやログをAIやエージェントが機械的に処理しやすい形式（Markdownや最適化されたデータフォーマット）で整備しているかどうかが、今後の自動化の成否を分ける。ツールのバージョンアップや仕様変更に追随できるエンジニアリング体制の確保が急務となる。",
+    "headline": "AI自律化の壁：主導権は「検証可能性」へ",
+    "thesis": "AIの主戦場は単なる機能拡張から、エージェントの自律実行に伴う責任とインフラの効率化、そして供給網の安全保障へと急速にシフトしている。",
+    "opening": "【結論】AI競争の主導権は、モデルの性能そのものから「実運用における検証可能性とコスト・インフラの制御力」へと移行し始めた。本稿では、コード管理の自動化、ハードウェアの密輸問題、そして企業現場での責任分界点に関する一次情報をもとに、2027年に向けた事業判断の急所を読み解く。単なる「AIの高度化」という言説の背後で、インフラの効率化や法的・組織的なリスク管理という地味だが決定的な領域でルールの書き換えが起きている。",
+    "what_happened": "【事実】QwenチームのGitHubリリース（v0.32.0-nightlyおよびQwen Code Desktop v0.32.0）では、CLIの単一AOT実行ファイル化やプロバイダ・モデルルーティングの刷新など、開発・運用インフラの統合が急ピッチで進められている。一方、NYTimesの報道によれば、Nvidiaの古くからのアライアンス企業であるSuper Microが、中国市場への25億ドル規模の制限付きチップおよびサーバー密輸の裏口として調査対象となり、サプライチェーンの安全保障が深刻な経営リスクとして浮上した。また、Axiosの労働者動向調査では、AIに職を奪われる不安（Q2からQ3にかけて47.4%減）が後退した一方で、「AIが失敗した際の責任を誰が負うのか」という実務上の責任分界点の曖昧さが、企業の本格導入に対する新たな足かせになっていることが示されている。さらに、Cloudflareがオープンソース化したRust製推論エンジン「Infire」や、NetflixがQCon AI NY 2026で発表した単一プラットフォームによる月100万件/秒超の推論基盤の統合は、各社がコスト削減とGPU利用効率の極限追求に入っている実態を裏付けている。",
+    "why_now": "【解釈】今回の変化は、AIの価値が「賢さ」というプロダクト単体の魅力から、「全社インフラへの組み込みとコスト・リスクの制御」へと完全に動いたことを意味する。モデルの推論コストを下げるCloudflareのInfireやNetflixの基盤統合は、生成AIの日常的な運用において、スループットとハードウェア効率の限界が事業性を左右するボトルネックになっている証左だ。同時に、Super Microを巡るチップ密輸問題は、米国側の輸出管理規制がサプライチェーンの末端まで厳格な監査を強いる契機となっており、ハードウェア調達の不確実性を高めている。労働現場での「責任の所在」の揺らぎや、規制当局・議会における法案の急増は、技術の進化スピードに制度設計とリスク管理が追いついていない構造的な緊張を生み出している。もはや企業は、野心的なエージェント導入の前に、ガバナンスとインフラの足回りを固めざるを得ない局面に入ったと言える。",
+    "counterpoint": "【反証・留保】この見立てが過大評価であると判定されるための条件は、エージェントの自律実行に伴う法的・組織的リスクが、主要クラウドベンダーや大手SaaSによる「自動免責・ガバナンスパッケージ」の提供によって急速に解消されるケースである。もし標準的な監査ツールや責任移転の枠組みが確立されれば、企業は責任問題に足止めされることなく一気に全社展開へ舵を切るだろう。また、ハードウェアの流通経路においても、規制の網の目を縫う代替ルートが定着し、調達コストが低下すれば、インフラ効率化のプレッシャーは一時的に緩和される可能性がある。したがって、ガバナンスやインフラの制約が単なる過渡期の混乱にとどまらず、持続的な足かせとして機能し続けるかが今後の分かれ目となる。",
+    "japan_impact": "【日本の実務への示唆】日本企業は、生成AIの導入において「どのモデルを使うか」の議論から、「エージェントがミスをした際の社内責任の切り分け」と「推論・インフラコストの最適化」へ直ちに見直しを迫られている。特にホワイトカラーの現場では、AIの成果物に対する検証プロセスが不在のまま導入が進むと、現場の心理的抵抗や責任逃れの温床となり、かえって生産性を落とす原因になりかねない。今週見直すべきは、新規モデルの評価ではなく、①AIエージェントの実行権限と監査ログの保存ルール、②マルチクラウド・オンプレミス環境における推論コストのモニタリング体制、③半導体・サーバー調達におけるサプライチェーンのコンプライアンス確認の3点である。",
     "company_positions": [
       {
-        "company": "OpenClaw陣営",
-        "status": "人間向けとAIエージェント向けのドキュメント同時提供や、チャット・自動化の復旧機能強化を連続リリースしている。",
-        "implication": "AIエージェントが自律的に開発・運用ツールを消費するエコシステムの標準を握る優位性がある一方で、頻繁な仕様変更が導入企業の運用負荷になる弱点も抱える。"
+        "company": "Super Micro",
+        "status": "制限付きチップやサーバーの中国向け密輸への関与疑惑により、米国の調査対象となりサプライチェーンの安全保障上のリスクとして浮上している。",
+        "implication": "Nvidiaエコシステムにおけるハードウェア流通の主要チャネルとしての信用が揺らいでおり、顧客企業にとっては調達先の多角化とコンプライアンス監査の厳格化が急務となっている。"
       },
       {
-        "company": "Qwen陣営（アリババ関連）",
-        "status": "Bun AOTを活用したプレビュー版の提供など、多様なOS環境でのコード実行と軽量なスタンドアロン展開を強化している。",
-        "implication": "ローカル環境や多様なインフラ上での実行効率を高めることで、特定のクラウドに縛られない開発者層を取り込む狙いがあると読める。"
+        "company": "Cloudflare",
+        "status": "Rust製LLM推論エンジン「Infire」をオープンソース化し、Workers AIにおけるGPU利用効率の向上と推論コストの削減を進めている。",
+        "implication": "エッジおよびクラウドの双方で、推論コストの引き下げとスループットの最大化を狙う開発者層を取り込み、インフラ層での主導権を固めつつある。"
       }
     ],
     "next_signals": [
-      "AIエージェント向けの機械可読な仕様・ドキュメントフォーマットを標準化する動きの広がり",
-      "オープンソースのエージェント基盤におけるエンタープライズ向けセキュリティ・エラー復旧機能の実装スピード",
-      "ローカル実行型モデルやコード支援ツールにおけるパッケージングと実行速度の改善度合い"
+      "米国議会におけるAI関連法案の具体化と、ホワイトハウスによる輸出管理・サプライチェーン規制の追加措置",
+      "主要クラウド・SaaS企業による、AIエージェントの実行責任やエラー時の補償を盛り込んだガバナンス機能のリリース状況",
+      "大手企業における推論プラットフォームの内製化およびRust等の高効率ランタイムの採用拡大ペース"
     ],
     "sources": [
       {
-        "title": "OpenClaw GitHub openclaw 2026.12.21",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21"
+        "title": "Qwen GitHub｜Release v0.32.0-nightly.20261226.5f94f7f4",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261226.5f94f7f4"
       },
       {
-        "title": "OpenClaw GitHub openclaw 2026.12.24-beta.1",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1"
+        "title": "NYTimes Technology｜How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+        "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
       },
       {
-        "title": "OpenClaw GitHub openclaw 2026.12.20",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20"
+        "title": "Axios｜Workers don't want to be AI's fall guy",
+        "url": "https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility"
       },
       {
-        "title": "Qwen GitHub Qwen Code Bun AOT Preview bun-aot-preview-v0.31.1",
-        "url": "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1"
-      },
-      {
-        "title": "InfoQ AI/ML Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
-        "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        "title": "InfoQ AI/ML｜Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+        "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
       }
     ],
-    "news_summary": "AIの開発と実用化の主軸は単なるモデルの性能向上から、AIエージェント向けの機械可読な仕様策定や実行環境の最適化へとシフトしつつある。\n\n【事実】オープンソースのAIエージェント基盤であるOpenClawは、2026年12月中旬から下旬にかけて矢継ぎ早にアップデートを重ねた。特筆すべきは、リリースノートを人間向けだけでなく、AIエージェントやツール向けのプレーンなMarkdown形式のチェンジログとして同時提供している点である（OpenClaw v2026.12.21等）。また、アップグレード失敗時のチャット履歴保持や自動化処理の再開機能などが継続的に強化されている。さらに、中国発のQwen関連では、Qwen CodeのBun AOTプレビュー版（bun-aot-preview-v0.31.1）が公開され、LinuxやmacOS環境でのスタンドアロンな実行性能とプレリリース管理の最適化が進められている。データ基盤側では、JVM向けApache ParquetリーダーであるHardwood 1.1がリリースされ、ローカルストレージやS3向けの並列ライター機能や高速化が追加された。これにより、AIが大量データを効率的に処理するためのデータパイプラインの整備が進んでいる。",
-    "opinion_summary": "【解釈】これらの動きは、AIモデル単体の性能競争がコモディティ化しつつある中で、実務での「エージェント運用コストと信頼性」が次のボトルネックになっていることを示唆している。OpenClawが人間用と機械用のリリースノートを並行して用意しているのは、もはや開発ドキュメントの主たる読者が人間ではなく、タスクを自律遂行するAIエージェント自身になりつつあるためと読める。もしこの機械可読な仕様の標準化が進めば、開発ツールのエコシステムを握るプラットフォーマーが圧倒的な流通の主導権を得るだろう。ただし、これが単発の実験的ツールに終わるのか、企業の基幹システムに組み込まれる標準インフラになるのかは、エラーハンドリングの堅牢性とセキュリティ担保がどこまで実用レベルに達するかによる。",
+    "news_summary": "AIの主戦場は単なる機能拡張から、エージェントの自律実行に伴う責任とインフラの効率化、そして供給網の安全保障へと急速にシフトしている。\n\n【事実】QwenチームのGitHubリリース（v0.32.0-nightlyおよびQwen Code Desktop v0.32.0）では、CLIの単一AOT実行ファイル化やプロバイダ・モデルルーティングの刷新など、開発・運用インフラの統合が急ピッチで進められている。一方、NYTimesの報道によれば、Nvidiaの古くからのアライアンス企業であるSuper Microが、中国市場への25億ドル規模の制限付きチップおよびサーバー密輸の裏口として調査対象となり、サプライチェーンの安全保障が深刻な経営リスクとして浮上した。また、Axiosの労働者動向調査では、AIに職を奪われる不安（Q2からQ3にかけて47.4%減）が後退した一方で、「AIが失敗した際の責任を誰が負うのか」という実務上の責任分界点の曖昧さが、企業の本格導入に対する新たな足かせになっていることが示されている。さらに、Cloudflareがオープンソース化したRust製推論エンジン「Infire」や、NetflixがQCon AI NY 2026で発表した単一プラットフォームによる月100万件/秒超の推論基盤の統合は、各社がコスト削減とGPU利用効率の極限追求に入っている実態を裏付けている。",
+    "opinion_summary": "【解釈】今回の変化は、AIの価値が「賢さ」というプロダクト単体の魅力から、「全社インフラへの組み込みとコスト・リスクの制御」へと完全に動いたことを意味する。モデルの推論コストを下げるCloudflareのInfireやNetflixの基盤統合は、生成AIの日常的な運用において、スループットとハードウェア効率の限界が事業性を左右するボトルネックになっている証左だ。同時に、Super Microを巡るチップ密輸問題は、米国側の輸出管理規制がサプライチェーンの末端まで厳格な監査を強いる契機となっており、ハードウェア調達の不確実性を高めている。労働現場での「責任の所在」の揺らぎや、規制当局・議会における法案の急増は、技術の進化スピードに制度設計とリスク管理が追いついていない構造的な緊張を生み出している。もはや企業は、野心的なエージェント導入の前に、ガバナンスとインフラの足回りを固めざるを得ない局面に入ったと言える。",
     "sentiment": {
       "positive": "",
-      "negative": "【反証・留保】この見立てが過大評価である可能性は、エージェントの自律実行に伴うセキュリティリスクやエラーの連鎖によって、企業が導入に慎重な姿勢を崩さない場合に高まる。もし自動化プロセスのロールバックや例外処理の信頼性が現場の許容水準に届かなければ、人間が介在する従来のワークフローへの揺り戻しが起きるだろう。また、オープンソースのエージェント基盤が乱立状態のまま収束しなかった場合、特定のプラットフォームが主導権を握るシナリオは崩れ、断片化が進むことになる。",
+      "negative": "【反証・留保】この見立てが過大評価であると判定されるための条件は、エージェントの自律実行に伴う法的・組織的リスクが、主要クラウドベンダーや大手SaaSによる「自動免責・ガバナンスパッケージ」の提供によって急速に解消されるケースである。もし標準的な監査ツールや責任移転の枠組みが確立されれば、企業は責任問題に足止めされることなく一気に全社展開へ舵を切るだろう。また、ハードウェアの流通経路においても、規制の網の目を縫う代替ルートが定着し、調達コストが低下すれば、インフラ効率化のプレッシャーは一時的に緩和される可能性がある。したがって、ガバナンスやインフラの制約が単なる過渡期の混乱にとどまらず、持続的な足かせとして機能し続けるかが今後の分かれ目となる。",
       "neutral": "事実と分析を分けて掲載しています。"
     },
     "top_articles": [
       {
         "rank": 1,
-        "title": "OpenClaw GitHub openclaw 2026.12.21",
-        "source": "OpenClaw GitHub",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21",
-        "point": "OpenClaw v2026.12.21\n3,361 commits · 1,894 pull requests · 157 contributors\nChanges included in this release\nThe release"
+        "title": "Qwen GitHub｜Release v0.32.0-nightly.20261226.5f94f7f4",
+        "source": "Qwen GitHub",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261226.5f94f7f4",
+        "point": "What's Changed\n\ntest(serve): pin conflict recovery classification for member send_message funnel by @yiliang114 in #2254"
       },
       {
         "rank": 2,
-        "title": "OpenClaw GitHub openclaw 2026.12.24-beta.1",
-        "source": "OpenClaw GitHub",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1",
-        "point": "2026.12.24-beta.1\nHighlights\n\nIf an upgrade fails, rolling back now preserves your chats and restores HEARTBEAT.md. (#23"
+        "title": "NYTimes Technology｜How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+        "source": "NYTimes Technology",
+        "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+        "point": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers"
       },
       {
         "rank": 3,
-        "title": "OpenClaw GitHub openclaw 2026.12.20",
-        "source": "OpenClaw GitHub",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20",
-        "point": "OpenClaw v2026.12.20\n171 commits · 156 pull requests · 67 contributors\nChanges included in this release\nThe release note"
+        "title": "Axios｜Workers don't want to be AI's fall guy",
+        "source": "Axios",
+        "url": "https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility",
+        "point": "White-collar workers' fears about being replaced by AI are dying down, but they're worried about a new aspect of the tra"
       },
       {
         "rank": 4,
-        "title": "Qwen GitHub Qwen Code Bun AOT Preview bun-aot-preview-v0.31.1",
-        "source": "Qwen GitHub",
-        "url": "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1",
-        "point": "Opt-in Bun AOT preview archives for Linux x64 (glibc), Linux arm64 (glibc), and macOS arm64 (Apple Developer ID Hardened"
-      },
-      {
-        "rank": 5,
-        "title": "InfoQ AI/ML Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+        "title": "InfoQ AI/ML｜Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
         "source": "InfoQ AI/ML",
-        "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-        "point": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existi"
+        "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "point": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utili"
       }
     ],
     "joho_picks": [
       {
-        "headline": "エージェント用仕様と高速化が進むAI開発現場",
+        "headline": "AI自律化の壁：主導権は「検証可能性」へ",
         "source_title": "中心テーマ型編集記事",
-        "source_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21",
+        "source_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261226.5f94f7f4",
         "source_name": "AI News Daily編集部",
-        "body": "【結論】AI競争の主戦場は、人間向けのモデル精度や機能の誇示から、AIエージェントが自律的に動きやすいインフラやデータ構造の整備へと移行している。本稿では、OpenClawのリリース動向やQwenのプレビュー版、データ処理ライブラリの更新などを通じて、開発現場の足元で何が変わっているのかを読み解く。単なる「賢さ」の勝負から、システム同士が連携し実務を回すための「流通・実行のルール」を誰が握るかのフェーズに入ったと言える。\n\n【事実】オープンソースのAIエージェント基盤であるOpenClawは、2026年12月中旬から下旬にかけて矢継ぎ早にアップデートを重ねた。特筆すべきは、リリースノートを人間向けだけでなく、AIエージェントやツール向けのプレーンなMarkdown形式のチェンジログとして同時提供している点である（OpenClaw v2026.12.21等）。また、アップグレード失敗時のチャット履歴保持や自動化処理の再開機能などが継続的に強化されている。さらに、中国発のQwen関連では、Qwen CodeのBun AOTプレビュー版（bun-aot-preview-v0.31.1）が公開され、LinuxやmacOS環境でのスタンドアロンな実行性能とプレリリース管理の最適化が進められている。データ基盤側では、JVM向けApache ParquetリーダーであるHardwood 1.1がリリースされ、ローカルストレージやS3向けの並列ライター機能や高速化が追加された。これにより、AIが大量データを効率的に処理するためのデータパイプラインの整備が進んでいる。\n\n【解釈】これらの動きは、AIモデル単体の性能競争がコモディティ化しつつある中で、実務での「エージェント運用コストと信頼性」が次のボトルネックになっていることを示唆している。OpenClawが人間用と機械用のリリースノートを並行して用意しているのは、もはや開発ドキュメントの主たる読者が人間ではなく、タスクを自律遂行するAIエージェント自身になりつつあるためと読める。もしこの機械可読な仕様の標準化が進めば、開発ツールのエコシステムを握るプラットフォーマーが圧倒的な流通の主導権を得るだろう。ただし、これが単発の実験的ツールに終わるのか、企業の基幹システムに組み込まれる標準インフラになるのかは、エラーハンドリングの堅牢性とセキュリティ担保がどこまで実用レベルに達するかによる。\n\n【競争の構図】\n【OpenClaw陣営】\n人間向けとAIエージェント向けのドキュメント同時提供や、チャット・自動化の復旧機能強化を連続リリースしている。\n→ AIエージェントが自律的に開発・運用ツールを消費するエコシステムの標準を握る優位性がある一方で、頻繁な仕様変更が導入企業の運用負荷になる弱点も抱える。\n\n【Qwen陣営（アリババ関連）】\nBun AOTを活用したプレビュー版の提供など、多様なOS環境でのコード実行と軽量なスタンドアロン展開を強化している。\n→ ローカル環境や多様なインフラ上での実行効率を高めることで、特定のクラウドに縛られない開発者層を取り込む狙いがあると読める。",
-        "why_matters": "【日本の実務への示唆】日本企業は、API経由でモデルを呼び出してチャットボットを作る段階から、AIエージェントがシステムやデータを直接読み書きする環境への備えを見直すべきである。特に、社内データやログをAIやエージェントが機械的に処理しやすい形式（Markdownや最適化されたデータフォーマット）で整備しているかどうかが、今後の自動化の成否を分ける。ツールのバージョンアップや仕様変更に追随できるエンジニアリング体制の確保が急務となる。\n\n【反証・留保】この見立てが過大評価である可能性は、エージェントの自律実行に伴うセキュリティリスクやエラーの連鎖によって、企業が導入に慎重な姿勢を崩さない場合に高まる。もし自動化プロセスのロールバックや例外処理の信頼性が現場の許容水準に届かなければ、人間が介在する従来のワークフローへの揺り戻しが起きるだろう。また、オープンソースのエージェント基盤が乱立状態のまま収束しなかった場合、特定のプラットフォームが主導権を握るシナリオは崩れ、断片化が進むことになる。",
-        "context": "【次の観測点】\n・AIエージェント向けの機械可読な仕様・ドキュメントフォーマットを標準化する動きの広がり\n・オープンソースのエージェント基盤におけるエンタープライズ向けセキュリティ・エラー復旧機能の実装スピード\n・ローカル実行型モデルやコード支援ツールにおけるパッケージングと実行速度の改善度合い"
+        "body": "【結論】AI競争の主導権は、モデルの性能そのものから「実運用における検証可能性とコスト・インフラの制御力」へと移行し始めた。本稿では、コード管理の自動化、ハードウェアの密輸問題、そして企業現場での責任分界点に関する一次情報をもとに、2027年に向けた事業判断の急所を読み解く。単なる「AIの高度化」という言説の背後で、インフラの効率化や法的・組織的なリスク管理という地味だが決定的な領域でルールの書き換えが起きている。\n\n【事実】QwenチームのGitHubリリース（v0.32.0-nightlyおよびQwen Code Desktop v0.32.0）では、CLIの単一AOT実行ファイル化やプロバイダ・モデルルーティングの刷新など、開発・運用インフラの統合が急ピッチで進められている。一方、NYTimesの報道によれば、Nvidiaの古くからのアライアンス企業であるSuper Microが、中国市場への25億ドル規模の制限付きチップおよびサーバー密輸の裏口として調査対象となり、サプライチェーンの安全保障が深刻な経営リスクとして浮上した。また、Axiosの労働者動向調査では、AIに職を奪われる不安（Q2からQ3にかけて47.4%減）が後退した一方で、「AIが失敗した際の責任を誰が負うのか」という実務上の責任分界点の曖昧さが、企業の本格導入に対する新たな足かせになっていることが示されている。さらに、Cloudflareがオープンソース化したRust製推論エンジン「Infire」や、NetflixがQCon AI NY 2026で発表した単一プラットフォームによる月100万件/秒超の推論基盤の統合は、各社がコスト削減とGPU利用効率の極限追求に入っている実態を裏付けている。\n\n【解釈】今回の変化は、AIの価値が「賢さ」というプロダクト単体の魅力から、「全社インフラへの組み込みとコスト・リスクの制御」へと完全に動いたことを意味する。モデルの推論コストを下げるCloudflareのInfireやNetflixの基盤統合は、生成AIの日常的な運用において、スループットとハードウェア効率の限界が事業性を左右するボトルネックになっている証左だ。同時に、Super Microを巡るチップ密輸問題は、米国側の輸出管理規制がサプライチェーンの末端まで厳格な監査を強いる契機となっており、ハードウェア調達の不確実性を高めている。労働現場での「責任の所在」の揺らぎや、規制当局・議会における法案の急増は、技術の進化スピードに制度設計とリスク管理が追いついていない構造的な緊張を生み出している。もはや企業は、野心的なエージェント導入の前に、ガバナンスとインフラの足回りを固めざるを得ない局面に入ったと言える。\n\n【競争の構図】\n【Super Micro】\n制限付きチップやサーバーの中国向け密輸への関与疑惑により、米国の調査対象となりサプライチェーンの安全保障上のリスクとして浮上している。\n→ Nvidiaエコシステムにおけるハードウェア流通の主要チャネルとしての信用が揺らいでおり、顧客企業にとっては調達先の多角化とコンプライアンス監査の厳格化が急務となっている。\n\n【Cloudflare】\nRust製LLM推論エンジン「Infire」をオープンソース化し、Workers AIにおけるGPU利用効率の向上と推論コストの削減を進めている。\n→ エッジおよびクラウドの双方で、推論コストの引き下げとスループットの最大化を狙う開発者層を取り込み、インフラ層での主導権を固めつつある。",
+        "why_matters": "【日本の実務への示唆】日本企業は、生成AIの導入において「どのモデルを使うか」の議論から、「エージェントがミスをした際の社内責任の切り分け」と「推論・インフラコストの最適化」へ直ちに見直しを迫られている。特にホワイトカラーの現場では、AIの成果物に対する検証プロセスが不在のまま導入が進むと、現場の心理的抵抗や責任逃れの温床となり、かえって生産性を落とす原因になりかねない。今週見直すべきは、新規モデルの評価ではなく、①AIエージェントの実行権限と監査ログの保存ルール、②マルチクラウド・オンプレミス環境における推論コストのモニタリング体制、③半導体・サーバー調達におけるサプライチェーンのコンプライアンス確認の3点である。\n\n【反証・留保】この見立てが過大評価であると判定されるための条件は、エージェントの自律実行に伴う法的・組織的リスクが、主要クラウドベンダーや大手SaaSによる「自動免責・ガバナンスパッケージ」の提供によって急速に解消されるケースである。もし標準的な監査ツールや責任移転の枠組みが確立されれば、企業は責任問題に足止めされることなく一気に全社展開へ舵を切るだろう。また、ハードウェアの流通経路においても、規制の網の目を縫う代替ルートが定着し、調達コストが低下すれば、インフラ効率化のプレッシャーは一時的に緩和される可能性がある。したがって、ガバナンスやインフラの制約が単なる過渡期の混乱にとどまらず、持続的な足かせとして機能し続けるかが今後の分かれ目となる。",
+        "context": "【次の観測点】\n・米国議会におけるAI関連法案の具体化と、ホワイトハウスによる輸出管理・サプライチェーン規制の追加措置\n・主要クラウド・SaaS企業による、AIエージェントの実行責任やエラー時の補償を盛り込んだガバナンス機能のリリース状況\n・大手企業における推論プラットフォームの内製化およびRust等の高効率ランタイムの採用拡大ペース"
       }
     ]
   },
   "raw_articles": [
     {
+      "source": "Qwen GitHub",
+      "title": "Release v0.32.0-nightly.20261226.5f94f7f4",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261226.5f94f7f4",
+      "summary": "What's Changed\n\ntest(serve): pin conflict recovery classification for member send_message funnel by @yiliang114 in #22549\ntest(managed-agent): gate FG12d inherited-stdout drain past 5 s timeout by @yiliang114 in #22536\nfeat(qwen): Write providers and model routing back under the 0.28 keys by @sorrycc in #22464\nfeat(qwen): Build the new CLI as a single AOT executable by @sorrycc in #22463\nfix(serve): resolve unmaterialized reserved Conversations root parents by @wenshao in #22512\nfix(web-shell): ",
+      "published": "2026-12-26 22:01 UTC",
+      "pub_dt": "2026-12-26T22:01:31+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "published": "2026-12-26 21:30 UTC",
+      "pub_dt": "2026-12-26T21:30:32+00:00"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+      "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second across more than 300 models. They covered moving inference out of the JVM, replacing the Switchboard router with Lightbulb, and adding a Kubernetes backend for models too large for one eight-GPU node. By Andrew Hoblitzell",
+      "published": "2026-12-26 20:19 UTC",
+      "pub_dt": "2026-12-26T20:19:00+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "published": "2026-12-26 18:25 UTC",
+      "pub_dt": "2026-12-26T18:25:12+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+      "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+      "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
+      "published": "2026-12-26 15:35 UTC",
+      "pub_dt": "2026-12-26T15:35:16+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "summary": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
+      "published": "2026-12-26 15:31 UTC",
+      "pub_dt": "2026-12-26T15:31:45+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "Congress \"literally can't keep up\" with all the AI bills",
+      "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
+      "summary": "AI has generated such an \"explosion\" of bills on Capitol Hill that Congress will need to drastically ramp up its hiring just to keep pace, Axios has learned.Why it matters: Widespread AI use is forcing congressional administrators to rethink fundamental questions about how the institution functions.\"We're going to dramatically increase the number of folks we have in the Office of [Legislative] Counsel,\" incoming House Administration Committee chair Joe Morelle (D-N.Y.) told Axios.\"They literally",
+      "published": "2026-12-26 12:00 UTC",
+      "pub_dt": "2026-12-26T12:00:12+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "Americans are arming up for an uncertain 2027",
+      "url": "https://www.axios.com/2026/12/26/gun-sales-midterms-ai-2027",
+      "summary": "Data: National Shooting Sports Foundation; Chart: Herb Scribner and Erin Davis/AxiosAmericans are stocking up on firearms and weaponry in the wake of the 2026 midterm elections amid political and technology anxiety.The big picture: The surge in gun sales offers a window into what Americans fear heading into 2027, including political changes in Washington and an acceleration of technology beyond human control thanks to AI.\"Anytime there's uncertainty and people are scared, and they feel like they",
+      "published": "2026-12-26 11:50 UTC",
+      "pub_dt": "2026-12-26T11:50:09+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "Workers don't want to be AI's fall guy",
+      "url": "https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility",
+      "summary": "White-collar workers' fears about being replaced by AI are dying down, but they're worried about a new aspect of the transformation: When an AI agent messes up, who gets the blame?Why it matters: Employee anxiety over AI use is stalling corporate transformations, and this is yet another roadblock preventing them from comfortably going all-in on the tech.By the numbers: Discussion about job replacement at the hands of AI among white-collar workers fell by 47.4% from Q2 to Q3 in 2026, according to",
+      "published": "2026-12-26 11:30 UTC",
+      "pub_dt": "2026-12-26T11:30:07+00:00"
+    },
+    {
       "source": "OpenClaw GitHub",
       "title": "openclaw 2026.12.21",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21",
       "summary": "OpenClaw v2026.12.21\n3,361 commits · 1,894 pull requests · 157 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nThanks\n@1052326311 @609NFT @a9ia @abacha @adapepper @AdsigneaOY @alexeysophia @alexph-dev @Alix-007 @alkor2000 @angristan @anmol0b @art22s @arturict @azuretek @Baumus @beckmoyon @bg4drl @Borewit @bounce12340 @brando",
-      "published": "2026-12-25 23:28 UTC",
-      "pub_dt": "2026-12-25T23:28:40+00:00"
+      "published": "2026-12-26 11:05 UTC",
+      "pub_dt": "2026-12-26T11:05:55+00:00"
     },
     {
-      "source": "TechCrunch AI",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "published": "2026-12-25 23:25 UTC",
-      "pub_dt": "2026-12-25T23:25:29+00:00"
+      "source": "Wired",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "published": "2026-12-26 10:30 UTC",
+      "pub_dt": "2026-12-26T10:30:00+00:00"
     },
     {
-      "source": "OpenClaw GitHub",
-      "title": "openclaw 2026.12.24-beta.1",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1",
-      "summary": "2026.12.24-beta.1\nHighlights\n\nIf an upgrade fails, rolling back now preserves your chats and restores HEARTBEAT.md. (#230670) (#214099) (Related #230341) Thanks @RomneyDa, @daniel-lxs, @BObereder, and @obviyus.\nChat now delivers the full answer after a partial send, includes files the agent revised after sending, and no longer reports a missing reply when a tool already delivered it. (#231811) (#231728) (#195909) Thanks @obviyus and @Hekzory.\nSend a message or run an automation to resume a conve",
-      "published": "2026-12-25 19:32 UTC",
-      "pub_dt": "2026-12-25T19:32:36+00:00"
-    },
-    {
-      "source": "Qwen GitHub",
-      "title": "Qwen Code Bun AOT Preview bun-aot-preview-v0.31.1",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1",
-      "summary": "Opt-in Bun AOT preview archives for Linux x64 (glibc), Linux arm64 (glibc), and macOS arm64 (Apple Developer ID Hardened Runtime signed and notarized), built from 283d97156aa18ffaaf4cd0ee9ac01cd4ac1c1acc (CLI version 0.31.1, Bun 1.5.0).\nThis prerelease uses an isolated bun-aot-preview-v* tag (--prerelease, not marked as latest) and does not replace or affect npm, classic Node.js standalone archives, OpenTUI previews, or Aliyun OSS release mirroring.\nHighlights since bun-aot-preview-v0.30.8\n\nThre",
-      "published": "2026-12-25 16:06 UTC",
-      "pub_dt": "2026-12-25T16:06:42+00:00"
-    },
-    {
-      "source": "Analytics Vidhya",
-      "title": "Claude Opus 5.6 and Sonnet 5.6: Same Price, Much Better Eyes",
-      "url": "https://www.analyticsvidhya.com/blog/2026/12/claude-opus-sonnet-5-6-review/",
-      "summary": "Give Claude Opus 5.6 a rough sketch and it can hand you back a working app. It can also model a bridge and solve a jigsaw using a mouse. It launched alongside Sonnet 5.6, and the price per token hasn&#8217;t changed for either model. The launch charts look great, but launch charts usually do. So [&#8230;]\nThe post Claude Opus 5.6 and Sonnet 5.6: Same Price, Much Better Eyes appeared first on Analytics Vidhya.",
-      "published": "2026-12-25 13:20 UTC",
-      "pub_dt": "2026-12-25T13:20:26+00:00"
-    },
-    {
-      "source": "OpenClaw GitHub",
-      "title": "v2026.11.35",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.35",
-      "summary": "OpenClaw 2026.11.35",
-      "published": "2026-12-25 13:02 UTC",
-      "pub_dt": "2026-12-25T13:02:10+00:00"
-    },
-    {
-      "source": "Axios",
-      "title": "How America's shrinking child population is reshaping Christmas traditions",
-      "url": "https://www.axios.com/2026/12/25/christmas-fewer-children-diverse-shrinking",
-      "summary": "From the toys under the tree to the children in Nativity plays, Christmas offers a glimpse of how an aging, increasingly diverse America is reinventing its traditions as fewer families have kids at home.Why it matters: Nine in 10 U.S. adults celebrate Christmas, according to a Pew survey released this month. But American households have 1.8 million fewer children than in 2020.By the numbers: America's under-18 population fell 2.4% between April 2020 and July 2025, even as the overall population ",
-      "published": "2026-12-25 12:10 UTC",
-      "pub_dt": "2026-12-25T12:10:09+00:00"
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-      "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
-      "published": "2026-12-25 12:00 UTC",
-      "pub_dt": "2026-12-25T12:00:01+00:00"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
-      "published": "2026-12-25 12:00 UTC",
-      "pub_dt": "2026-12-25T12:00:00+00:00"
-    },
-    {
-      "source": "NYTimes Technology",
-      "title": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
-      "url": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
-      "summary": "Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.",
-      "published": "2026-12-25 11:58 UTC",
-      "pub_dt": "2026-12-25T11:58:54+00:00"
-    },
-    {
-      "source": "OpenClaw GitHub",
-      "title": "openclaw 2026.12.20",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20",
-      "summary": "OpenClaw v2026.12.20\n171 commits · 156 pull requests · 67 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nComplete contribution record\nThanks\n@Abitamim @alexph-dev @Alix-007 @anmol0b @arturict @brandon-julio-t @Cody-G-G @daniel-lxs @davidcittadini @dzianisv @eleqtrizit @ElNeMeR70 @ericcurtin @erywim @etzelm @freeqaz-openai @",
-      "published": "2026-12-25 11:54 UTC",
-      "pub_dt": "2026-12-25T11:54:52+00:00"
+      "source": "Wired",
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "published": "2026-12-26 10:00 UTC",
+      "pub_dt": "2026-12-26T10:00:00+00:00"
     },
     {
       "source": "InfoQ AI/ML",
-      "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
-      "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "summary": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchmarks that caught a performance regression. Upgrading requires handling breaking changes, and ALP and ColumnWriter remain experimental. By Olimpiu Pop",
-      "published": "2026-12-25 06:06 UTC",
-      "pub_dt": "2026-12-25T06:06:00+00:00"
+      "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency. Although Infire does not support the latest LLM architectures, Cloudflare is open-sourcing it as a reference implementation. By Sergio De Simone",
+      "published": "2026-12-26 10:00 UTC",
+      "pub_dt": "2026-12-26T10:00:00+00:00"
     },
     {
-      "source": "CNBC Tech",
-      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-      "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
-      "summary": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
-      "published": "2026-12-25 01:00 UTC",
-      "pub_dt": "2026-12-25T01:00:01+00:00"
+      "source": "Qwen GitHub",
+      "title": "Qwen Code Desktop v0.32.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.32.0",
+      "summary": "What's Changed\n\nci(sdk): gate releases on credential-free integration tests by @wufei-png in #18909\nperf(serve): bound session archive and delete batch concurrency by @wenshao in #22152\nfix(web-shell): keep subscription drafts aligned with the selected workspace by @liuxuely0626 in #22215\ntest(acp-protocol): Add the session team status method to the recorded names by @qqqys in #22317\nchore(web-shell): gate Goal Stages cockpit, clarify activation copy, and tighten snapshot ordering by @yiliang114",
+      "published": "2026-12-26 07:48 UTC",
+      "pub_dt": "2026-12-26T07:48:04+00:00"
     }
   ]
 }
