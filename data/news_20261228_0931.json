@@ -1,0 +1,229 @@
+{
+  "timestamp": "2026-12-28T09:31:02.647727+09:00",
+  "time_slot": "朝",
+  "summary": {
+    "headline": "AIの主導権は「計算資源と規制」の交差点へ",
+    "thesis": "米国の半導体規制の成立とエージェント駆動型開発の実装が進む中、AI競争の軸はモデル性能からインフラ調達と実システムへの組み込みへ移行している。",
+    "opening": "【結論】AI産業の主導権争いは、単なるモデルの賢さを示すフェーズを終え、半導体の物理的供給網を縛る規制と、自律的に動作するエージェント技術の結合点へとシフトした。本稿では、米国の対中半導体輸出規制の立法化の動向と、QwenやOpenClawに見られるエージェント基盤の実装、そしてGoogleの暗号解読防止ガードレイルの発表を一つの緊張感ある動線として読み解く。技術の進化速度と政治・安全保障の壁が交差するとき、企業は「どこで計算資源を確保し、どう自律システムを現場に根付かせるか」の再定義を迫られている。",
+    "what_happened": "【事実】第一に、トランプ米大統領は半導体輸出規制法案に署名しない意向を示しつつも拒否権も行使しないため、同法案は自動的に成立する見通しとなった（CNBC・Axios報道）。ホワイトハウスはこれが台湾への攻撃を誘発し得るという強い懸念を議会に伝えていた。第二に、オープンソースおよびオープンエージェント領域では、Alibaba系のQwenがモデルルーティングや単一のAOT実行ファイル化など実用的なCLI機能を拡充させ（Qwen GitHub）、OpenClawがMCP（Model Context Protocol）のツール名維持やエージェント連携の改修版を相次いでリリースしている（OpenClaw GitHub）。第三に、Google DeepMindはGeminiモデルが悪意ある暗号解読に悪用されるリスクを防ぐための専用ガードレイルの導入を発表した（Google DeepMind公式）。最後に、Axiosなどの報道によれば、AIは人間からのプロンプト入力を待つ受動的なツールから、自ら状況を予測して働きかけるプロアクティブなエージェント時代へと移行しつつある。",
+    "why_now": "【解釈】今回の変化は、インフラの物理的制約とソフトウェアの自律化という両極端のベクトルが同時に加速している点に本質がある。半導体輸出規制の自動成立は、米国と中国のサプライチェーンの分断を決定づけ、先端半導体へのアクセスを巡るコスト構造を根本から変える可能性がある。一方で、QwenやOpenClawの実装、そしてプロアクティブなエージェントの台頭は、APIやチャットボットを前提としたビジネスモデルから、システム間が自律連携するインフラ層への移行を示している。Googleが暗号解読へのガードレイルを急ぐ背景には、高度化するエージェントが意図せずセキュリティリスクを内包する懸念がある。つまり、計算資源の調達が政治的に厳格化する一方で、ソフトウェア側では統制の効かない自律性が急速に高まっており、企業は「使えるリソースが狭まる中で、どう安全に自律エージェントを回すか」という厳しい制約条件に向き合わざるを得なくなっている。",
+    "counterpoint": "【反証・留保】この見立てが過大評価に終わる条件として、半導体輸出規制が実質的なサプライチェーンの迂回や代替調達によって骨抜きにされる可能性が挙げられる。また、オープンソースのエージェントやMCPの普及が企業のセキュリティ懸念やガバナンスの壁に阻まれ、実証実験の域を出ないまま停滞する場合も、構造変化の前提は崩れる。さらに、米政権の動きや地政学的緊張が一時的な政治的レトリックにとどまり、半導体の流通網に決定的な断絶をもたらさなかった場合、コスト構造の急変という仮説は修正を余儀なくされる。",
+    "japan_impact": "【日本の実務への示唆】日本企業は、単なるAIモデルの性能比較を主導権の判断材料にすることをやめ、調達インフラとセキュリティガバナンスの再点検を急ぐべきである。第一に、米国の半導体規制とサプライチェーンの動向が国内のクラウドコストや半導体入手に与える影響を見極め、特定のハードウェア依存リスクを分散すること。第二に、受動的なチャット利用から、MCPなどを活用した自律型エージェント（プロアクティブAI）の社内導入へ舵を切る際、Googleの暗号解読防止やセキュリティガードレイルの事例に倣い、野良AIによる情報漏洩や脆弱性拡大を防ぐガバナンス体制を同時に構築することが実務上の急務となる。",
+    "company_positions": [
+      {
+        "company": "Google / DeepMind",
+        "status": "Gemini向けに暗号解読を防ぐ専用ガードレイルを導入し、モデルの安全性と悪用防止の境界線を明確化している。",
+        "implication": "高度化するAIの安全性担保において主導権を握る一方、規制強化がモデルの利便性や表現力を制約するトレードオフに直面する。"
+      },
+      {
+        "company": "Qwen (Alibaba系)",
+        "status": "モデルルーティングの改善や単一AOT実行ファイルの構築など、実運用のためのCLIおよびサービング機能を継続的にアップデートしている。",
+        "implication": "中国発オープンウェイトモデルとして、開発現場における組み込みやすさとコストパフォーマンスの優位性をさらに高めている。"
+      }
+    ],
+    "next_signals": [
+      "米国の半導体輸出規制法案の成立に伴う、アジア圏の半導体調達価格およびリードタイムの実績変化",
+      "OpenClawやMCPを活用した自律エージェント基盤における企業向けセキュリティインシデントの発生動向",
+      "主要プレイヤーによるプロアクティブ型AIエージェントの商用サービス展開と、それに伴うAPI利用規約の改定"
+    ],
+    "sources": [
+      {
+        "title": "Qwen GitHub Release v0.32.0-nightly.20261227.86ebe1c4",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261227.86ebe1c4"
+      },
+      {
+        "title": "Google DeepMind Dedicated cryptanalysis safeguards for Gemini",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      },
+      {
+        "title": "OpenClaw GitHub v2026.12.21",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21"
+      },
+      {
+        "title": "CNBC Tech Trump says he will let export-control bill become law without his signature",
+        "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+      },
+      {
+        "title": "Axios AI is done waiting for your prompts, heralding a new era",
+        "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts"
+      }
+    ],
+    "news_summary": "米国の半導体規制の成立とエージェント駆動型開発の実装が進む中、AI競争の軸はモデル性能からインフラ調達と実システムへの組み込みへ移行している。\n\n【事実】第一に、トランプ米大統領は半導体輸出規制法案に署名しない意向を示しつつも拒否権も行使しないため、同法案は自動的に成立する見通しとなった（CNBC・Axios報道）。ホワイトハウスはこれが台湾への攻撃を誘発し得るという強い懸念を議会に伝えていた。第二に、オープンソースおよびオープンエージェント領域では、Alibaba系のQwenがモデルルーティングや単一のAOT実行ファイル化など実用的なCLI機能を拡充させ（Qwen GitHub）、OpenClawがMCP（Model Context Protocol）のツール名維持やエージェント連携の改修版を相次いでリリースしている（OpenClaw GitHub）。第三に、Google DeepMindはGeminiモデルが悪意ある暗号解読に悪用されるリスクを防ぐための専用ガードレイルの導入を発表した（Google DeepMind公式）。最後に、Axiosなどの報道によれば、AIは人間からのプロンプト入力を待つ受動的なツールから、自ら状況を予測して働きかけるプロアクティブなエージェント時代へと移行しつつある。",
+    "opinion_summary": "【解釈】今回の変化は、インフラの物理的制約とソフトウェアの自律化という両極端のベクトルが同時に加速している点に本質がある。半導体輸出規制の自動成立は、米国と中国のサプライチェーンの分断を決定づけ、先端半導体へのアクセスを巡るコスト構造を根本から変える可能性がある。一方で、QwenやOpenClawの実装、そしてプロアクティブなエージェントの台頭は、APIやチャットボットを前提としたビジネスモデルから、システム間が自律連携するインフラ層への移行を示している。Googleが暗号解読へのガードレイルを急ぐ背景には、高度化するエージェントが意図せずセキュリティリスクを内包する懸念がある。つまり、計算資源の調達が政治的に厳格化する一方で、ソフトウェア側では統制の効かない自律性が急速に高まっており、企業は「使えるリソースが狭まる中で、どう安全に自律エージェントを回すか」という厳しい制約条件に向き合わざるを得なくなっている。",
+    "sentiment": {
+      "positive": "",
+      "negative": "【反証・留保】この見立てが過大評価に終わる条件として、半導体輸出規制が実質的なサプライチェーンの迂回や代替調達によって骨抜きにされる可能性が挙げられる。また、オープンソースのエージェントやMCPの普及が企業のセキュリティ懸念やガバナンスの壁に阻まれ、実証実験の域を出ないまま停滞する場合も、構造変化の前提は崩れる。さらに、米政権の動きや地政学的緊張が一時的な政治的レトリックにとどまり、半導体の流通網に決定的な断絶をもたらさなかった場合、コスト構造の急変という仮説は修正を余儀なくされる。",
+      "neutral": "事実と分析を分けて掲載しています。"
+    },
+    "top_articles": [
+      {
+        "rank": 1,
+        "title": "Qwen GitHub Release v0.32.0-nightly.20261227.86ebe1c4",
+        "source": "Qwen GitHub",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261227.86ebe1c4",
+        "point": "What's Changed\n\ntest(serve): pin conflict recovery classification for member send_message funnel by @yiliang114 in #2254"
+      },
+      {
+        "rank": 2,
+        "title": "Google DeepMind Dedicated cryptanalysis safeguards for Gemini",
+        "source": "Google DeepMind",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "point": ""
+      },
+      {
+        "rank": 3,
+        "title": "OpenClaw GitHub v2026.12.21",
+        "source": "OpenClaw GitHub",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21",
+        "point": "OpenClaw v2026.12.21\n3,361 commits · 1,894 pull requests · 157 contributors\nChanges included in this release\nThe release"
+      },
+      {
+        "rank": 4,
+        "title": "CNBC Tech Trump says he will let export-control bill become law without his signature",
+        "source": "CNBC Tech",
+        "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+        "point": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automati"
+      },
+      {
+        "rank": 5,
+        "title": "Axios AI is done waiting for your prompts, heralding a new era",
+        "source": "Axios",
+        "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+        "point": "For the first several years of the generative AI boom, humans have largely been responsible for initiating every interac"
+      }
+    ],
+    "joho_picks": [
+      {
+        "headline": "AIの主導権は「計算資源と規制」の交差点へ",
+        "source_title": "中心テーマ型編集記事",
+        "source_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261227.86ebe1c4",
+        "source_name": "AI News Daily編集部",
+        "body": "【結論】AI産業の主導権争いは、単なるモデルの賢さを示すフェーズを終え、半導体の物理的供給網を縛る規制と、自律的に動作するエージェント技術の結合点へとシフトした。本稿では、米国の対中半導体輸出規制の立法化の動向と、QwenやOpenClawに見られるエージェント基盤の実装、そしてGoogleの暗号解読防止ガードレイルの発表を一つの緊張感ある動線として読み解く。技術の進化速度と政治・安全保障の壁が交差するとき、企業は「どこで計算資源を確保し、どう自律システムを現場に根付かせるか」の再定義を迫られている。\n\n【事実】第一に、トランプ米大統領は半導体輸出規制法案に署名しない意向を示しつつも拒否権も行使しないため、同法案は自動的に成立する見通しとなった（CNBC・Axios報道）。ホワイトハウスはこれが台湾への攻撃を誘発し得るという強い懸念を議会に伝えていた。第二に、オープンソースおよびオープンエージェント領域では、Alibaba系のQwenがモデルルーティングや単一のAOT実行ファイル化など実用的なCLI機能を拡充させ（Qwen GitHub）、OpenClawがMCP（Model Context Protocol）のツール名維持やエージェント連携の改修版を相次いでリリースしている（OpenClaw GitHub）。第三に、Google DeepMindはGeminiモデルが悪意ある暗号解読に悪用されるリスクを防ぐための専用ガードレイルの導入を発表した（Google DeepMind公式）。最後に、Axiosなどの報道によれば、AIは人間からのプロンプト入力を待つ受動的なツールから、自ら状況を予測して働きかけるプロアクティブなエージェント時代へと移行しつつある。\n\n【解釈】今回の変化は、インフラの物理的制約とソフトウェアの自律化という両極端のベクトルが同時に加速している点に本質がある。半導体輸出規制の自動成立は、米国と中国のサプライチェーンの分断を決定づけ、先端半導体へのアクセスを巡るコスト構造を根本から変える可能性がある。一方で、QwenやOpenClawの実装、そしてプロアクティブなエージェントの台頭は、APIやチャットボットを前提としたビジネスモデルから、システム間が自律連携するインフラ層への移行を示している。Googleが暗号解読へのガードレイルを急ぐ背景には、高度化するエージェントが意図せずセキュリティリスクを内包する懸念がある。つまり、計算資源の調達が政治的に厳格化する一方で、ソフトウェア側では統制の効かない自律性が急速に高まっており、企業は「使えるリソースが狭まる中で、どう安全に自律エージェントを回すか」という厳しい制約条件に向き合わざるを得なくなっている。\n\n【競争の構図】\n【Google / DeepMind】\nGemini向けに暗号解読を防ぐ専用ガードレイルを導入し、モデルの安全性と悪用防止の境界線を明確化している。\n→ 高度化するAIの安全性担保において主導権を握る一方、規制強化がモデルの利便性や表現力を制約するトレードオフに直面する。\n\n【Qwen (Alibaba系)】\nモデルルーティングの改善や単一AOT実行ファイルの構築など、実運用のためのCLIおよびサービング機能を継続的にアップデートしている。\n→ 中国発オープンウェイトモデルとして、開発現場における組み込みやすさとコストパフォーマンスの優位性をさらに高めている。",
+        "why_matters": "【日本の実務への示唆】日本企業は、単なるAIモデルの性能比較を主導権の判断材料にすることをやめ、調達インフラとセキュリティガバナンスの再点検を急ぐべきである。第一に、米国の半導体規制とサプライチェーンの動向が国内のクラウドコストや半導体入手に与える影響を見極め、特定のハードウェア依存リスクを分散すること。第二に、受動的なチャット利用から、MCPなどを活用した自律型エージェント（プロアクティブAI）の社内導入へ舵を切る際、Googleの暗号解読防止やセキュリティガードレイルの事例に倣い、野良AIによる情報漏洩や脆弱性拡大を防ぐガバナンス体制を同時に構築することが実務上の急務となる。\n\n【反証・留保】この見立てが過大評価に終わる条件として、半導体輸出規制が実質的なサプライチェーンの迂回や代替調達によって骨抜きにされる可能性が挙げられる。また、オープンソースのエージェントやMCPの普及が企業のセキュリティ懸念やガバナンスの壁に阻まれ、実証実験の域を出ないまま停滞する場合も、構造変化の前提は崩れる。さらに、米政権の動きや地政学的緊張が一時的な政治的レトリックにとどまり、半導体の流通網に決定的な断絶をもたらさなかった場合、コスト構造の急変という仮説は修正を余儀なくされる。",
+        "context": "【次の観測点】\n・米国の半導体輸出規制法案の成立に伴う、アジア圏の半導体調達価格およびリードタイムの実績変化\n・OpenClawやMCPを活用した自律エージェント基盤における企業向けセキュリティインシデントの発生動向\n・主要プレイヤーによるプロアクティブ型AIエージェントの商用サービス展開と、それに伴うAPI利用規約の改定"
+      }
+    ]
+  },
+  "raw_articles": [
+    {
+      "source": "CNBC Tech",
+      "title": "Trump says he will let export-control bill become law without his signature",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+      "published": "2026-12-27 22:58 UTC",
+      "pub_dt": "2026-12-27T22:58:31+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "published": "2026-12-27 22:15 UTC",
+      "pub_dt": "2026-12-27T22:15:00+00:00"
+    },
+    {
+      "source": "Qwen GitHub",
+      "title": "Release v0.32.0-nightly.20261227.86ebe1c4",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261227.86ebe1c4",
+      "summary": "What's Changed\n\ntest(serve): pin conflict recovery classification for member send_message funnel by @yiliang114 in #22549\ntest(managed-agent): gate FG12d inherited-stdout drain past 5 s timeout by @yiliang114 in #22536\nfeat(qwen): Write providers and model routing back under the 0.28 keys by @sorrycc in #22464\nfeat(qwen): Build the new CLI as a single AOT executable by @sorrycc in #22463\nfix(serve): resolve unmaterialized reserved Conversations root parents by @wenshao in #22512\nfix(web-shell): ",
+      "published": "2026-12-27 22:03 UTC",
+      "pub_dt": "2026-12-27T22:03:57+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "Exclusive: Trump warns chip bill could lead to World War III",
+      "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
+      "summary": "The White House is warning Republican members of Congress that legislation restricting chip exports could lead to World War III, according to the full text of a message sent on President Trump's behalf over the holidays and obtained by Axios.The message warns that the legislation makes a Chinese attack on Taiwan \"inevitable,\" asserts that the island is part of China and calls for an emergency meeting with members of the House and Senate.\"Why do we want to pick a fight with China, a fight that co",
+      "published": "2026-12-27 21:52 UTC",
+      "pub_dt": "2026-12-27T21:52:33+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
+      "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+      "summary": "President Trump on Sunday said he will not sign an export control bill aimed at China, just days after saying that he would. But he did not say he plans to veto the bill, which means it would still become law.The big picture: The White House believes that the legislation could lead to World War III, according to a message recently sent on Trump's behalf and obtained by Axios.Specifically, it is concerned that the bill may prompt China to attack Taiwan, where almost all of the world's advanced AI",
+      "published": "2026-12-27 21:49 UTC",
+      "pub_dt": "2026-12-27T21:49:17+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "published": "2026-12-27 19:32 UTC",
+      "pub_dt": "2026-12-27T19:32:22+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "published": "2026-12-27 17:00 UTC",
+      "pub_dt": "2026-12-27T17:00:00+00:00"
+    },
+    {
+      "source": "Google DeepMind",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "summary": "",
+      "published": "2026-12-27 14:50 UTC",
+      "pub_dt": "2026-12-27T14:50:31+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+      "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+      "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
+      "published": "2026-12-27 14:17 UTC",
+      "pub_dt": "2026-12-27T14:17:41+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "AI is done waiting for your prompts, heralding a new era",
+      "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+      "summary": "For the first several years of the generative AI boom, humans have largely been responsible for initiating every interaction. Increasingly, though, AI will be the one starting the conversation.Why it matters: AI is getting smart enough — and knows enough about us — to anticipate what we might want or need. That could make it considerably more useful, but also potentially more intrusive.I'm already getting a taste of this. As my son applies to high school, my AI agents have been alerting me to re",
+      "published": "2026-12-27 13:55 UTC",
+      "pub_dt": "2026-12-27T13:55:38+00:00"
+    },
+    {
+      "source": "Wired",
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+      "published": "2026-12-27 11:00 UTC",
+      "pub_dt": "2026-12-27T11:00:00+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "v2026.12.22",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.22",
+      "summary": "openclaw 2026.12.22",
+      "published": "2026-12-27 10:40 UTC",
+      "pub_dt": "2026-12-27T10:40:32+00:00"
+    },
+    {
+      "source": "Wired",
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "published": "2026-12-27 10:30 UTC",
+      "pub_dt": "2026-12-27T10:30:00+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "release-publish/40adfcac1f2c-1798367714: fix(agents): keep MCP tool names when someone joins a chat (#233976)",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/release-publish%2F40adfcac1f2c-1798367714",
+      "summary": "Co-authored-by: obviyus 22031114+obviyus@users.noreply.github.com",
+      "published": "2026-12-27 09:47 UTC",
+      "pub_dt": "2026-12-27T09:47:21+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.21",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21",
+      "summary": "OpenClaw v2026.12.21\n3,361 commits · 1,894 pull requests · 157 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nThanks\n@1052326311 @609NFT @a9ia @abacha @adapepper @AdsigneaOY @alexeysophia @alexph-dev @Alix-007 @alkor2000 @angristan @anmol0b @art22s @arturict @azuretek @Baumus @beckmoyon @bg4drl @Borewit @bounce12340 @brando",
+      "published": "2026-12-27 08:51 UTC",
+      "pub_dt": "2026-12-27T08:51:27+00:00"
+    }
+  ]
+}
