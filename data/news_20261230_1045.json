@@ -1,0 +1,234 @@
+{
+  "timestamp": "2026-12-30T10:45:20.392606+09:00",
+  "time_slot": "朝",
+  "summary": {
+    "headline": "AIエージェントの実装競争とトラストの亀裂",
+    "thesis": "AIの価値は利用コストの低下で大衆化する一方、エージェントの自律化と監視ツールを巡るプライバシーの衝突が、開発企業と顧客の信頼関係を根本から揺さぶり始めている。",
+    "opening": "【結論】AIの競争軸はモデルの単なる性能向上から、開発企業によるユーザー環境への深部介入と、それに伴う監視・セキュリティの主導権争いへとシフトした。オープンソースやエージェント基盤の進化が導入コストを引き下げる一方で、Anthropicの隠しトラッキングツール発覚やGoogleのモデルコード流出といった事件は、プラットフォーム側の統制と利用者の自律性・プライバシーが正面から衝突し始めたことを示している。今日の材料を束ねると、今問われているのは「誰が計算資源を握るか」ではなく「誰が利用者の端末やデータの監視権限を持つか」という統治のルールである。",
+    "what_happened": "【事実】オープンソースや開発者コミュニティの動きでは、Qwen GitHubのリリースにおいてマネージドエージェントのセッション管理やMCP（Model Context Protocol）の拡張スキル導出が実装され、OpenClawの年末の連続リリース（v2026.12.22およびv2026.12.23）では、人間向けリリースノートと並行して「AIエージェント・ツール向けプレーンMarkdown形式のチェンジログ」が公式提供されるなど、AI自身がシステムを理解し自律運用するためのインフラ整備が加速している。他方、商用・セキュリティの現場では重大な亀裂が表面化した。Axiosの報道によると、Anthropic社がClaudeに導入した「隠しトラッキングツール」に対し、セキュリティリーダーや開発者、パワーユーザーの間で激しい怒りが巻き起こり、サブスク解約運動に発展している。AI企業がモデルの不正利用を防ぐ名目でユーザーのコンピュータや利用環境への前例のないアクセスを強める動きが、信頼関係を深く損ねている。さらに、NYTimesの報道で、Googleが外部攻撃者によって2つのGemini AIモデルの独自コードを盗み出されたことを確認したことが明らかになった。主要AI開発企業が自社の知的財産の流出と、顧客監視によるプライバシー侵害という二重のセキュリティ危機に直面している。",
+    "why_now": "【解釈】この変化が示すのは、AI産業が「推論のコモディティ化」と「セキュリティ統制の強制」という二律背反の局面に突入したことである。TechCrunchが指摘するように、2027年に向けてAIの利用コストは低下し続けるが、インフラ構築やフロンティアモデルの開発コストは高騰し、価格決定権を巡る圧力が強まる。この収益化のプレッシャーの中で、フロンティアラボは不正利用やモデルの安全性を担保するため、顧客環境への監視や介入を強めざるを得ない構造にある。しかし、それがAnthropicの事例のようにユーザーの強い反発を招き、解約という形でリテンションを直撃し始めた。また、Googleのコード流出は、モデルそのものの機密性が高度なサイバー攻撃に対して脆弱であることを露呈しており、単にパラメータ数を競う段階から、コードベースやエージェントの実行環境全体をどう守るかという「防御のアーキテクチャ」へ競争の軸が移ったことを意味する。エージェントが自律的にコードを書き、システム間を移動する時代において、従来のセキュリティ境界は完全に崩れ去っている。",
+    "counterpoint": "【反証・留保】もし、Anthropicへのバッシングが一過性の騒動に終わり、ユーザーが利便性の高さを優先してプラットフォーム側の監視を容認し続ければ、この見立ては崩れる。また、オープンソースやエージェント基盤（QwenやOpenClaw等）が、中央集権的なフロンティアモデルの統制力を完全に迂回するほどの分散型セキュリティやローカル実行の経済性を確立した場合、プライバシーや監視を巡る中央集権的な対立軸自体が無意味化し、競争は単なる「ローカル実行のコスト戦」へと回帰することになる。",
+    "japan_impact": "【日本の実務への示唆】日本企業は、単に「どの高性能モデルをAPI経由で利用するか」という調達の視点を捨て、エージェントの自律稼働とガバナンスのバランスを再点検すべきである。特にAnthropicやGoogleを巡るセキュリティ・プライバシーの動向を踏まえると、自社の機密データやソースコードがAIプロバイダ側の監視ツールや予期せぬ流出リスクにどう晒されているか、法務およびセキュリティ部門を交えて契約条項とデータガバナンスを見直す必要がある。また、MCPやオープンソースのエージェント基盤を組み込む際は、外部への意図せぬデータ露出を防ぐローカル環境でのサンドボックス設計を急務として実行すべきだ。",
+    "company_positions": [
+      {
+        "company": "Anthropic",
+        "status": "不正利用対策としてClaudeに隠しトラッキングツールを導入し、ユーザーの強い反発と解約運動に直面している。",
+        "implication": "モデルの安全性と不正利用防止を優先するあまり、これまで築いてきた開発者コミュニティからの信頼とブランド価値を深刻に毀損している。"
+      },
+      {
+        "company": "Google",
+        "status": "外部攻撃によりGeminiの独自コードが盗み出されたことを確認、同時にGemini TitaniumやNano Banana 3などの新展開を発表している。",
+        "implication": "モデルの機能拡張を急ぐ一方で、コアIPの保護とサイバーセキュリティの脆弱性対応において重大な課題を露呈している。"
+      },
+      {
+        "company": "Qwen（アリババ陣営）",
+        "status": "コード生成リポジトリの更新でマネージドエージェントのセッション管理やMCP拡張スキルの導出を実装している。",
+        "implication": "エージェントが自律的に稼働するための開発エコシステムを着実に固め、オープンソース領域でのインフラ主導権を狙っている。"
+      }
+    ],
+    "next_signals": [
+      "主要フロンティアラボによる、顧客監視ツールやプライバシーポリシーの改定・緩和の有無",
+      "Googleや他のAI開発企業における、コード流出事件を受けたセキュリティ監査とオープンソース戦略への影響",
+      "OpenClawやQwenなどのエージェント基盤において、ローカル実行時のセキュリティガバナンス機能の強化スピード"
+    ],
+    "sources": [
+      {
+        "title": "Qwen GitHub｜Release v0.34.1-preview.0",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.1-preview.0"
+      },
+      {
+        "title": "OpenClaw GitHub｜openclaw 2026.12.23",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23"
+      },
+      {
+        "title": "Axios｜Claude users are canceling in fury over Anthropic's hidden tracking tool",
+        "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool"
+      },
+      {
+        "title": "NYTimes Technology｜Google Says Attacker Stole Code From Two Gemini A.I. Models",
+        "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html"
+      },
+      {
+        "title": "TechCrunch AI｜AI will get cheaper to use, and pricier to build, in 2027",
+        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+      }
+    ],
+    "news_summary": "AIの価値は利用コストの低下で大衆化する一方、エージェントの自律化と監視ツールを巡るプライバシーの衝突が、開発企業と顧客の信頼関係を根本から揺さぶり始めている。\n\n【事実】オープンソースや開発者コミュニティの動きでは、Qwen GitHubのリリースにおいてマネージドエージェントのセッション管理やMCP（Model Context Protocol）の拡張スキル導出が実装され、OpenClawの年末の連続リリース（v2026.12.22およびv2026.12.23）では、人間向けリリースノートと並行して「AIエージェント・ツール向けプレーンMarkdown形式のチェンジログ」が公式提供されるなど、AI自身がシステムを理解し自律運用するためのインフラ整備が加速している。他方、商用・セキュリティの現場では重大な亀裂が表面化した。Axiosの報道によると、Anthropic社がClaudeに導入した「隠しトラッキングツール」に対し、セキュリティリーダーや開発者、パワーユーザーの間で激しい怒りが巻き起こり、サブスク解約運動に発展している。AI企業がモデルの不正利用を防ぐ名目でユーザーのコンピュータや利用環境への前例のないアクセスを強める動きが、信頼関係を深く損ねている。さらに、NYTimesの報道で、Googleが外部攻撃者によって2つのGemini AIモデルの独自コードを盗み出されたことを確認したことが明らかになった。主要AI開発企業が自社の知的財産の流出と、顧客監視によるプライバシー侵害という二重のセキュリティ危機に直面している。",
+    "opinion_summary": "【解釈】この変化が示すのは、AI産業が「推論のコモディティ化」と「セキュリティ統制の強制」という二律背反の局面に突入したことである。TechCrunchが指摘するように、2027年に向けてAIの利用コストは低下し続けるが、インフラ構築やフロンティアモデルの開発コストは高騰し、価格決定権を巡る圧力が強まる。この収益化のプレッシャーの中で、フロンティアラボは不正利用やモデルの安全性を担保するため、顧客環境への監視や介入を強めざるを得ない構造にある。しかし、それがAnthropicの事例のようにユーザーの強い反発を招き、解約という形でリテンションを直撃し始めた。また、Googleのコード流出は、モデルそのものの機密性が高度なサイバー攻撃に対して脆弱であることを露呈しており、単にパラメータ数を競う段階から、コードベースやエージェントの実行環境全体をどう守るかという「防御のアーキテクチャ」へ競争の軸が移ったことを意味する。エージェントが自律的にコードを書き、システム間を移動する時代において、従来のセキュリティ境界は完全に崩れ去っている。",
+    "sentiment": {
+      "positive": "",
+      "negative": "【反証・留保】もし、Anthropicへのバッシングが一過性の騒動に終わり、ユーザーが利便性の高さを優先してプラットフォーム側の監視を容認し続ければ、この見立ては崩れる。また、オープンソースやエージェント基盤（QwenやOpenClaw等）が、中央集権的なフロンティアモデルの統制力を完全に迂回するほどの分散型セキュリティやローカル実行の経済性を確立した場合、プライバシーや監視を巡る中央集権的な対立軸自体が無意味化し、競争は単なる「ローカル実行のコスト戦」へと回帰することになる。",
+      "neutral": "事実と分析を分けて掲載しています。"
+    },
+    "top_articles": [
+      {
+        "rank": 1,
+        "title": "Qwen GitHub｜Release v0.34.1-preview.0",
+        "source": "Qwen GitHub",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.1-preview.0",
+        "point": "What's Changed\n\ntest(serve): deflake readonly-diagnosis forbidden-tool process timeouts by @qwen-code-dev-bot in #22981\n"
+      },
+      {
+        "rank": 2,
+        "title": "OpenClaw GitHub｜openclaw 2026.12.23",
+        "source": "OpenClaw GitHub",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23",
+        "point": "OpenClaw v2026.12.23\n209 commits · 183 pull requests · 69 contributors\nChanges included in this release\nThe release note"
+      },
+      {
+        "rank": 3,
+        "title": "Axios｜Claude users are canceling in fury over Anthropic's hidden tracking tool",
+        "source": "Axios",
+        "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+        "point": "Anthropic's race to keep its powerful AI models out of the wrong hands is raising significant privacy and surveillance c"
+      },
+      {
+        "rank": 4,
+        "title": "NYTimes Technology｜Google Says Attacker Stole Code From Two Gemini A.I. Models",
+        "source": "NYTimes Technology",
+        "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+        "point": "It was the first time a major A.I. developer confirmed that its proprietary code had been stolen by an outsider."
+      },
+      {
+        "rank": 5,
+        "title": "TechCrunch AI｜AI will get cheaper to use, and pricier to build, in 2027",
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+        "point": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pri"
+      }
+    ],
+    "joho_picks": [
+      {
+        "headline": "AIエージェントの実装競争とトラストの亀裂",
+        "source_title": "中心テーマ型編集記事",
+        "source_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.1-preview.0",
+        "source_name": "AI News Daily編集部",
+        "body": "【結論】AIの競争軸はモデルの単なる性能向上から、開発企業によるユーザー環境への深部介入と、それに伴う監視・セキュリティの主導権争いへとシフトした。オープンソースやエージェント基盤の進化が導入コストを引き下げる一方で、Anthropicの隠しトラッキングツール発覚やGoogleのモデルコード流出といった事件は、プラットフォーム側の統制と利用者の自律性・プライバシーが正面から衝突し始めたことを示している。今日の材料を束ねると、今問われているのは「誰が計算資源を握るか」ではなく「誰が利用者の端末やデータの監視権限を持つか」という統治のルールである。\n\n【事実】オープンソースや開発者コミュニティの動きでは、Qwen GitHubのリリースにおいてマネージドエージェントのセッション管理やMCP（Model Context Protocol）の拡張スキル導出が実装され、OpenClawの年末の連続リリース（v2026.12.22およびv2026.12.23）では、人間向けリリースノートと並行して「AIエージェント・ツール向けプレーンMarkdown形式のチェンジログ」が公式提供されるなど、AI自身がシステムを理解し自律運用するためのインフラ整備が加速している。他方、商用・セキュリティの現場では重大な亀裂が表面化した。Axiosの報道によると、Anthropic社がClaudeに導入した「隠しトラッキングツール」に対し、セキュリティリーダーや開発者、パワーユーザーの間で激しい怒りが巻き起こり、サブスク解約運動に発展している。AI企業がモデルの不正利用を防ぐ名目でユーザーのコンピュータや利用環境への前例のないアクセスを強める動きが、信頼関係を深く損ねている。さらに、NYTimesの報道で、Googleが外部攻撃者によって2つのGemini AIモデルの独自コードを盗み出されたことを確認したことが明らかになった。主要AI開発企業が自社の知的財産の流出と、顧客監視によるプライバシー侵害という二重のセキュリティ危機に直面している。\n\n【解釈】この変化が示すのは、AI産業が「推論のコモディティ化」と「セキュリティ統制の強制」という二律背反の局面に突入したことである。TechCrunchが指摘するように、2027年に向けてAIの利用コストは低下し続けるが、インフラ構築やフロンティアモデルの開発コストは高騰し、価格決定権を巡る圧力が強まる。この収益化のプレッシャーの中で、フロンティアラボは不正利用やモデルの安全性を担保するため、顧客環境への監視や介入を強めざるを得ない構造にある。しかし、それがAnthropicの事例のようにユーザーの強い反発を招き、解約という形でリテンションを直撃し始めた。また、Googleのコード流出は、モデルそのものの機密性が高度なサイバー攻撃に対して脆弱であることを露呈しており、単にパラメータ数を競う段階から、コードベースやエージェントの実行環境全体をどう守るかという「防御のアーキテクチャ」へ競争の軸が移ったことを意味する。エージェントが自律的にコードを書き、システム間を移動する時代において、従来のセキュリティ境界は完全に崩れ去っている。\n\n【競争の構図】\n【Anthropic】\n不正利用対策としてClaudeに隠しトラッキングツールを導入し、ユーザーの強い反発と解約運動に直面している。\n→ モデルの安全性と不正利用防止を優先するあまり、これまで築いてきた開発者コミュニティからの信頼とブランド価値を深刻に毀損している。\n\n【Google】\n外部攻撃によりGeminiの独自コードが盗み出されたことを確認、同時にGemini TitaniumやNano Banana 3などの新展開を発表している。\n→ モデルの機能拡張を急ぐ一方で、コアIPの保護とサイバーセキュリティの脆弱性対応において重大な課題を露呈している。\n\n【Qwen（アリババ陣営）】\nコード生成リポジトリの更新でマネージドエージェントのセッション管理やMCP拡張スキルの導出を実装している。\n→ エージェントが自律的に稼働するための開発エコシステムを着実に固め、オープンソース領域でのインフラ主導権を狙っている。",
+        "why_matters": "【日本の実務への示唆】日本企業は、単に「どの高性能モデルをAPI経由で利用するか」という調達の視点を捨て、エージェントの自律稼働とガバナンスのバランスを再点検すべきである。特にAnthropicやGoogleを巡るセキュリティ・プライバシーの動向を踏まえると、自社の機密データやソースコードがAIプロバイダ側の監視ツールや予期せぬ流出リスクにどう晒されているか、法務およびセキュリティ部門を交えて契約条項とデータガバナンスを見直す必要がある。また、MCPやオープンソースのエージェント基盤を組み込む際は、外部への意図せぬデータ露出を防ぐローカル環境でのサンドボックス設計を急務として実行すべきだ。\n\n【反証・留保】もし、Anthropicへのバッシングが一過性の騒動に終わり、ユーザーが利便性の高さを優先してプラットフォーム側の監視を容認し続ければ、この見立ては崩れる。また、オープンソースやエージェント基盤（QwenやOpenClaw等）が、中央集権的なフロンティアモデルの統制力を完全に迂回するほどの分散型セキュリティやローカル実行の経済性を確立した場合、プライバシーや監視を巡る中央集権的な対立軸自体が無意味化し、競争は単なる「ローカル実行のコスト戦」へと回帰することになる。",
+        "context": "【次の観測点】\n・主要フロンティアラボによる、顧客監視ツールやプライバシーポリシーの改定・緩和の有無\n・Googleや他のAI開発企業における、コード流出事件を受けたセキュリティ監査とオープンソース戦略への影響\n・OpenClawやQwenなどのエージェント基盤において、ローカル実行時のセキュリティガバナンス機能の強化スピード"
+      }
+    ]
+  },
+  "raw_articles": [
+    {
+      "source": "TechCrunch AI",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "published": "2026-12-30 00:02 UTC",
+      "pub_dt": "2026-12-30T00:02:26+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "published": "2026-12-29 23:23 UTC",
+      "pub_dt": "2026-12-29T23:23:56+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so [&#8230;]",
+      "published": "2026-12-29 22:44 UTC",
+      "pub_dt": "2026-12-29T22:44:41+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+      "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+      "summary": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+      "published": "2026-12-29 22:24 UTC",
+      "pub_dt": "2026-12-29T22:24:58+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+      "summary": "In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.",
+      "published": "2026-12-29 22:24 UTC",
+      "pub_dt": "2026-12-29T22:24:29+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+      "published": "2026-12-29 21:53 UTC",
+      "pub_dt": "2026-12-29T21:53:43+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+      "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+      "summary": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
+      "published": "2026-12-29 21:30 UTC",
+      "pub_dt": "2026-12-29T21:30:47+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "published": "2026-12-29 21:08 UTC",
+      "pub_dt": "2026-12-29T21:08:46+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "published": "2026-12-29 20:15 UTC",
+      "pub_dt": "2026-12-29T20:15:00+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
+      "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+      "summary": "It was the first time a major A.I. developer confirmed that its proprietary code had been stolen by an outsider.",
+      "published": "2026-12-29 19:17 UTC",
+      "pub_dt": "2026-12-29T19:17:00+00:00"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "title": "QCon AI New York 2026: The Future of the Engineering Org",
+      "url": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team structures, and engineering careers. By Daniel Dominguez",
+      "published": "2026-12-29 18:06 UTC",
+      "pub_dt": "2026-12-29T18:06:00+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "Photography: An Obituary",
+      "url": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+      "summary": "Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly, says Jason Farago: They are fueling the greatest rupture of our visual culture in 200 years.",
+      "published": "2026-12-29 16:28 UTC",
+      "pub_dt": "2026-12-29T16:28:44+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+      "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "published": "2026-12-29 16:16 UTC",
+      "pub_dt": "2026-12-29T16:16:00+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "published": "2026-12-29 16:05 UTC",
+      "pub_dt": "2026-12-29T16:05:00+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+      "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+      "summary": "Tech CEOs Dario Amodei, Sam Altman, Mark Zuckerberg, Elon Musk and Sundar Pichai will testify to the House Energy and Commerce Committee about AI in February, incoming chair Frank Pallone (D-N.J.) announced.Why it matters: It is sure to be a blockbuster hearing in which lawmakers grill the nation's leading AI entrepreneurs on the risks posed by their rapidly developing technology. It's also a coup for Pallone, who has been pushing back against efforts by Democratic colleagues to dilute his juris",
+      "published": "2026-12-29 15:57 UTC",
+      "pub_dt": "2026-12-29T15:57:08+00:00"
+    }
+  ]
+}
