@@ -1,0 +1,234 @@
+{
+  "timestamp": "2027-01-01T10:46:33.449435+09:00",
+  "time_slot": "朝",
+  "summary": {
+    "headline": "自律型エージェントの検証基盤と標準化が本格始動",
+    "thesis": "AIエージェントの進化は単なる機能拡張の段階を抜け、実行履歴の標準化や実環境への接続を通じた「運用・統制フェーズ」へ移行しつつある。",
+    "opening": "【結論】AIエージェントの主戦場は、モデルの性能そのものから、実環境への接続や実行履歴の監査・標準化といった「運用・インフラのガバナンス」へシフトした。本稿では、OpenClawの継続的なアップデート、GoogleとHarborによるエージェント実行履歴の標準規格「ATIF v2.0」のリリース、そして各社のサンドボックスやエージェント制御の動きを束ね、今何が変わり始めているのかを読み解く。単なる機能の新しさではなく、誰がエージェントの実行環境と統制の主導権を握るかが問われている。",
+    "what_happened": "【事実】オープンソースのエージェント基盤であるOpenClawは、2026年12月下旬にかけて複数のバージョン（v2026.11.36、v2026.12.24、v2026.12.25）をリリースした。これらは、メッセージ到達時のターン保持、アップグレード失敗時のロールバック機能、プラグインやスキル導入時のインストールカード表示、さらにゲートウェイ再起動時やCLI返答後のサマリー処理における耐障害性の強化を含んでいる。また、GoogleとHarborプロジェクトは、AIエージェントの実行を記録するオープンフォーマット「ATIF v2.0」をリリースした。これは追記型のイベントストリーミング、正規化されたツール呼び出し、リンクされたサブエージェントの履歴追加を行うもので、Harborでは2027年4月1日からv2027.1へのデフォルト移行を予定している。さらに、TestMu AIが発表した「TestMu Embody」では、AIコーディング・テストエージェントに対して実際のiOS/Android端末、エミュレータ、シミュレータ、macOS/Linuxデスクトップといった実環境のサンドボックスを提供する動きが見られる。これらの動きは、エージェントが単にテキストを生成するだけでなく、実際の環境に接続し、その振る舞いを記録・制御するためのインフラが整備されつつあることを示している。",
+    "why_now": "【解釈】今回の変化は、AIエージェントの適用範囲が「チャット上での対話」から「実環境での自律実行とシステム統合」へ移る中で、最大のボトルネックがモデルの頭脳から「安全性・監査性・耐障害性」に変わったことを意味する。OpenClawのアップデートやATIF v2.0の登場は、エージェントが何をどう実行したかを追跡不可能であるという実務上の課題に対する直接的な回答である。企業がエージェントに実務や資産へのアクセスを許可する際、ブラックボックスな実行履歴のままでは導入リスクが高すぎるため、イベントの標準化やロールバック、サンドボックスによる隔離が不可欠になっている。このインフラ層が整うことで、エージェントの実用化のハードルが下がる一方、どの規格やプラットフォームがデファクトスタンダードを握るかの競争が始まっていると読める。ただし、これらの標準化やツール群が現場の複雑なシステムや多様なカスタム環境に対応しきれなければ、導入は一部の限定的なユースケースに留まる可能性もある。",
+    "counterpoint": "【反証・留保】この見立てを過大評価しないための条件として、エージェントの自律実行基盤や標準化の動きが、実際の企業システムで広く採用されるかどうかが挙げられる。もし開発現場や企業の情報システム部門が、セキュリティやコンプライアンスの観点から依然として完全な自律エージェントの導入を拒絶し続け、人間による綿密な承認フローをバイパスできない状態が続けば、インフラや標準規格の整備は表面的なものに終わる。また、オープンソースのツールや特定のエージェントサンドボックスが脆弱性を突かれ、大規模なセキュリティインシデントを引き起こした場合、ガバナンスや標準化の議論は一気に後退し、規制強化による足止めを食らう可能性もある。",
+    "japan_impact": "【日本の実務への示唆】日本企業が今週見直すべきは、社内業務の効率化を目的とした安易なAIツールの個別導入ではなく、「AIエージェントが実行する処理の監査性と、異常時のロールバック・隔離体制」の設計である。特に、外部APIやシステムへの書き込み権限を持つエージェントを実業務に組み込む場合、OpenClawのアップデートやATIF v2.0が示すような「エージェントの実行履歴をどう記録し、失敗時にどう復旧するか」というガバナンスの枠組みが不可欠になる。実務においては、単なるプロンプトの工夫やモデルの比較にリソースを割くのではなく、エージェントの振る舞いを監視・制御するサンドボックスやログ標準の導入準備を優先すべきである。",
+    "company_positions": [
+      {
+        "company": "Google / Harbor",
+        "status": "AIエージェントの実行履歴を記録するオープンフォーマット「ATIF v2.0」をリリースし、2027年4月からのデフォルト化を予定している。",
+        "implication": "エージェントの実行ログやツール呼び出しの標準化を主導することで、エコシステム全体におけるガバナンスとインフラの基盤を握るポジションを狙っている。"
+      },
+      {
+        "company": "OpenClaw",
+        "status": "ゲートウェイを中心とした安定版のリリースを重ね、メッセージの耐障害性、ロールバック機能、インストール時の確認カードなどを強化している。",
+        "implication": "開発者や実務者がエージェントを安全に運用するための信頼性を高め、現場での実用耐性を着実に向上させている。"
+      },
+      {
+        "company": "TestMu AI",
+        "status": "AIエージェントに実端末やデスクトップ環境へのアクセスを提供するホステッドサンドボックス「TestMu Embody」を導入した。",
+        "implication": "エージェントのテストおよび実行環境において、仮想空間から実デバイスへの接続という新たな検証レイヤーの主導権を握りつつある。"
+      }
+    ],
+    "next_signals": [
+      "主要なエンタープライズ向けプラットフォームやクラウドベンダーがATIF v2.0などのエージェントログ標準を正式に採用するかどうか",
+      "OpenClawなどの自律エージェント基盤におけるセキュリティ脆弱性やインシデント発生の有無",
+      "実環境サンドボックス（Embody等）を用いたテスト自動化が企業の実際の開発パイプラインにどれほど組み込まれるか"
+    ],
+    "sources": [
+      {
+        "title": "OpenClaw GitHub｜openclaw 2026.11.36",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.36"
+      },
+      {
+        "title": "OpenClaw GitHub｜openclaw 2026.12.24",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24"
+      },
+      {
+        "title": "OpenClaw GitHub｜openclaw 2026.12.25",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.25"
+      },
+      {
+        "title": "InfoQ AI/ML｜Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+        "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+      },
+      {
+        "title": "InfoQ AI/ML｜TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+        "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+      }
+    ],
+    "news_summary": "AIエージェントの進化は単なる機能拡張の段階を抜け、実行履歴の標準化や実環境への接続を通じた「運用・統制フェーズ」へ移行しつつある。\n\n【事実】オープンソースのエージェント基盤であるOpenClawは、2026年12月下旬にかけて複数のバージョン（v2026.11.36、v2026.12.24、v2026.12.25）をリリースした。これらは、メッセージ到達時のターン保持、アップグレード失敗時のロールバック機能、プラグインやスキル導入時のインストールカード表示、さらにゲートウェイ再起動時やCLI返答後のサマリー処理における耐障害性の強化を含んでいる。また、GoogleとHarborプロジェクトは、AIエージェントの実行を記録するオープンフォーマット「ATIF v2.0」をリリースした。これは追記型のイベントストリーミング、正規化されたツール呼び出し、リンクされたサブエージェントの履歴追加を行うもので、Harborでは2027年4月1日からv2027.1へのデフォルト移行を予定している。さらに、TestMu AIが発表した「TestMu Embody」では、AIコーディング・テストエージェントに対して実際のiOS/Android端末、エミュレータ、シミュレータ、macOS/Linuxデスクトップといった実環境のサンドボックスを提供する動きが見られる。これらの動きは、エージェントが単にテキストを生成するだけでなく、実際の環境に接続し、その振る舞いを記録・制御するためのインフラが整備されつつあることを示している。",
+    "opinion_summary": "【解釈】今回の変化は、AIエージェントの適用範囲が「チャット上での対話」から「実環境での自律実行とシステム統合」へ移る中で、最大のボトルネックがモデルの頭脳から「安全性・監査性・耐障害性」に変わったことを意味する。OpenClawのアップデートやATIF v2.0の登場は、エージェントが何をどう実行したかを追跡不可能であるという実務上の課題に対する直接的な回答である。企業がエージェントに実務や資産へのアクセスを許可する際、ブラックボックスな実行履歴のままでは導入リスクが高すぎるため、イベントの標準化やロールバック、サンドボックスによる隔離が不可欠になっている。このインフラ層が整うことで、エージェントの実用化のハードルが下がる一方、どの規格やプラットフォームがデファクトスタンダードを握るかの競争が始まっていると読める。ただし、これらの標準化やツール群が現場の複雑なシステムや多様なカスタム環境に対応しきれなければ、導入は一部の限定的なユースケースに留まる可能性もある。",
+    "sentiment": {
+      "positive": "",
+      "negative": "【反証・留保】この見立てを過大評価しないための条件として、エージェントの自律実行基盤や標準化の動きが、実際の企業システムで広く採用されるかどうかが挙げられる。もし開発現場や企業の情報システム部門が、セキュリティやコンプライアンスの観点から依然として完全な自律エージェントの導入を拒絶し続け、人間による綿密な承認フローをバイパスできない状態が続けば、インフラや標準規格の整備は表面的なものに終わる。また、オープンソースのツールや特定のエージェントサンドボックスが脆弱性を突かれ、大規模なセキュリティインシデントを引き起こした場合、ガバナンスや標準化の議論は一気に後退し、規制強化による足止めを食らう可能性もある。",
+      "neutral": "事実と分析を分けて掲載しています。"
+    },
+    "top_articles": [
+      {
+        "rank": 1,
+        "title": "OpenClaw GitHub｜openclaw 2026.11.36",
+        "source": "OpenClaw GitHub",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.36",
+        "point": "This is a gateway-only extended-stable release, which is our current equivalent to LTS. This release is OpenClaw from th"
+      },
+      {
+        "rank": 2,
+        "title": "OpenClaw GitHub｜openclaw 2026.12.24",
+        "source": "OpenClaw GitHub",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24",
+        "point": "2026.12.24\nHighlights\n\nIf an upgrade fails, rolling back keeps your chats and restores HEARTBEAT.md. (#230670) (#214099)"
+      },
+      {
+        "rank": 3,
+        "title": "OpenClaw GitHub｜openclaw 2026.12.25",
+        "source": "OpenClaw GitHub",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.25",
+        "point": "2026.12.25\nHighlights\n\nCompleted answers survive a Gateway restart during delivery or a failed summary after a CLI reply"
+      },
+      {
+        "rank": 4,
+        "title": "InfoQ AI/ML｜Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+        "source": "InfoQ AI/ML",
+        "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "point": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-o"
+      },
+      {
+        "rank": 5,
+        "title": "InfoQ AI/ML｜TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+        "source": "InfoQ AI/ML",
+        "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "point": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iO"
+      }
+    ],
+    "joho_picks": [
+      {
+        "headline": "自律型エージェントの検証基盤と標準化が本格始動",
+        "source_title": "中心テーマ型編集記事",
+        "source_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.36",
+        "source_name": "AI News Daily編集部",
+        "body": "【結論】AIエージェントの主戦場は、モデルの性能そのものから、実環境への接続や実行履歴の監査・標準化といった「運用・インフラのガバナンス」へシフトした。本稿では、OpenClawの継続的なアップデート、GoogleとHarborによるエージェント実行履歴の標準規格「ATIF v2.0」のリリース、そして各社のサンドボックスやエージェント制御の動きを束ね、今何が変わり始めているのかを読み解く。単なる機能の新しさではなく、誰がエージェントの実行環境と統制の主導権を握るかが問われている。\n\n【事実】オープンソースのエージェント基盤であるOpenClawは、2026年12月下旬にかけて複数のバージョン（v2026.11.36、v2026.12.24、v2026.12.25）をリリースした。これらは、メッセージ到達時のターン保持、アップグレード失敗時のロールバック機能、プラグインやスキル導入時のインストールカード表示、さらにゲートウェイ再起動時やCLI返答後のサマリー処理における耐障害性の強化を含んでいる。また、GoogleとHarborプロジェクトは、AIエージェントの実行を記録するオープンフォーマット「ATIF v2.0」をリリースした。これは追記型のイベントストリーミング、正規化されたツール呼び出し、リンクされたサブエージェントの履歴追加を行うもので、Harborでは2027年4月1日からv2027.1へのデフォルト移行を予定している。さらに、TestMu AIが発表した「TestMu Embody」では、AIコーディング・テストエージェントに対して実際のiOS/Android端末、エミュレータ、シミュレータ、macOS/Linuxデスクトップといった実環境のサンドボックスを提供する動きが見られる。これらの動きは、エージェントが単にテキストを生成するだけでなく、実際の環境に接続し、その振る舞いを記録・制御するためのインフラが整備されつつあることを示している。\n\n【解釈】今回の変化は、AIエージェントの適用範囲が「チャット上での対話」から「実環境での自律実行とシステム統合」へ移る中で、最大のボトルネックがモデルの頭脳から「安全性・監査性・耐障害性」に変わったことを意味する。OpenClawのアップデートやATIF v2.0の登場は、エージェントが何をどう実行したかを追跡不可能であるという実務上の課題に対する直接的な回答である。企業がエージェントに実務や資産へのアクセスを許可する際、ブラックボックスな実行履歴のままでは導入リスクが高すぎるため、イベントの標準化やロールバック、サンドボックスによる隔離が不可欠になっている。このインフラ層が整うことで、エージェントの実用化のハードルが下がる一方、どの規格やプラットフォームがデファクトスタンダードを握るかの競争が始まっていると読める。ただし、これらの標準化やツール群が現場の複雑なシステムや多様なカスタム環境に対応しきれなければ、導入は一部の限定的なユースケースに留まる可能性もある。\n\n【競争の構図】\n【Google / Harbor】\nAIエージェントの実行履歴を記録するオープンフォーマット「ATIF v2.0」をリリースし、2027年4月からのデフォルト化を予定している。\n→ エージェントの実行ログやツール呼び出しの標準化を主導することで、エコシステム全体におけるガバナンスとインフラの基盤を握るポジションを狙っている。\n\n【OpenClaw】\nゲートウェイを中心とした安定版のリリースを重ね、メッセージの耐障害性、ロールバック機能、インストール時の確認カードなどを強化している。\n→ 開発者や実務者がエージェントを安全に運用するための信頼性を高め、現場での実用耐性を着実に向上させている。\n\n【TestMu AI】\nAIエージェントに実端末やデスクトップ環境へのアクセスを提供するホステッドサンドボックス「TestMu Embody」を導入した。\n→ エージェントのテストおよび実行環境において、仮想空間から実デバイスへの接続という新たな検証レイヤーの主導権を握りつつある。",
+        "why_matters": "【日本の実務への示唆】日本企業が今週見直すべきは、社内業務の効率化を目的とした安易なAIツールの個別導入ではなく、「AIエージェントが実行する処理の監査性と、異常時のロールバック・隔離体制」の設計である。特に、外部APIやシステムへの書き込み権限を持つエージェントを実業務に組み込む場合、OpenClawのアップデートやATIF v2.0が示すような「エージェントの実行履歴をどう記録し、失敗時にどう復旧するか」というガバナンスの枠組みが不可欠になる。実務においては、単なるプロンプトの工夫やモデルの比較にリソースを割くのではなく、エージェントの振る舞いを監視・制御するサンドボックスやログ標準の導入準備を優先すべきである。\n\n【反証・留保】この見立てを過大評価しないための条件として、エージェントの自律実行基盤や標準化の動きが、実際の企業システムで広く採用されるかどうかが挙げられる。もし開発現場や企業の情報システム部門が、セキュリティやコンプライアンスの観点から依然として完全な自律エージェントの導入を拒絶し続け、人間による綿密な承認フローをバイパスできない状態が続けば、インフラや標準規格の整備は表面的なものに終わる。また、オープンソースのツールや特定のエージェントサンドボックスが脆弱性を突かれ、大規模なセキュリティインシデントを引き起こした場合、ガバナンスや標準化の議論は一気に後退し、規制強化による足止めを食らう可能性もある。",
+        "context": "【次の観測点】\n・主要なエンタープライズ向けプラットフォームやクラウドベンダーがATIF v2.0などのエージェントログ標準を正式に採用するかどうか\n・OpenClawなどの自律エージェント基盤におけるセキュリティ脆弱性やインシデント発生の有無\n・実環境サンドボックス（Embody等）を用いたテスト自動化が企業の実際の開発パイプラインにどれほど組み込まれるか"
+      }
+    ]
+  },
+  "raw_articles": [
+    {
+      "source": "NYTimes Technology",
+      "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+      "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+      "summary": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
+      "published": "2027-01-01 01:39 UTC",
+      "pub_dt": "2027-01-01T01:39:05+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.11.36",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.36",
+      "summary": "This is a gateway-only extended-stable release, which is our current equivalent to LTS. This release is OpenClaw from the end of November 2026, plus critical security updates, reliability and performance fixes, and features like new model support. The latest version of OpenClaw at the time of this release is 2026.12.25\n2026.11.36\nHighlights\n\nWhen several messages arrive as a chat starts or a reply finishes, OpenClaw keeps each turn instead of dropping a message or timing out. Related #231117. (#",
+      "published": "2026-12-31 22:33 UTC",
+      "pub_dt": "2026-12-31T22:33:07+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.25",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.25",
+      "summary": "2026.12.25\nHighlights\n\nCompleted answers survive a Gateway restart during delivery or a failed summary after a CLI reply. (#235422) (#235367) (Related #235316) Thanks @daniel-lxs, @stealthybear, and @obviyus.\nCodex waits for a summary already in progress and no longer resends messages it saved before an interruption. (#235945) (#235463) Thanks @obviyus.\nA sandbox change no longer overwrites a newer host save, and a patch that tries to delete a directory leaves earlier files intact. (#230812) (#2",
+      "published": "2026-12-31 21:50 UTC",
+      "pub_dt": "2026-12-31T21:50:28+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "Virginia is the 5th state this month to declare a cyber emergency",
+      "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia",
+      "summary": "Virginia Gov. Abigail Spanberger declared a cyber emergency after a series of attacks on state agencies, making it the fifth state this month to invoke emergency powers as AI supercharges hacking around the world.Why it matters: State and federal agencies have found themselves on the front lines of a December surge in cyberattacks that experts warn could foreshadow an even more disruptive 2027.Spanberger's order cites a more than 30-fold jump in global incident-response calls since Dec. 1, an in",
+      "published": "2026-12-31 20:41 UTC",
+      "pub_dt": "2026-12-31T20:41:50+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "published": "2026-12-31 19:27 UTC",
+      "pub_dt": "2026-12-31T19:27:58+00:00"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "published": "2026-12-31 18:30 UTC",
+      "pub_dt": "2026-12-31T18:30:00+00:00"
+    },
+    {
+      "source": "ZDNet AI",
+      "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+      "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+      "summary": "The RAISE Act is similar to California’s SB 53 law, though it shortens incident report times and raises the fine ceiling considerably. It also comes with an AI testing center.",
+      "published": "2026-12-31 18:05 UTC",
+      "pub_dt": "2026-12-31T18:05:08+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "What to know before giving personal AI agents access to your data or money",
+      "url": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
+      "summary": "Personal AI agents are making consumers' and workers' lives easier — even as AI experts raise red flags over privacy, errors and accountability.",
+      "published": "2026-12-31 17:00 UTC",
+      "pub_dt": "2026-12-31T17:00:01+00:00"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+      "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool calls, and linked subagent histories. OpenTelemetry mapping is unfinished, and only three agents convert natively. Harbor plans to default to v2.0 from April 1, 2027. By Hien Luu",
+      "published": "2026-12-31 15:00 UTC",
+      "pub_dt": "2026-12-31T15:00:00+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "Photography: An Obituary",
+      "url": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+      "summary": "Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly, says Jason Farago: They are fueling the greatest rupture of our visual culture in 200 years.",
+      "published": "2026-12-31 14:00 UTC",
+      "pub_dt": "2026-12-31T14:00:23+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more [&#8230;]",
+      "published": "2026-12-31 12:00 UTC",
+      "pub_dt": "2026-12-31T12:00:00+00:00"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+      "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops. By Craig Risi",
+      "published": "2026-12-31 12:00 UTC",
+      "pub_dt": "2026-12-31T12:00:00+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "release-publish/1312ec2e35bf-1798717955",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/release-publish%2F1312ec2e35bf-1798717955",
+      "summary": "fix(release): verify the shipped Chrome DevTools MCP patch for 2026.1…",
+      "published": "2026-12-31 11:25 UTC",
+      "pub_dt": "2026-12-31T11:25:08+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.24",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24",
+      "summary": "2026.12.24\nHighlights\n\nIf an upgrade fails, rolling back keeps your chats and restores HEARTBEAT.md. (#230670) (#214099) (Related #230341) Thanks @RomneyDa, @daniel-lxs, @BObereder, and @obviyus.\nKnowledge page owners can compare saved versions and restore an earlier title and text without losing the version they replace. (#231471) Thanks @daniel-lxs.\nWhen you ask for a plugin or skill, the agent shows an install card so you can review the installation before it starts. (#231503) Thanks @Patrick",
+      "published": "2026-12-31 11:19 UTC",
+      "pub_dt": "2026-12-31T11:19:07+00:00"
+    },
+    {
+      "source": "Wired",
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+      "published": "2026-12-31 10:30 UTC",
+      "pub_dt": "2026-12-31T10:30:00+00:00"
+    }
+  ]
+}

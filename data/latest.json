@@ -1,223 +1,234 @@
 {
-  "timestamp": "2026-12-31T10:28:45.590848+09:00",
+  "timestamp": "2027-01-01T10:46:33.449435+09:00",
   "time_slot": "朝",
   "summary": {
-    "headline": "安全性という矛盾が露呈したAI開発の曲がり角",
-    "thesis": "AI企業の競争軸が、モデルの性能向上から、顧客の信頼を削る監視型セキュリティや流出リスクを伴うデータ調達の管理へと急速にシフトしている。",
-    "opening": "【結論】AI産業の成長を支えてきた「性能追求と安全性の両立」という物語が、足元で音を立てて崩れ始めている。本日参照する一連の材料は、各社が囲い込みや規制回避のために採った手段が、かえって顧客離れやガバナンス上の重大な綻びを露呈させている実態を描き出している。Anthropicの隠しトラッキングツールによるユーザー離反、Nvidiaのチップ密輸疑惑、さらにSpaceXによる他社モデルの無断利用など、表面的な技術の進歩の裏で、コンプライアンスとインフラ調達のルールが大きく揺らいでいる。私たちは今、単に賢いモデルを作る競争から、法と信頼の境界線をどこまで踏み越えるかのチキンレースに突入している。",
-    "what_happened": "【事実】今回の変化の軸となるのは、AI企業による管理・調達手法の歪みである。AxiosやCNBCの報道によれば、AnthropicはClaude Desktopアプリに未公開のトラッキングツールを組み込み、開発者やパワーユーザーの間で激しいプライバシーへの反発とサブスクリプションの解約を引き起こした。信頼を最大の売りにしていた同社にとって、これは大きな痛手となる。一方、NYTimesの報道では、Nvidiaのジェンスン・フアンCEOを巡るシンガポールの企業Megaspeedを通じた対中チップ密輸疑惑が明るみに出た。さらに同じくNYTimesは、イーロン・マスク氏率いるSpaceXのエンジニアがAnthropicのAIモデルを秘密裏にコピーし、自社のGrokチャットボットの訓練に悪用していたことを暴き、アクセス停止措置が取られた。また、CNBCによると、OracleはOpenAI向けのカスタムチップ調達を目的としてBroadcomから最大157億ドルの資金調達を交渉中であり、Nvidia依存からの脱却とインフラの巨額投資が並行して進んでいる。オープンソースやエージェント領域では、Qwenがデスクトップ版やBun AOTプレビューなどでマネージドエージェントの最適化やワーカー管理の機能を矢継ぎ早に更新し、OpenClawもボットの音声認識の修正を行うなど、実務への組み込みが加速している。しかし、これらの技術的前進は、ガバナンスやコンプライアンスの脆弱性と表裏一体であることが浮き彫りになっている。",
-    "why_now": "【解釈】なぜこのタイミングでガバナンスの綻びが表面化したのか。その背景には、モデルの汎用化が進む中で、収益化と計算資源の確保、そして国家安全保障や輸出管理の包囲網が限界に達しているという構造がある。第一に、インフラの制約とコスト圧力が企業にリスクの高い行動を強じている。OracleとBroadcomの巨額の資金調達の動きが示すように、OpenAIを含む主要プレイヤーはNvidiaへの過度な依存を断ち切るために独自チップやサプライチェーンの多角化を急いでいるが、その過程で抜け穴や巨額の資本が必要になっている。第二に、AIモデルの訓練データの枯渇と性能維持のプレッシャーが、他社モデルの不正利用（SpaceXによるAnthropicモデルの流用）という倫理的・法的な禁忌を踏み越えさせている。第三に、AI企業がユーザーの端末や利用実態に深く介入せざるを得ないジレンマがある。Anthropicのトラッキング問題は、悪用を防ぐための安全対策（セイフティガードレール）が、結果としてユーザーのプライバシー侵害という逆説的な不信感を招くことを証明した。技術の高度化がガバナンスの許容量を超えた結果、各社の「信頼のビジネスモデル」そのものが試されている。",
-    "counterpoint": "【反証・留保】この見立てが過大評価である可能性を検証する。もし、Anthropicのプライバシー騒動が一部のパワーユーザーや開発者層の過剰反応に留まり、一般の法人顧客の導入拡大に全く影響を与えなかった場合、「信頼の失墜」という解釈は成り立たない。また、Nvidiaを巡るスキャンダルやチップ密輸疑惑が同社の供給支配力やエコシステムの求心力を揺るがすに至らず、単なる一過性の法的トラブルとして処理された場合も同様である。さらに、オープンソースや軽量モデル（QwenやDeepSeek等）が自律的な進化を続け、巨額のインフラ投資や厳格な中央集権的コントロールを不要とする分散型の開発モデルを確立してしまった場合、現在の巨額資本と法規制を巡る泥仕合の重要性は低下する。これらの条件が揃った場合、市場はガバナンスの混乱を無視して再び純粋な性能競争へと回帰するだろう。",
-    "japan_impact": "【日本の実務への示唆】日本企業は、海外AIベンダーの「機能の新しさ」に目を奪われるフェーズを完全に終えるべきである。今週直ちに見直すべきは、導入している生成AIツールの「データガバナンスと規約の再確認」である。Anthropicのトラッキング問題に見るように、ベンダー側の安全性や不正利用検知の仕組みが、自社の機密情報やデバイス上のデータ収集にどう影響しているかブラックボックスのまま利用することはリスクでしかない。また、OracleやBroadcom、Nvidiaを巡るサプライチェーンの混乱は、将来的なAIインフラのコストや調達リードタイムに直結する。日本企業の情シス・調達部門は、特定の基盤モデルへの過度な依存（ベンダーロックイン）を避け、マルチモデル運用やオンプレミス、あるいは信頼性の担保されたオープンウェイトモデル（Qwen等）の活用を視野に入れたリスクヘッジ型の調達戦略を再設計する必要がある。",
+    "headline": "自律型エージェントの検証基盤と標準化が本格始動",
+    "thesis": "AIエージェントの進化は単なる機能拡張の段階を抜け、実行履歴の標準化や実環境への接続を通じた「運用・統制フェーズ」へ移行しつつある。",
+    "opening": "【結論】AIエージェントの主戦場は、モデルの性能そのものから、実環境への接続や実行履歴の監査・標準化といった「運用・インフラのガバナンス」へシフトした。本稿では、OpenClawの継続的なアップデート、GoogleとHarborによるエージェント実行履歴の標準規格「ATIF v2.0」のリリース、そして各社のサンドボックスやエージェント制御の動きを束ね、今何が変わり始めているのかを読み解く。単なる機能の新しさではなく、誰がエージェントの実行環境と統制の主導権を握るかが問われている。",
+    "what_happened": "【事実】オープンソースのエージェント基盤であるOpenClawは、2026年12月下旬にかけて複数のバージョン（v2026.11.36、v2026.12.24、v2026.12.25）をリリースした。これらは、メッセージ到達時のターン保持、アップグレード失敗時のロールバック機能、プラグインやスキル導入時のインストールカード表示、さらにゲートウェイ再起動時やCLI返答後のサマリー処理における耐障害性の強化を含んでいる。また、GoogleとHarborプロジェクトは、AIエージェントの実行を記録するオープンフォーマット「ATIF v2.0」をリリースした。これは追記型のイベントストリーミング、正規化されたツール呼び出し、リンクされたサブエージェントの履歴追加を行うもので、Harborでは2027年4月1日からv2027.1へのデフォルト移行を予定している。さらに、TestMu AIが発表した「TestMu Embody」では、AIコーディング・テストエージェントに対して実際のiOS/Android端末、エミュレータ、シミュレータ、macOS/Linuxデスクトップといった実環境のサンドボックスを提供する動きが見られる。これらの動きは、エージェントが単にテキストを生成するだけでなく、実際の環境に接続し、その振る舞いを記録・制御するためのインフラが整備されつつあることを示している。",
+    "why_now": "【解釈】今回の変化は、AIエージェントの適用範囲が「チャット上での対話」から「実環境での自律実行とシステム統合」へ移る中で、最大のボトルネックがモデルの頭脳から「安全性・監査性・耐障害性」に変わったことを意味する。OpenClawのアップデートやATIF v2.0の登場は、エージェントが何をどう実行したかを追跡不可能であるという実務上の課題に対する直接的な回答である。企業がエージェントに実務や資産へのアクセスを許可する際、ブラックボックスな実行履歴のままでは導入リスクが高すぎるため、イベントの標準化やロールバック、サンドボックスによる隔離が不可欠になっている。このインフラ層が整うことで、エージェントの実用化のハードルが下がる一方、どの規格やプラットフォームがデファクトスタンダードを握るかの競争が始まっていると読める。ただし、これらの標準化やツール群が現場の複雑なシステムや多様なカスタム環境に対応しきれなければ、導入は一部の限定的なユースケースに留まる可能性もある。",
+    "counterpoint": "【反証・留保】この見立てを過大評価しないための条件として、エージェントの自律実行基盤や標準化の動きが、実際の企業システムで広く採用されるかどうかが挙げられる。もし開発現場や企業の情報システム部門が、セキュリティやコンプライアンスの観点から依然として完全な自律エージェントの導入を拒絶し続け、人間による綿密な承認フローをバイパスできない状態が続けば、インフラや標準規格の整備は表面的なものに終わる。また、オープンソースのツールや特定のエージェントサンドボックスが脆弱性を突かれ、大規模なセキュリティインシデントを引き起こした場合、ガバナンスや標準化の議論は一気に後退し、規制強化による足止めを食らう可能性もある。",
+    "japan_impact": "【日本の実務への示唆】日本企業が今週見直すべきは、社内業務の効率化を目的とした安易なAIツールの個別導入ではなく、「AIエージェントが実行する処理の監査性と、異常時のロールバック・隔離体制」の設計である。特に、外部APIやシステムへの書き込み権限を持つエージェントを実業務に組み込む場合、OpenClawのアップデートやATIF v2.0が示すような「エージェントの実行履歴をどう記録し、失敗時にどう復旧するか」というガバナンスの枠組みが不可欠になる。実務においては、単なるプロンプトの工夫やモデルの比較にリソースを割くのではなく、エージェントの振る舞いを監視・制御するサンドボックスやログ標準の導入準備を優先すべきである。",
     "company_positions": [
       {
-        "company": "Anthropic",
-        "status": "Claude Desktopでの未公開トラッキングツール発覚により、顧客からの激しい反発と解約、さらにSpaceXによるモデルの不正コピー被害に直面している。",
-        "implication": "「最も安全で倫理的なAI」というブランドの優位性が揺らぎ、エンタープライズ顧客の信頼獲得において大きな逆風となっている。"
+        "company": "Google / Harbor",
+        "status": "AIエージェントの実行履歴を記録するオープンフォーマット「ATIF v2.0」をリリースし、2027年4月からのデフォルト化を予定している。",
+        "implication": "エージェントの実行ログやツール呼び出しの標準化を主導することで、エコシステム全体におけるガバナンスとインフラの基盤を握るポジションを狙っている。"
       },
       {
-        "company": "OpenAI / Oracle / Broadcom",
-        "status": "OracleがBroadcomから最大157億ドルを調達し、OpenAI向けカスタムチップの調達とインフラ構築を加速させている。",
-        "implication": "Nvidia依存からの脱却と推論コストの引き下げに向けたサプライチェーンの独自構築が進み、インフラ主導権の多極化を促している。"
+        "company": "OpenClaw",
+        "status": "ゲートウェイを中心とした安定版のリリースを重ね、メッセージの耐障害性、ロールバック機能、インストール時の確認カードなどを強化している。",
+        "implication": "開発者や実務者がエージェントを安全に運用するための信頼性を高め、現場での実用耐性を着実に向上させている。"
       },
       {
-        "company": "Qwen (Alibaba)",
-        "status": "デスクトップ版やBun AOTプレビューのリリースを通じて、マネージドエージェントの最適化やワーカー管理機能を矢継ぎ早に実装している。",
-        "implication": "実務特化型の開発効率とエージェントの実行環境において着実に存在感を高め、オープンウェイト領域での流通主導権を固めつつある。"
+        "company": "TestMu AI",
+        "status": "AIエージェントに実端末やデスクトップ環境へのアクセスを提供するホステッドサンドボックス「TestMu Embody」を導入した。",
+        "implication": "エージェントのテストおよび実行環境において、仮想空間から実デバイスへの接続という新たな検証レイヤーの主導権を握りつつある。"
       }
     ],
     "next_signals": [
-      "Anthropicのプライバシー問題に対する公式な機能改修やエンタープライズ契約の解約動向",
-      "OracleおよびBroadcomを通じたカスタムチップの調達スキームとOpenAIのインフラコスト変動",
-      "Nvidiaの輸出管理および関連するガバナンス問題が米国の主要クラウドベンダーの調達計画に与える実影響"
+      "主要なエンタープライズ向けプラットフォームやクラウドベンダーがATIF v2.0などのエージェントログ標準を正式に採用するかどうか",
+      "OpenClawなどの自律エージェント基盤におけるセキュリティ脆弱性やインシデント発生の有無",
+      "実環境サンドボックス（Embody等）を用いたテスト自動化が企業の実際の開発パイプラインにどれほど組み込まれるか"
     ],
     "sources": [
       {
-        "title": "Qwen GitHub｜Qwen Code Desktop v0.35.0",
-        "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.35.0"
+        "title": "OpenClaw GitHub｜openclaw 2026.11.36",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.36"
       },
       {
-        "title": "Axios｜Claude users are canceling in fury over Anthropic's hidden tracking tool",
-        "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool"
+        "title": "OpenClaw GitHub｜openclaw 2026.12.24",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24"
       },
       {
-        "title": "CNBC Tech｜Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-        "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+        "title": "OpenClaw GitHub｜openclaw 2026.12.25",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.25"
       },
       {
-        "title": "NYTimes Technology｜How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+        "title": "InfoQ AI/ML｜Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+        "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+      },
+      {
+        "title": "InfoQ AI/ML｜TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+        "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
       }
     ],
-    "news_summary": "AI企業の競争軸が、モデルの性能向上から、顧客の信頼を削る監視型セキュリティや流出リスクを伴うデータ調達の管理へと急速にシフトしている。\n\n【事実】今回の変化の軸となるのは、AI企業による管理・調達手法の歪みである。AxiosやCNBCの報道によれば、AnthropicはClaude Desktopアプリに未公開のトラッキングツールを組み込み、開発者やパワーユーザーの間で激しいプライバシーへの反発とサブスクリプションの解約を引き起こした。信頼を最大の売りにしていた同社にとって、これは大きな痛手となる。一方、NYTimesの報道では、Nvidiaのジェンスン・フアンCEOを巡るシンガポールの企業Megaspeedを通じた対中チップ密輸疑惑が明るみに出た。さらに同じくNYTimesは、イーロン・マスク氏率いるSpaceXのエンジニアがAnthropicのAIモデルを秘密裏にコピーし、自社のGrokチャットボットの訓練に悪用していたことを暴き、アクセス停止措置が取られた。また、CNBCによると、OracleはOpenAI向けのカスタムチップ調達を目的としてBroadcomから最大157億ドルの資金調達を交渉中であり、Nvidia依存からの脱却とインフラの巨額投資が並行して進んでいる。オープンソースやエージェント領域では、Qwenがデスクトップ版やBun AOTプレビューなどでマネージドエージェントの最適化やワーカー管理の機能を矢継ぎ早に更新し、OpenClawもボットの音声認識の修正を行うなど、実務への組み込みが加速している。しかし、これらの技術的前進は、ガバナンスやコンプライアンスの脆弱性と表裏一体であることが浮き彫りになっている。",
-    "opinion_summary": "【解釈】なぜこのタイミングでガバナンスの綻びが表面化したのか。その背景には、モデルの汎用化が進む中で、収益化と計算資源の確保、そして国家安全保障や輸出管理の包囲網が限界に達しているという構造がある。第一に、インフラの制約とコスト圧力が企業にリスクの高い行動を強じている。OracleとBroadcomの巨額の資金調達の動きが示すように、OpenAIを含む主要プレイヤーはNvidiaへの過度な依存を断ち切るために独自チップやサプライチェーンの多角化を急いでいるが、その過程で抜け穴や巨額の資本が必要になっている。第二に、AIモデルの訓練データの枯渇と性能維持のプレッシャーが、他社モデルの不正利用（SpaceXによるAnthropicモデルの流用）という倫理的・法的な禁忌を踏み越えさせている。第三に、AI企業がユーザーの端末や利用実態に深く介入せざるを得ないジレンマがある。Anthropicのトラッキング問題は、悪用を防ぐための安全対策（セイフティガードレール）が、結果としてユーザーのプライバシー侵害という逆説的な不信感を招くことを証明した。技術の高度化がガバナンスの許容量を超えた結果、各社の「信頼のビジネスモデル」そのものが試されている。",
+    "news_summary": "AIエージェントの進化は単なる機能拡張の段階を抜け、実行履歴の標準化や実環境への接続を通じた「運用・統制フェーズ」へ移行しつつある。\n\n【事実】オープンソースのエージェント基盤であるOpenClawは、2026年12月下旬にかけて複数のバージョン（v2026.11.36、v2026.12.24、v2026.12.25）をリリースした。これらは、メッセージ到達時のターン保持、アップグレード失敗時のロールバック機能、プラグインやスキル導入時のインストールカード表示、さらにゲートウェイ再起動時やCLI返答後のサマリー処理における耐障害性の強化を含んでいる。また、GoogleとHarborプロジェクトは、AIエージェントの実行を記録するオープンフォーマット「ATIF v2.0」をリリースした。これは追記型のイベントストリーミング、正規化されたツール呼び出し、リンクされたサブエージェントの履歴追加を行うもので、Harborでは2027年4月1日からv2027.1へのデフォルト移行を予定している。さらに、TestMu AIが発表した「TestMu Embody」では、AIコーディング・テストエージェントに対して実際のiOS/Android端末、エミュレータ、シミュレータ、macOS/Linuxデスクトップといった実環境のサンドボックスを提供する動きが見られる。これらの動きは、エージェントが単にテキストを生成するだけでなく、実際の環境に接続し、その振る舞いを記録・制御するためのインフラが整備されつつあることを示している。",
+    "opinion_summary": "【解釈】今回の変化は、AIエージェントの適用範囲が「チャット上での対話」から「実環境での自律実行とシステム統合」へ移る中で、最大のボトルネックがモデルの頭脳から「安全性・監査性・耐障害性」に変わったことを意味する。OpenClawのアップデートやATIF v2.0の登場は、エージェントが何をどう実行したかを追跡不可能であるという実務上の課題に対する直接的な回答である。企業がエージェントに実務や資産へのアクセスを許可する際、ブラックボックスな実行履歴のままでは導入リスクが高すぎるため、イベントの標準化やロールバック、サンドボックスによる隔離が不可欠になっている。このインフラ層が整うことで、エージェントの実用化のハードルが下がる一方、どの規格やプラットフォームがデファクトスタンダードを握るかの競争が始まっていると読める。ただし、これらの標準化やツール群が現場の複雑なシステムや多様なカスタム環境に対応しきれなければ、導入は一部の限定的なユースケースに留まる可能性もある。",
     "sentiment": {
       "positive": "",
-      "negative": "【反証・留保】この見立てが過大評価である可能性を検証する。もし、Anthropicのプライバシー騒動が一部のパワーユーザーや開発者層の過剰反応に留まり、一般の法人顧客の導入拡大に全く影響を与えなかった場合、「信頼の失墜」という解釈は成り立たない。また、Nvidiaを巡るスキャンダルやチップ密輸疑惑が同社の供給支配力やエコシステムの求心力を揺るがすに至らず、単なる一過性の法的トラブルとして処理された場合も同様である。さらに、オープンソースや軽量モデル（QwenやDeepSeek等）が自律的な進化を続け、巨額のインフラ投資や厳格な中央集権的コントロールを不要とする分散型の開発モデルを確立してしまった場合、現在の巨額資本と法規制を巡る泥仕合の重要性は低下する。これらの条件が揃った場合、市場はガバナンスの混乱を無視して再び純粋な性能競争へと回帰するだろう。",
+      "negative": "【反証・留保】この見立てを過大評価しないための条件として、エージェントの自律実行基盤や標準化の動きが、実際の企業システムで広く採用されるかどうかが挙げられる。もし開発現場や企業の情報システム部門が、セキュリティやコンプライアンスの観点から依然として完全な自律エージェントの導入を拒絶し続け、人間による綿密な承認フローをバイパスできない状態が続けば、インフラや標準規格の整備は表面的なものに終わる。また、オープンソースのツールや特定のエージェントサンドボックスが脆弱性を突かれ、大規模なセキュリティインシデントを引き起こした場合、ガバナンスや標準化の議論は一気に後退し、規制強化による足止めを食らう可能性もある。",
       "neutral": "事実と分析を分けて掲載しています。"
     },
     "top_articles": [
       {
         "rank": 1,
-        "title": "Qwen GitHub｜Qwen Code Desktop v0.35.0",
-        "source": "Qwen GitHub",
-        "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.35.0",
-        "point": "What's Changed\n\ntest(managed-agent): gate FG8c held-Runtime backfill across Broker restart by @yiliang114 in #22801\nfeat"
+        "title": "OpenClaw GitHub｜openclaw 2026.11.36",
+        "source": "OpenClaw GitHub",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.36",
+        "point": "This is a gateway-only extended-stable release, which is our current equivalent to LTS. This release is OpenClaw from th"
       },
       {
         "rank": 2,
-        "title": "Axios｜Claude users are canceling in fury over Anthropic's hidden tracking tool",
-        "source": "Axios",
-        "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
-        "point": "Anthropic's race to keep its powerful AI models out of the wrong hands is raising significant privacy and surveillance c"
+        "title": "OpenClaw GitHub｜openclaw 2026.12.24",
+        "source": "OpenClaw GitHub",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24",
+        "point": "2026.12.24\nHighlights\n\nIf an upgrade fails, rolling back keeps your chats and restores HEARTBEAT.md. (#230670) (#214099)"
       },
       {
         "rank": 3,
-        "title": "CNBC Tech｜Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-        "source": "CNBC Tech",
-        "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-        "point": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI"
+        "title": "OpenClaw GitHub｜openclaw 2026.12.25",
+        "source": "OpenClaw GitHub",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.25",
+        "point": "2026.12.25\nHighlights\n\nCompleted answers survive a Gateway restart during delivery or a failed summary after a CLI reply"
       },
       {
         "rank": 4,
-        "title": "NYTimes Technology｜How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-        "source": "NYTimes Technology",
-        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-        "point": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthr"
+        "title": "InfoQ AI/ML｜Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+        "source": "InfoQ AI/ML",
+        "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "point": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-o"
+      },
+      {
+        "rank": 5,
+        "title": "InfoQ AI/ML｜TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+        "source": "InfoQ AI/ML",
+        "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "point": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iO"
       }
     ],
     "joho_picks": [
       {
-        "headline": "安全性という矛盾が露呈したAI開発の曲がり角",
+        "headline": "自律型エージェントの検証基盤と標準化が本格始動",
         "source_title": "中心テーマ型編集記事",
-        "source_url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.35.0",
+        "source_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.36",
         "source_name": "AI News Daily編集部",
-        "body": "【結論】AI産業の成長を支えてきた「性能追求と安全性の両立」という物語が、足元で音を立てて崩れ始めている。本日参照する一連の材料は、各社が囲い込みや規制回避のために採った手段が、かえって顧客離れやガバナンス上の重大な綻びを露呈させている実態を描き出している。Anthropicの隠しトラッキングツールによるユーザー離反、Nvidiaのチップ密輸疑惑、さらにSpaceXによる他社モデルの無断利用など、表面的な技術の進歩の裏で、コンプライアンスとインフラ調達のルールが大きく揺らいでいる。私たちは今、単に賢いモデルを作る競争から、法と信頼の境界線をどこまで踏み越えるかのチキンレースに突入している。\n\n【事実】今回の変化の軸となるのは、AI企業による管理・調達手法の歪みである。AxiosやCNBCの報道によれば、AnthropicはClaude Desktopアプリに未公開のトラッキングツールを組み込み、開発者やパワーユーザーの間で激しいプライバシーへの反発とサブスクリプションの解約を引き起こした。信頼を最大の売りにしていた同社にとって、これは大きな痛手となる。一方、NYTimesの報道では、Nvidiaのジェンスン・フアンCEOを巡るシンガポールの企業Megaspeedを通じた対中チップ密輸疑惑が明るみに出た。さらに同じくNYTimesは、イーロン・マスク氏率いるSpaceXのエンジニアがAnthropicのAIモデルを秘密裏にコピーし、自社のGrokチャットボットの訓練に悪用していたことを暴き、アクセス停止措置が取られた。また、CNBCによると、OracleはOpenAI向けのカスタムチップ調達を目的としてBroadcomから最大157億ドルの資金調達を交渉中であり、Nvidia依存からの脱却とインフラの巨額投資が並行して進んでいる。オープンソースやエージェント領域では、Qwenがデスクトップ版やBun AOTプレビューなどでマネージドエージェントの最適化やワーカー管理の機能を矢継ぎ早に更新し、OpenClawもボットの音声認識の修正を行うなど、実務への組み込みが加速している。しかし、これらの技術的前進は、ガバナンスやコンプライアンスの脆弱性と表裏一体であることが浮き彫りになっている。\n\n【解釈】なぜこのタイミングでガバナンスの綻びが表面化したのか。その背景には、モデルの汎用化が進む中で、収益化と計算資源の確保、そして国家安全保障や輸出管理の包囲網が限界に達しているという構造がある。第一に、インフラの制約とコスト圧力が企業にリスクの高い行動を強じている。OracleとBroadcomの巨額の資金調達の動きが示すように、OpenAIを含む主要プレイヤーはNvidiaへの過度な依存を断ち切るために独自チップやサプライチェーンの多角化を急いでいるが、その過程で抜け穴や巨額の資本が必要になっている。第二に、AIモデルの訓練データの枯渇と性能維持のプレッシャーが、他社モデルの不正利用（SpaceXによるAnthropicモデルの流用）という倫理的・法的な禁忌を踏み越えさせている。第三に、AI企業がユーザーの端末や利用実態に深く介入せざるを得ないジレンマがある。Anthropicのトラッキング問題は、悪用を防ぐための安全対策（セイフティガードレール）が、結果としてユーザーのプライバシー侵害という逆説的な不信感を招くことを証明した。技術の高度化がガバナンスの許容量を超えた結果、各社の「信頼のビジネスモデル」そのものが試されている。\n\n【競争の構図】\n【Anthropic】\nClaude Desktopでの未公開トラッキングツール発覚により、顧客からの激しい反発と解約、さらにSpaceXによるモデルの不正コピー被害に直面している。\n→ 「最も安全で倫理的なAI」というブランドの優位性が揺らぎ、エンタープライズ顧客の信頼獲得において大きな逆風となっている。\n\n【OpenAI / Oracle / Broadcom】\nOracleがBroadcomから最大157億ドルを調達し、OpenAI向けカスタムチップの調達とインフラ構築を加速させている。\n→ Nvidia依存からの脱却と推論コストの引き下げに向けたサプライチェーンの独自構築が進み、インフラ主導権の多極化を促している。\n\n【Qwen (Alibaba)】\nデスクトップ版やBun AOTプレビューのリリースを通じて、マネージドエージェントの最適化やワーカー管理機能を矢継ぎ早に実装している。\n→ 実務特化型の開発効率とエージェントの実行環境において着実に存在感を高め、オープンウェイト領域での流通主導権を固めつつある。",
-        "why_matters": "【日本の実務への示唆】日本企業は、海外AIベンダーの「機能の新しさ」に目を奪われるフェーズを完全に終えるべきである。今週直ちに見直すべきは、導入している生成AIツールの「データガバナンスと規約の再確認」である。Anthropicのトラッキング問題に見るように、ベンダー側の安全性や不正利用検知の仕組みが、自社の機密情報やデバイス上のデータ収集にどう影響しているかブラックボックスのまま利用することはリスクでしかない。また、OracleやBroadcom、Nvidiaを巡るサプライチェーンの混乱は、将来的なAIインフラのコストや調達リードタイムに直結する。日本企業の情シス・調達部門は、特定の基盤モデルへの過度な依存（ベンダーロックイン）を避け、マルチモデル運用やオンプレミス、あるいは信頼性の担保されたオープンウェイトモデル（Qwen等）の活用を視野に入れたリスクヘッジ型の調達戦略を再設計する必要がある。\n\n【反証・留保】この見立てが過大評価である可能性を検証する。もし、Anthropicのプライバシー騒動が一部のパワーユーザーや開発者層の過剰反応に留まり、一般の法人顧客の導入拡大に全く影響を与えなかった場合、「信頼の失墜」という解釈は成り立たない。また、Nvidiaを巡るスキャンダルやチップ密輸疑惑が同社の供給支配力やエコシステムの求心力を揺るがすに至らず、単なる一過性の法的トラブルとして処理された場合も同様である。さらに、オープンソースや軽量モデル（QwenやDeepSeek等）が自律的な進化を続け、巨額のインフラ投資や厳格な中央集権的コントロールを不要とする分散型の開発モデルを確立してしまった場合、現在の巨額資本と法規制を巡る泥仕合の重要性は低下する。これらの条件が揃った場合、市場はガバナンスの混乱を無視して再び純粋な性能競争へと回帰するだろう。",
-        "context": "【次の観測点】\n・Anthropicのプライバシー問題に対する公式な機能改修やエンタープライズ契約の解約動向\n・OracleおよびBroadcomを通じたカスタムチップの調達スキームとOpenAIのインフラコスト変動\n・Nvidiaの輸出管理および関連するガバナンス問題が米国の主要クラウドベンダーの調達計画に与える実影響"
+        "body": "【結論】AIエージェントの主戦場は、モデルの性能そのものから、実環境への接続や実行履歴の監査・標準化といった「運用・インフラのガバナンス」へシフトした。本稿では、OpenClawの継続的なアップデート、GoogleとHarborによるエージェント実行履歴の標準規格「ATIF v2.0」のリリース、そして各社のサンドボックスやエージェント制御の動きを束ね、今何が変わり始めているのかを読み解く。単なる機能の新しさではなく、誰がエージェントの実行環境と統制の主導権を握るかが問われている。\n\n【事実】オープンソースのエージェント基盤であるOpenClawは、2026年12月下旬にかけて複数のバージョン（v2026.11.36、v2026.12.24、v2026.12.25）をリリースした。これらは、メッセージ到達時のターン保持、アップグレード失敗時のロールバック機能、プラグインやスキル導入時のインストールカード表示、さらにゲートウェイ再起動時やCLI返答後のサマリー処理における耐障害性の強化を含んでいる。また、GoogleとHarborプロジェクトは、AIエージェントの実行を記録するオープンフォーマット「ATIF v2.0」をリリースした。これは追記型のイベントストリーミング、正規化されたツール呼び出し、リンクされたサブエージェントの履歴追加を行うもので、Harborでは2027年4月1日からv2027.1へのデフォルト移行を予定している。さらに、TestMu AIが発表した「TestMu Embody」では、AIコーディング・テストエージェントに対して実際のiOS/Android端末、エミュレータ、シミュレータ、macOS/Linuxデスクトップといった実環境のサンドボックスを提供する動きが見られる。これらの動きは、エージェントが単にテキストを生成するだけでなく、実際の環境に接続し、その振る舞いを記録・制御するためのインフラが整備されつつあることを示している。\n\n【解釈】今回の変化は、AIエージェントの適用範囲が「チャット上での対話」から「実環境での自律実行とシステム統合」へ移る中で、最大のボトルネックがモデルの頭脳から「安全性・監査性・耐障害性」に変わったことを意味する。OpenClawのアップデートやATIF v2.0の登場は、エージェントが何をどう実行したかを追跡不可能であるという実務上の課題に対する直接的な回答である。企業がエージェントに実務や資産へのアクセスを許可する際、ブラックボックスな実行履歴のままでは導入リスクが高すぎるため、イベントの標準化やロールバック、サンドボックスによる隔離が不可欠になっている。このインフラ層が整うことで、エージェントの実用化のハードルが下がる一方、どの規格やプラットフォームがデファクトスタンダードを握るかの競争が始まっていると読める。ただし、これらの標準化やツール群が現場の複雑なシステムや多様なカスタム環境に対応しきれなければ、導入は一部の限定的なユースケースに留まる可能性もある。\n\n【競争の構図】\n【Google / Harbor】\nAIエージェントの実行履歴を記録するオープンフォーマット「ATIF v2.0」をリリースし、2027年4月からのデフォルト化を予定している。\n→ エージェントの実行ログやツール呼び出しの標準化を主導することで、エコシステム全体におけるガバナンスとインフラの基盤を握るポジションを狙っている。\n\n【OpenClaw】\nゲートウェイを中心とした安定版のリリースを重ね、メッセージの耐障害性、ロールバック機能、インストール時の確認カードなどを強化している。\n→ 開発者や実務者がエージェントを安全に運用するための信頼性を高め、現場での実用耐性を着実に向上させている。\n\n【TestMu AI】\nAIエージェントに実端末やデスクトップ環境へのアクセスを提供するホステッドサンドボックス「TestMu Embody」を導入した。\n→ エージェントのテストおよび実行環境において、仮想空間から実デバイスへの接続という新たな検証レイヤーの主導権を握りつつある。",
+        "why_matters": "【日本の実務への示唆】日本企業が今週見直すべきは、社内業務の効率化を目的とした安易なAIツールの個別導入ではなく、「AIエージェントが実行する処理の監査性と、異常時のロールバック・隔離体制」の設計である。特に、外部APIやシステムへの書き込み権限を持つエージェントを実業務に組み込む場合、OpenClawのアップデートやATIF v2.0が示すような「エージェントの実行履歴をどう記録し、失敗時にどう復旧するか」というガバナンスの枠組みが不可欠になる。実務においては、単なるプロンプトの工夫やモデルの比較にリソースを割くのではなく、エージェントの振る舞いを監視・制御するサンドボックスやログ標準の導入準備を優先すべきである。\n\n【反証・留保】この見立てを過大評価しないための条件として、エージェントの自律実行基盤や標準化の動きが、実際の企業システムで広く採用されるかどうかが挙げられる。もし開発現場や企業の情報システム部門が、セキュリティやコンプライアンスの観点から依然として完全な自律エージェントの導入を拒絶し続け、人間による綿密な承認フローをバイパスできない状態が続けば、インフラや標準規格の整備は表面的なものに終わる。また、オープンソースのツールや特定のエージェントサンドボックスが脆弱性を突かれ、大規模なセキュリティインシデントを引き起こした場合、ガバナンスや標準化の議論は一気に後退し、規制強化による足止めを食らう可能性もある。",
+        "context": "【次の観測点】\n・主要なエンタープライズ向けプラットフォームやクラウドベンダーがATIF v2.0などのエージェントログ標準を正式に採用するかどうか\n・OpenClawなどの自律エージェント基盤におけるセキュリティ脆弱性やインシデント発生の有無\n・実環境サンドボックス（Embody等）を用いたテスト自動化が企業の実際の開発パイプラインにどれほど組み込まれるか"
       }
     ]
   },
   "raw_articles": [
     {
-      "source": "OpenClaw GitHub",
-      "title": "release-publish/3d9fbd9ecf51-1798676228: fix: transcribe voice notes with the bound agent's login (#209783)",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/release-publish%2F3d9fbd9ecf51-1798676228",
-      "summary": "Closes #209745\nWhat Problem This Solves\nYou can set a voice model to one specific login (profile on a tools.media.models entry). OpenClaw transcribes a voice note before the agent's turn starts, and looked for that login only in the default agent. If only the agent bound to the chat had it, the note silently went to a backup transcriber or wasn't transcribed at all. In groups that require a mention, a spoken mention then went unnoticed.\nThis was reported on Telegram. Discord, WhatsApp and Feishu",
-      "published": "2026-12-31 00:16 UTC",
-      "pub_dt": "2026-12-31T00:16:30+00:00"
-    },
-    {
       "source": "NYTimes Technology",
-      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "summary": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
-      "published": "2026-12-30 18:35 UTC",
-      "pub_dt": "2026-12-30T18:35:08+00:00"
+      "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+      "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+      "summary": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
+      "published": "2027-01-01 01:39 UTC",
+      "pub_dt": "2027-01-01T01:39:05+00:00"
     },
     {
-      "source": "CNBC Tech",
-      "title": "Google says the Gemini hack was material. It hasn’t said why",
-      "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-      "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
-      "published": "2026-12-30 18:24 UTC",
-      "pub_dt": "2026-12-30T18:24:15+00:00"
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.11.36",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.36",
+      "summary": "This is a gateway-only extended-stable release, which is our current equivalent to LTS. This release is OpenClaw from the end of November 2026, plus critical security updates, reliability and performance fixes, and features like new model support. The latest version of OpenClaw at the time of this release is 2026.12.25\n2026.11.36\nHighlights\n\nWhen several messages arrive as a chat starts or a reply finishes, OpenClaw keeps each turn instead of dropping a message or timing out. Related #231117. (#",
+      "published": "2026-12-31 22:33 UTC",
+      "pub_dt": "2026-12-31T22:33:07+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.25",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.25",
+      "summary": "2026.12.25\nHighlights\n\nCompleted answers survive a Gateway restart during delivery or a failed summary after a CLI reply. (#235422) (#235367) (Related #235316) Thanks @daniel-lxs, @stealthybear, and @obviyus.\nCodex waits for a summary already in progress and no longer resends messages it saved before an interruption. (#235945) (#235463) Thanks @obviyus.\nA sandbox change no longer overwrites a newer host save, and a patch that tries to delete a directory leaves earlier files intact. (#230812) (#2",
+      "published": "2026-12-31 21:50 UTC",
+      "pub_dt": "2026-12-31T21:50:28+00:00"
+    },
+    {
+      "source": "Axios",
+      "title": "Virginia is the 5th state this month to declare a cyber emergency",
+      "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia",
+      "summary": "Virginia Gov. Abigail Spanberger declared a cyber emergency after a series of attacks on state agencies, making it the fifth state this month to invoke emergency powers as AI supercharges hacking around the world.Why it matters: State and federal agencies have found themselves on the front lines of a December surge in cyberattacks that experts warn could foreshadow an even more disruptive 2027.Spanberger's order cites a more than 30-fold jump in global incident-response calls since Dec. 1, an in",
+      "published": "2026-12-31 20:41 UTC",
+      "pub_dt": "2026-12-31T20:41:50+00:00"
     },
     {
       "source": "TechCrunch AI",
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "published": "2026-12-30 15:27 UTC",
-      "pub_dt": "2026-12-30T15:27:00+00:00"
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "published": "2026-12-31 19:27 UTC",
+      "pub_dt": "2026-12-31T19:27:58+00:00"
     },
     {
-      "source": "Axios",
-      "title": "Trump and Putin discuss final steps of fragile holiday truce",
-      "url": "https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire",
-      "summary": "President Trump spoke with Russian President Vladimir Putin on Wednesday to discuss the final phase of the Russia-Ukraine prisoner exchange and the New Year's ceasefire. Why it matters: Trump wanted to make sure the last phase of the prisoner exchange and the second phase of the ceasefire will take place as planned.The prisoner exchange and holiday ceasefires are Trump's most significant diplomatic achievement in the Russia-Ukraine war in months. What he's saying: \"I just spoke to President Vlad",
-      "published": "2026-12-30 15:16 UTC",
-      "pub_dt": "2026-12-30T15:16:36+00:00"
+      "source": "TechCrunch AI",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "published": "2026-12-31 18:30 UTC",
+      "pub_dt": "2026-12-31T18:30:00+00:00"
     },
     {
-      "source": "The Verge AI",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [&#8230;]",
-      "published": "2026-12-30 14:28 UTC",
-      "pub_dt": "2026-12-30T14:28:47+00:00"
-    },
-    {
-      "source": "IEEE Spectrum",
-      "title": "Top Tech 2027",
-      "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
-      "summary": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless.Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data centers and faster and cheaper AI models—or countering flagrant AI abuse, such as California’s rules to thwart deepfakes.Expect market forces to shape tech, like the rise of the Chinese memory-chip industry and the proliferatio",
-      "published": "2026-12-30 13:51 UTC",
-      "pub_dt": "2026-12-30T13:51:35+00:00"
+      "source": "ZDNet AI",
+      "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+      "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+      "summary": "The RAISE Act is similar to California’s SB 53 law, though it shortens incident report times and raises the fine ceiling considerably. It also comes with an AI testing center.",
+      "published": "2026-12-31 18:05 UTC",
+      "pub_dt": "2026-12-31T18:05:08+00:00"
     },
     {
       "source": "CNBC Tech",
-      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-      "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-      "published": "2026-12-30 13:33 UTC",
-      "pub_dt": "2026-12-30T13:33:31+00:00"
+      "title": "What to know before giving personal AI agents access to your data or money",
+      "url": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
+      "summary": "Personal AI agents are making consumers' and workers' lives easier — even as AI experts raise red flags over privacy, errors and accountability.",
+      "published": "2026-12-31 17:00 UTC",
+      "pub_dt": "2026-12-31T17:00:01+00:00"
+    },
+    {
+      "source": "InfoQ AI/ML",
+      "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+      "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool calls, and linked subagent histories. OpenTelemetry mapping is unfinished, and only three agents convert natively. Harbor plans to default to v2.0 from April 1, 2027. By Hien Luu",
+      "published": "2026-12-31 15:00 UTC",
+      "pub_dt": "2026-12-31T15:00:00+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "Photography: An Obituary",
+      "url": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+      "summary": "Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly, says Jason Farago: They are fueling the greatest rupture of our visual culture in 200 years.",
+      "published": "2026-12-31 14:00 UTC",
+      "pub_dt": "2026-12-31T14:00:23+00:00"
     },
     {
       "source": "The Verge AI",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among [&#8230;]",
-      "published": "2026-12-30 13:00 UTC",
-      "pub_dt": "2026-12-30T13:00:00+00:00"
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more [&#8230;]",
+      "published": "2026-12-31 12:00 UTC",
+      "pub_dt": "2026-12-31T12:00:00+00:00"
     },
     {
-      "source": "Qwen GitHub",
-      "title": "Qwen Code Bun AOT Preview bun-aot-preview-v0.35.0",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.35.0",
-      "summary": "Opt-in Linux x64 (glibc), Linux arm64 (glibc), macOS arm64 (signed and notarized) Bun AOT preview archive(s) built from 40370ac804f404ee8e6bcc88ba2a418ba39ffc80 (CLI version 0.35.0).\nThis prerelease uses an isolated bun-aot-preview-v* tag and does not replace or affect npm, classic Node.js standalone archives, OpenTUI previews, or Aliyun OSS release mirroring.\nIt is created as a draft on purpose: the checks in this workflow are build sanity checks, not the qualification plan tracked in #21268. P",
-      "published": "2026-12-30 12:42 UTC",
-      "pub_dt": "2026-12-30T12:42:27+00:00"
+      "source": "InfoQ AI/ML",
+      "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+      "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+      "summary": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops. By Craig Risi",
+      "published": "2026-12-31 12:00 UTC",
+      "pub_dt": "2026-12-31T12:00:00+00:00"
     },
     {
-      "source": "The Verge AI",
-      "title": "The year AI hacked it all",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week [&#8230;]",
-      "published": "2026-12-30 12:00 UTC",
-      "pub_dt": "2026-12-30T12:00:00+00:00"
+      "source": "OpenClaw GitHub",
+      "title": "release-publish/1312ec2e35bf-1798717955",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/release-publish%2F1312ec2e35bf-1798717955",
+      "summary": "fix(release): verify the shipped Chrome DevTools MCP patch for 2026.1…",
+      "published": "2026-12-31 11:25 UTC",
+      "pub_dt": "2026-12-31T11:25:08+00:00"
     },
     {
-      "source": "The Verge AI",
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, [&#8230;]",
-      "published": "2026-12-30 11:00 UTC",
-      "pub_dt": "2026-12-30T11:00:48+00:00"
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.24",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24",
+      "summary": "2026.12.24\nHighlights\n\nIf an upgrade fails, rolling back keeps your chats and restores HEARTBEAT.md. (#230670) (#214099) (Related #230341) Thanks @RomneyDa, @daniel-lxs, @BObereder, and @obviyus.\nKnowledge page owners can compare saved versions and restore an earlier title and text without losing the version they replace. (#231471) Thanks @daniel-lxs.\nWhen you ask for a plugin or skill, the agent shows an install card so you can review the installation before it starts. (#231503) Thanks @Patrick",
+      "published": "2026-12-31 11:19 UTC",
+      "pub_dt": "2026-12-31T11:19:07+00:00"
     },
     {
       "source": "Wired",
-      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
-      "published": "2026-12-30 11:00 UTC",
-      "pub_dt": "2026-12-30T11:00:00+00:00"
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-      "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
-      "published": "2026-12-30 10:31 UTC",
-      "pub_dt": "2026-12-30T10:31:09+00:00"
-    },
-    {
-      "source": "Axios",
-      "title": "AI models are teaching themselves to drive real cars",
-      "url": "https://www.axios.com/2026/12/30/ai-language-models-drive-car-test",
-      "summary": "A group of AI researchers recently pulled a few all-nighters in a Toyota Corolla and made a startling discovery: a general-purpose AI model was able to figure out how to drive.Why it matters: The milestone challenges a core assumption of AI skeptics: that today's frontier systems will never be capable of reliably navigating the physical world.This belief has supported billions in specialized AI investments for autonomous driving, drones and humanoid robotics, among other technologies. If languag",
-      "published": "2026-12-30 10:20 UTC",
-      "pub_dt": "2026-12-30T10:20:05+00:00"
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+      "published": "2026-12-31 10:30 UTC",
+      "pub_dt": "2026-12-31T10:30:00+00:00"
     }
   ]
 }
