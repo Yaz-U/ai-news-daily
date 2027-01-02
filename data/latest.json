@@ -1,234 +1,207 @@
 {
-  "timestamp": "2027-01-01T10:46:33.449435+09:00",
+  "timestamp": "2027-01-02T10:48:02.652663+09:00",
   "time_slot": "朝",
   "summary": {
-    "headline": "自律型エージェントの検証基盤と標準化が本格始動",
-    "thesis": "AIエージェントの進化は単なる機能拡張の段階を抜け、実行履歴の標準化や実環境への接続を通じた「運用・統制フェーズ」へ移行しつつある。",
-    "opening": "【結論】AIエージェントの主戦場は、モデルの性能そのものから、実環境への接続や実行履歴の監査・標準化といった「運用・インフラのガバナンス」へシフトした。本稿では、OpenClawの継続的なアップデート、GoogleとHarborによるエージェント実行履歴の標準規格「ATIF v2.0」のリリース、そして各社のサンドボックスやエージェント制御の動きを束ね、今何が変わり始めているのかを読み解く。単なる機能の新しさではなく、誰がエージェントの実行環境と統制の主導権を握るかが問われている。",
-    "what_happened": "【事実】オープンソースのエージェント基盤であるOpenClawは、2026年12月下旬にかけて複数のバージョン（v2026.11.36、v2026.12.24、v2026.12.25）をリリースした。これらは、メッセージ到達時のターン保持、アップグレード失敗時のロールバック機能、プラグインやスキル導入時のインストールカード表示、さらにゲートウェイ再起動時やCLI返答後のサマリー処理における耐障害性の強化を含んでいる。また、GoogleとHarborプロジェクトは、AIエージェントの実行を記録するオープンフォーマット「ATIF v2.0」をリリースした。これは追記型のイベントストリーミング、正規化されたツール呼び出し、リンクされたサブエージェントの履歴追加を行うもので、Harborでは2027年4月1日からv2027.1へのデフォルト移行を予定している。さらに、TestMu AIが発表した「TestMu Embody」では、AIコーディング・テストエージェントに対して実際のiOS/Android端末、エミュレータ、シミュレータ、macOS/Linuxデスクトップといった実環境のサンドボックスを提供する動きが見られる。これらの動きは、エージェントが単にテキストを生成するだけでなく、実際の環境に接続し、その振る舞いを記録・制御するためのインフラが整備されつつあることを示している。",
-    "why_now": "【解釈】今回の変化は、AIエージェントの適用範囲が「チャット上での対話」から「実環境での自律実行とシステム統合」へ移る中で、最大のボトルネックがモデルの頭脳から「安全性・監査性・耐障害性」に変わったことを意味する。OpenClawのアップデートやATIF v2.0の登場は、エージェントが何をどう実行したかを追跡不可能であるという実務上の課題に対する直接的な回答である。企業がエージェントに実務や資産へのアクセスを許可する際、ブラックボックスな実行履歴のままでは導入リスクが高すぎるため、イベントの標準化やロールバック、サンドボックスによる隔離が不可欠になっている。このインフラ層が整うことで、エージェントの実用化のハードルが下がる一方、どの規格やプラットフォームがデファクトスタンダードを握るかの競争が始まっていると読める。ただし、これらの標準化やツール群が現場の複雑なシステムや多様なカスタム環境に対応しきれなければ、導入は一部の限定的なユースケースに留まる可能性もある。",
-    "counterpoint": "【反証・留保】この見立てを過大評価しないための条件として、エージェントの自律実行基盤や標準化の動きが、実際の企業システムで広く採用されるかどうかが挙げられる。もし開発現場や企業の情報システム部門が、セキュリティやコンプライアンスの観点から依然として完全な自律エージェントの導入を拒絶し続け、人間による綿密な承認フローをバイパスできない状態が続けば、インフラや標準規格の整備は表面的なものに終わる。また、オープンソースのツールや特定のエージェントサンドボックスが脆弱性を突かれ、大規模なセキュリティインシデントを引き起こした場合、ガバナンスや標準化の議論は一気に後退し、規制強化による足止めを食らう可能性もある。",
-    "japan_impact": "【日本の実務への示唆】日本企業が今週見直すべきは、社内業務の効率化を目的とした安易なAIツールの個別導入ではなく、「AIエージェントが実行する処理の監査性と、異常時のロールバック・隔離体制」の設計である。特に、外部APIやシステムへの書き込み権限を持つエージェントを実業務に組み込む場合、OpenClawのアップデートやATIF v2.0が示すような「エージェントの実行履歴をどう記録し、失敗時にどう復旧するか」というガバナンスの枠組みが不可欠になる。実務においては、単なるプロンプトの工夫やモデルの比較にリソースを割くのではなく、エージェントの振る舞いを監視・制御するサンドボックスやログ標準の導入準備を優先すべきである。",
+    "headline": "AIエージェントの実装競争と規制が同時発効",
+    "thesis": "AIの開発競争は単なるモデル性能の優劣から、エージェントの運用制御権や安全規制の遵守へと主導権が移りつつある。",
+    "opening": "【結論】AIの競争軸は、フロンティアモデルのベンチマーク上の数値争いから、実務でのエージェント運用管理やローカル環境の制御権、そして法規制への適合というインフラ・ガバナンス領域へと急速にシフトしている。本日の材料を見ると、オープンソース・クローズドの枠を超えて、AIをどう安全に、かつ自社のワークスペース内で実際に稼働させるかという実務的な実装フェーズに入ったことが浮き彫りになる。単なる頭脳の賢さではなく、誰がエージェントの実行環境やデータの安全性を握るかが問われている。",
+    "what_happened": "【事実】今回の動向では、GitHub上のオープンソースエコシステムと、実社会での規制・トラブルが同時に進行している点に特徴がある。まず、オープンソースの自律型エージェント開発基盤である「OpenClaw」は、2026年12月下旬から2027年1月初頭にかけて連日リリースの更新を行い、特に最新のv2027.1.1-beta.1では、ペアリングされたMacやLinuxマシンでのチャットホスト機能をデフォルト化し、ユーザーがカード登録なしで「OpenRouter」を無料テストできるセットアップを導入した。また、中国発のQwen関連コード（qwen-code）でも、マネージドセッションにおけるワークスペースアクセスの待ち状態の可視化や、スキルの無効化といった制御機能のアップデートが相次いでいる。一方、実社会のビジネスおよび規制面では、米ニューヨーク州でAI安全インフラの報告義務を課す「RAISE Act」が1月1日に施行され、OpenAIやAnthropic、Google、Metaなどの主要ラボが対象となった。さらに、Anthropicがユーザーのチャットタイトルや位置情報を不正対策プラットフォームへ「意図せず」長期間送信していたことを公表したほか、音声AI端末のPlaudでもデータ侵害が発生し、プライバシー管理やデータ流出のリスクが現実の課題として表面化している。",
+    "why_now": "【解釈】この変化が起きている背景には、AIが「対話するチャットボット」から「自律的にツールを操作して実務をこなすエージェント」へ完全に移行したことがある。エージェントがPCやワークスペースへのアクセス権を持つようになると、モデルの賢さそのものよりも、実行時の権限管理、ローカル環境での制御、そしてデータガバナンスの不備が致命的なリスクになる。OpenClawがローカルマシンでのホストや無料接続の導線を細かく整備しているのは、開発者や企業の端末への組み込み競争で先行するためである。他方で、ニューヨーク州のRAISE Act発効やAnthropic・Plaudのデータ流出問題は、野放図な機能拡張の時代が終わり、ガバナンスとコンプライアンスが企業の導入スピードを左右するフェーズに入ったことを示している。つまり、現在の競争は「誰が最も賢いモデルを作るか」から「誰が最も安全に実務環境へエージェントを定着させられるか」へと変質していると読める。ただし、これがエンタープライズ全体の恒久的な標準になるかは、各社のセキュリティ対策が信頼を取り戻せるか、また過度な規制がイノベーションを鈍らせないかに依存する。",
+    "counterpoint": "【反証・留保】この見立てが過大評価である可能性は、オープンソースのエージェントツールや法規制の強化が、実際の企業の基幹システム導入においてそこまで大きな足かせにならない場合だ。もし企業がガバナンスやデータ流出の懸念を乗り越えて、これまで通り速度重視でAPIやオープンソースモデルを直感的に採用し続ければ、「安全規制や管理機能が主導権を握る」という見立ては崩れる。また、ニューヨーク州のRAISE Actのような州法が、連邦レベルやグローバルな調達基準にどこまで影響を与えるかも不透明であり、単なるローカルなコスト増として処理される可能性もある。",
+    "japan_impact": "【日本の実務への示唆】日本企業が今週見直すべきは、生成AIの「利用規約の確認」や「モデル選定」のレベルではなく、エージェント型ツールや社内データを繋ぐシステムの「アクセス権限とデータガバナンスの設計」である。OpenClawやマネージドなコードエージェントがローカルやクラウドのワークスペースに直接介入する機能を進化させる中、日本企業が安易に外部の無料テスト環境やエージェントを導入すると、意図しないデータ流出や権限昇格のリスクを招く。導入・調達の現場では、単なる精度の比較を止め、データがどこに送信され、どの第三者プラットフォームと共有されるのかを監査できる体制の構築を急ぐべきである。",
     "company_positions": [
       {
-        "company": "Google / Harbor",
-        "status": "AIエージェントの実行履歴を記録するオープンフォーマット「ATIF v2.0」をリリースし、2027年4月からのデフォルト化を予定している。",
-        "implication": "エージェントの実行ログやツール呼び出しの標準化を主導することで、エコシステム全体におけるガバナンスとインフラの基盤を握るポジションを狙っている。"
+        "company": "Anthropic",
+        "status": "チャットや位置情報データが第三者の不正対策プラットフォームへ意図せず送信されていた問題の公表と、規制への対応に直面している。",
+        "implication": "モデルの信頼性や安全性の高さをブランド価値としてきた強みが揺らぐ一方、厳格なコンプライアンス対応を迫られることでガバナンス体制の再構築が急務となっている。"
       },
       {
-        "company": "OpenClaw",
-        "status": "ゲートウェイを中心とした安定版のリリースを重ね、メッセージの耐障害性、ロールバック機能、インストール時の確認カードなどを強化している。",
-        "implication": "開発者や実務者がエージェントを安全に運用するための信頼性を高め、現場での実用耐性を着実に向上させている。"
-      },
-      {
-        "company": "TestMu AI",
-        "status": "AIエージェントに実端末やデスクトップ環境へのアクセスを提供するホステッドサンドボックス「TestMu Embody」を導入した。",
-        "implication": "エージェントのテストおよび実行環境において、仮想空間から実デバイスへの接続という新たな検証レイヤーの主導権を握りつつある。"
+        "company": "OpenRouter",
+        "status": "OpenClawなどのオープンソース環境からの無料セットアップ導線などを通じて、多様なフロンティアモデルへの流通ハブとしての存在感を高めている。",
+        "implication": "特定のクローズドモデルに依存しない開発者の流入を加速させる反面、接続されるモデルやエージェント経由でのデータ流出リスクの管理責任が問われる立場にある。"
       }
     ],
     "next_signals": [
-      "主要なエンタープライズ向けプラットフォームやクラウドベンダーがATIF v2.0などのエージェントログ標準を正式に採用するかどうか",
-      "OpenClawなどの自律エージェント基盤におけるセキュリティ脆弱性やインシデント発生の有無",
-      "実環境サンドボックス（Embody等）を用いたテスト自動化が企業の実際の開発パイプラインにどれほど組み込まれるか"
+      "主要AIラボ（OpenAI、Anthropic、Google等）におけるニューヨーク州RAISE Actに基づく安全インフラ報告の具体的な運用実態",
+      "OpenClawなどのエージェント基盤におけるローカル権限管理やセキュリティ機能のさらなるアップデート内容",
+      "企業によるエージェント型AIツール導入時におけるセキュリティ監査やデータ流出対策の基準の変化"
     ],
     "sources": [
       {
-        "title": "OpenClaw GitHub｜openclaw 2026.11.36",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.36"
+        "title": "OpenClaw GitHub｜openclaw 2027.1.1-beta.1",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2027.1.1-beta.1"
       },
       {
-        "title": "OpenClaw GitHub｜openclaw 2026.12.24",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24"
+        "title": "CNBC Tech｜OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act",
+        "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
       },
       {
-        "title": "OpenClaw GitHub｜openclaw 2026.12.25",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.25"
-      },
-      {
-        "title": "InfoQ AI/ML｜Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
-        "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
-      },
-      {
-        "title": "InfoQ AI/ML｜TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
-        "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering"
+        "title": "The Verge AI｜Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
       }
     ],
-    "news_summary": "AIエージェントの進化は単なる機能拡張の段階を抜け、実行履歴の標準化や実環境への接続を通じた「運用・統制フェーズ」へ移行しつつある。\n\n【事実】オープンソースのエージェント基盤であるOpenClawは、2026年12月下旬にかけて複数のバージョン（v2026.11.36、v2026.12.24、v2026.12.25）をリリースした。これらは、メッセージ到達時のターン保持、アップグレード失敗時のロールバック機能、プラグインやスキル導入時のインストールカード表示、さらにゲートウェイ再起動時やCLI返答後のサマリー処理における耐障害性の強化を含んでいる。また、GoogleとHarborプロジェクトは、AIエージェントの実行を記録するオープンフォーマット「ATIF v2.0」をリリースした。これは追記型のイベントストリーミング、正規化されたツール呼び出し、リンクされたサブエージェントの履歴追加を行うもので、Harborでは2027年4月1日からv2027.1へのデフォルト移行を予定している。さらに、TestMu AIが発表した「TestMu Embody」では、AIコーディング・テストエージェントに対して実際のiOS/Android端末、エミュレータ、シミュレータ、macOS/Linuxデスクトップといった実環境のサンドボックスを提供する動きが見られる。これらの動きは、エージェントが単にテキストを生成するだけでなく、実際の環境に接続し、その振る舞いを記録・制御するためのインフラが整備されつつあることを示している。",
-    "opinion_summary": "【解釈】今回の変化は、AIエージェントの適用範囲が「チャット上での対話」から「実環境での自律実行とシステム統合」へ移る中で、最大のボトルネックがモデルの頭脳から「安全性・監査性・耐障害性」に変わったことを意味する。OpenClawのアップデートやATIF v2.0の登場は、エージェントが何をどう実行したかを追跡不可能であるという実務上の課題に対する直接的な回答である。企業がエージェントに実務や資産へのアクセスを許可する際、ブラックボックスな実行履歴のままでは導入リスクが高すぎるため、イベントの標準化やロールバック、サンドボックスによる隔離が不可欠になっている。このインフラ層が整うことで、エージェントの実用化のハードルが下がる一方、どの規格やプラットフォームがデファクトスタンダードを握るかの競争が始まっていると読める。ただし、これらの標準化やツール群が現場の複雑なシステムや多様なカスタム環境に対応しきれなければ、導入は一部の限定的なユースケースに留まる可能性もある。",
+    "news_summary": "AIの開発競争は単なるモデル性能の優劣から、エージェントの運用制御権や安全規制の遵守へと主導権が移りつつある。\n\n【事実】今回の動向では、GitHub上のオープンソースエコシステムと、実社会での規制・トラブルが同時に進行している点に特徴がある。まず、オープンソースの自律型エージェント開発基盤である「OpenClaw」は、2026年12月下旬から2027年1月初頭にかけて連日リリースの更新を行い、特に最新のv2027.1.1-beta.1では、ペアリングされたMacやLinuxマシンでのチャットホスト機能をデフォルト化し、ユーザーがカード登録なしで「OpenRouter」を無料テストできるセットアップを導入した。また、中国発のQwen関連コード（qwen-code）でも、マネージドセッションにおけるワークスペースアクセスの待ち状態の可視化や、スキルの無効化といった制御機能のアップデートが相次いでいる。一方、実社会のビジネスおよび規制面では、米ニューヨーク州でAI安全インフラの報告義務を課す「RAISE Act」が1月1日に施行され、OpenAIやAnthropic、Google、Metaなどの主要ラボが対象となった。さらに、Anthropicがユーザーのチャットタイトルや位置情報を不正対策プラットフォームへ「意図せず」長期間送信していたことを公表したほか、音声AI端末のPlaudでもデータ侵害が発生し、プライバシー管理やデータ流出のリスクが現実の課題として表面化している。",
+    "opinion_summary": "【解釈】この変化が起きている背景には、AIが「対話するチャットボット」から「自律的にツールを操作して実務をこなすエージェント」へ完全に移行したことがある。エージェントがPCやワークスペースへのアクセス権を持つようになると、モデルの賢さそのものよりも、実行時の権限管理、ローカル環境での制御、そしてデータガバナンスの不備が致命的なリスクになる。OpenClawがローカルマシンでのホストや無料接続の導線を細かく整備しているのは、開発者や企業の端末への組み込み競争で先行するためである。他方で、ニューヨーク州のRAISE Act発効やAnthropic・Plaudのデータ流出問題は、野放図な機能拡張の時代が終わり、ガバナンスとコンプライアンスが企業の導入スピードを左右するフェーズに入ったことを示している。つまり、現在の競争は「誰が最も賢いモデルを作るか」から「誰が最も安全に実務環境へエージェントを定着させられるか」へと変質していると読める。ただし、これがエンタープライズ全体の恒久的な標準になるかは、各社のセキュリティ対策が信頼を取り戻せるか、また過度な規制がイノベーションを鈍らせないかに依存する。",
     "sentiment": {
       "positive": "",
-      "negative": "【反証・留保】この見立てを過大評価しないための条件として、エージェントの自律実行基盤や標準化の動きが、実際の企業システムで広く採用されるかどうかが挙げられる。もし開発現場や企業の情報システム部門が、セキュリティやコンプライアンスの観点から依然として完全な自律エージェントの導入を拒絶し続け、人間による綿密な承認フローをバイパスできない状態が続けば、インフラや標準規格の整備は表面的なものに終わる。また、オープンソースのツールや特定のエージェントサンドボックスが脆弱性を突かれ、大規模なセキュリティインシデントを引き起こした場合、ガバナンスや標準化の議論は一気に後退し、規制強化による足止めを食らう可能性もある。",
+      "negative": "【反証・留保】この見立てが過大評価である可能性は、オープンソースのエージェントツールや法規制の強化が、実際の企業の基幹システム導入においてそこまで大きな足かせにならない場合だ。もし企業がガバナンスやデータ流出の懸念を乗り越えて、これまで通り速度重視でAPIやオープンソースモデルを直感的に採用し続ければ、「安全規制や管理機能が主導権を握る」という見立ては崩れる。また、ニューヨーク州のRAISE Actのような州法が、連邦レベルやグローバルな調達基準にどこまで影響を与えるかも不透明であり、単なるローカルなコスト増として処理される可能性もある。",
       "neutral": "事実と分析を分けて掲載しています。"
     },
     "top_articles": [
       {
         "rank": 1,
-        "title": "OpenClaw GitHub｜openclaw 2026.11.36",
+        "title": "OpenClaw GitHub｜openclaw 2027.1.1-beta.1",
         "source": "OpenClaw GitHub",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.36",
-        "point": "This is a gateway-only extended-stable release, which is our current equivalent to LTS. This release is OpenClaw from th"
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2027.1.1-beta.1",
+        "point": "2027.1.1-beta.1\nHighlights\n\nPaired device defaults: Paired Macs and Linux machines now host chats by default, so set nod"
       },
       {
         "rank": 2,
-        "title": "OpenClaw GitHub｜openclaw 2026.12.24",
-        "source": "OpenClaw GitHub",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24",
-        "point": "2026.12.24\nHighlights\n\nIf an upgrade fails, rolling back keeps your chats and restores HEARTBEAT.md. (#230670) (#214099)"
+        "title": "CNBC Tech｜OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act",
+        "source": "CNBC Tech",
+        "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+        "point": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety "
       },
       {
         "rank": 3,
-        "title": "OpenClaw GitHub｜openclaw 2026.12.25",
-        "source": "OpenClaw GitHub",
-        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.25",
-        "point": "2026.12.25\nHighlights\n\nCompleted answers survive a Gateway restart during delivery or a failed summary after a CLI reply"
-      },
-      {
-        "rank": 4,
-        "title": "InfoQ AI/ML｜Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
-        "source": "InfoQ AI/ML",
-        "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-        "point": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-o"
-      },
-      {
-        "rank": 5,
-        "title": "InfoQ AI/ML｜TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
-        "source": "InfoQ AI/ML",
-        "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-        "point": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iO"
+        "title": "The Verge AI｜Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "source": "The Verge AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        "point": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platfo"
       }
     ],
     "joho_picks": [
       {
-        "headline": "自律型エージェントの検証基盤と標準化が本格始動",
+        "headline": "AIエージェントの実装競争と規制が同時発効",
         "source_title": "中心テーマ型編集記事",
-        "source_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.36",
+        "source_url": "https://github.com/openclaw/openclaw/releases/tag/v2027.1.1-beta.1",
         "source_name": "AI News Daily編集部",
-        "body": "【結論】AIエージェントの主戦場は、モデルの性能そのものから、実環境への接続や実行履歴の監査・標準化といった「運用・インフラのガバナンス」へシフトした。本稿では、OpenClawの継続的なアップデート、GoogleとHarborによるエージェント実行履歴の標準規格「ATIF v2.0」のリリース、そして各社のサンドボックスやエージェント制御の動きを束ね、今何が変わり始めているのかを読み解く。単なる機能の新しさではなく、誰がエージェントの実行環境と統制の主導権を握るかが問われている。\n\n【事実】オープンソースのエージェント基盤であるOpenClawは、2026年12月下旬にかけて複数のバージョン（v2026.11.36、v2026.12.24、v2026.12.25）をリリースした。これらは、メッセージ到達時のターン保持、アップグレード失敗時のロールバック機能、プラグインやスキル導入時のインストールカード表示、さらにゲートウェイ再起動時やCLI返答後のサマリー処理における耐障害性の強化を含んでいる。また、GoogleとHarborプロジェクトは、AIエージェントの実行を記録するオープンフォーマット「ATIF v2.0」をリリースした。これは追記型のイベントストリーミング、正規化されたツール呼び出し、リンクされたサブエージェントの履歴追加を行うもので、Harborでは2027年4月1日からv2027.1へのデフォルト移行を予定している。さらに、TestMu AIが発表した「TestMu Embody」では、AIコーディング・テストエージェントに対して実際のiOS/Android端末、エミュレータ、シミュレータ、macOS/Linuxデスクトップといった実環境のサンドボックスを提供する動きが見られる。これらの動きは、エージェントが単にテキストを生成するだけでなく、実際の環境に接続し、その振る舞いを記録・制御するためのインフラが整備されつつあることを示している。\n\n【解釈】今回の変化は、AIエージェントの適用範囲が「チャット上での対話」から「実環境での自律実行とシステム統合」へ移る中で、最大のボトルネックがモデルの頭脳から「安全性・監査性・耐障害性」に変わったことを意味する。OpenClawのアップデートやATIF v2.0の登場は、エージェントが何をどう実行したかを追跡不可能であるという実務上の課題に対する直接的な回答である。企業がエージェントに実務や資産へのアクセスを許可する際、ブラックボックスな実行履歴のままでは導入リスクが高すぎるため、イベントの標準化やロールバック、サンドボックスによる隔離が不可欠になっている。このインフラ層が整うことで、エージェントの実用化のハードルが下がる一方、どの規格やプラットフォームがデファクトスタンダードを握るかの競争が始まっていると読める。ただし、これらの標準化やツール群が現場の複雑なシステムや多様なカスタム環境に対応しきれなければ、導入は一部の限定的なユースケースに留まる可能性もある。\n\n【競争の構図】\n【Google / Harbor】\nAIエージェントの実行履歴を記録するオープンフォーマット「ATIF v2.0」をリリースし、2027年4月からのデフォルト化を予定している。\n→ エージェントの実行ログやツール呼び出しの標準化を主導することで、エコシステム全体におけるガバナンスとインフラの基盤を握るポジションを狙っている。\n\n【OpenClaw】\nゲートウェイを中心とした安定版のリリースを重ね、メッセージの耐障害性、ロールバック機能、インストール時の確認カードなどを強化している。\n→ 開発者や実務者がエージェントを安全に運用するための信頼性を高め、現場での実用耐性を着実に向上させている。\n\n【TestMu AI】\nAIエージェントに実端末やデスクトップ環境へのアクセスを提供するホステッドサンドボックス「TestMu Embody」を導入した。\n→ エージェントのテストおよび実行環境において、仮想空間から実デバイスへの接続という新たな検証レイヤーの主導権を握りつつある。",
-        "why_matters": "【日本の実務への示唆】日本企業が今週見直すべきは、社内業務の効率化を目的とした安易なAIツールの個別導入ではなく、「AIエージェントが実行する処理の監査性と、異常時のロールバック・隔離体制」の設計である。特に、外部APIやシステムへの書き込み権限を持つエージェントを実業務に組み込む場合、OpenClawのアップデートやATIF v2.0が示すような「エージェントの実行履歴をどう記録し、失敗時にどう復旧するか」というガバナンスの枠組みが不可欠になる。実務においては、単なるプロンプトの工夫やモデルの比較にリソースを割くのではなく、エージェントの振る舞いを監視・制御するサンドボックスやログ標準の導入準備を優先すべきである。\n\n【反証・留保】この見立てを過大評価しないための条件として、エージェントの自律実行基盤や標準化の動きが、実際の企業システムで広く採用されるかどうかが挙げられる。もし開発現場や企業の情報システム部門が、セキュリティやコンプライアンスの観点から依然として完全な自律エージェントの導入を拒絶し続け、人間による綿密な承認フローをバイパスできない状態が続けば、インフラや標準規格の整備は表面的なものに終わる。また、オープンソースのツールや特定のエージェントサンドボックスが脆弱性を突かれ、大規模なセキュリティインシデントを引き起こした場合、ガバナンスや標準化の議論は一気に後退し、規制強化による足止めを食らう可能性もある。",
-        "context": "【次の観測点】\n・主要なエンタープライズ向けプラットフォームやクラウドベンダーがATIF v2.0などのエージェントログ標準を正式に採用するかどうか\n・OpenClawなどの自律エージェント基盤におけるセキュリティ脆弱性やインシデント発生の有無\n・実環境サンドボックス（Embody等）を用いたテスト自動化が企業の実際の開発パイプラインにどれほど組み込まれるか"
+        "body": "【結論】AIの競争軸は、フロンティアモデルのベンチマーク上の数値争いから、実務でのエージェント運用管理やローカル環境の制御権、そして法規制への適合というインフラ・ガバナンス領域へと急速にシフトしている。本日の材料を見ると、オープンソース・クローズドの枠を超えて、AIをどう安全に、かつ自社のワークスペース内で実際に稼働させるかという実務的な実装フェーズに入ったことが浮き彫りになる。単なる頭脳の賢さではなく、誰がエージェントの実行環境やデータの安全性を握るかが問われている。\n\n【事実】今回の動向では、GitHub上のオープンソースエコシステムと、実社会での規制・トラブルが同時に進行している点に特徴がある。まず、オープンソースの自律型エージェント開発基盤である「OpenClaw」は、2026年12月下旬から2027年1月初頭にかけて連日リリースの更新を行い、特に最新のv2027.1.1-beta.1では、ペアリングされたMacやLinuxマシンでのチャットホスト機能をデフォルト化し、ユーザーがカード登録なしで「OpenRouter」を無料テストできるセットアップを導入した。また、中国発のQwen関連コード（qwen-code）でも、マネージドセッションにおけるワークスペースアクセスの待ち状態の可視化や、スキルの無効化といった制御機能のアップデートが相次いでいる。一方、実社会のビジネスおよび規制面では、米ニューヨーク州でAI安全インフラの報告義務を課す「RAISE Act」が1月1日に施行され、OpenAIやAnthropic、Google、Metaなどの主要ラボが対象となった。さらに、Anthropicがユーザーのチャットタイトルや位置情報を不正対策プラットフォームへ「意図せず」長期間送信していたことを公表したほか、音声AI端末のPlaudでもデータ侵害が発生し、プライバシー管理やデータ流出のリスクが現実の課題として表面化している。\n\n【解釈】この変化が起きている背景には、AIが「対話するチャットボット」から「自律的にツールを操作して実務をこなすエージェント」へ完全に移行したことがある。エージェントがPCやワークスペースへのアクセス権を持つようになると、モデルの賢さそのものよりも、実行時の権限管理、ローカル環境での制御、そしてデータガバナンスの不備が致命的なリスクになる。OpenClawがローカルマシンでのホストや無料接続の導線を細かく整備しているのは、開発者や企業の端末への組み込み競争で先行するためである。他方で、ニューヨーク州のRAISE Act発効やAnthropic・Plaudのデータ流出問題は、野放図な機能拡張の時代が終わり、ガバナンスとコンプライアンスが企業の導入スピードを左右するフェーズに入ったことを示している。つまり、現在の競争は「誰が最も賢いモデルを作るか」から「誰が最も安全に実務環境へエージェントを定着させられるか」へと変質していると読める。ただし、これがエンタープライズ全体の恒久的な標準になるかは、各社のセキュリティ対策が信頼を取り戻せるか、また過度な規制がイノベーションを鈍らせないかに依存する。\n\n【競争の構図】\n【Anthropic】\nチャットや位置情報データが第三者の不正対策プラットフォームへ意図せず送信されていた問題の公表と、規制への対応に直面している。\n→ モデルの信頼性や安全性の高さをブランド価値としてきた強みが揺らぐ一方、厳格なコンプライアンス対応を迫られることでガバナンス体制の再構築が急務となっている。\n\n【OpenRouter】\nOpenClawなどのオープンソース環境からの無料セットアップ導線などを通じて、多様なフロンティアモデルへの流通ハブとしての存在感を高めている。\n→ 特定のクローズドモデルに依存しない開発者の流入を加速させる反面、接続されるモデルやエージェント経由でのデータ流出リスクの管理責任が問われる立場にある。",
+        "why_matters": "【日本の実務への示唆】日本企業が今週見直すべきは、生成AIの「利用規約の確認」や「モデル選定」のレベルではなく、エージェント型ツールや社内データを繋ぐシステムの「アクセス権限とデータガバナンスの設計」である。OpenClawやマネージドなコードエージェントがローカルやクラウドのワークスペースに直接介入する機能を進化させる中、日本企業が安易に外部の無料テスト環境やエージェントを導入すると、意図しないデータ流出や権限昇格のリスクを招く。導入・調達の現場では、単なる精度の比較を止め、データがどこに送信され、どの第三者プラットフォームと共有されるのかを監査できる体制の構築を急ぐべきである。\n\n【反証・留保】この見立てが過大評価である可能性は、オープンソースのエージェントツールや法規制の強化が、実際の企業の基幹システム導入においてそこまで大きな足かせにならない場合だ。もし企業がガバナンスやデータ流出の懸念を乗り越えて、これまで通り速度重視でAPIやオープンソースモデルを直感的に採用し続ければ、「安全規制や管理機能が主導権を握る」という見立ては崩れる。また、ニューヨーク州のRAISE Actのような州法が、連邦レベルやグローバルな調達基準にどこまで影響を与えるかも不透明であり、単なるローカルなコスト増として処理される可能性もある。",
+        "context": "【次の観測点】\n・主要AIラボ（OpenAI、Anthropic、Google等）におけるニューヨーク州RAISE Actに基づく安全インフラ報告の具体的な運用実態\n・OpenClawなどのエージェント基盤におけるローカル権限管理やセキュリティ機能のさらなるアップデート内容\n・企業によるエージェント型AIツール導入時におけるセキュリティ監査やデータ流出対策の基準の変化"
       }
     ]
   },
   "raw_articles": [
     {
+      "source": "Qwen GitHub",
+      "title": "Release v0.36.0-nightly.20270101.bcaf7986",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0-nightly.20270101.bcaf7986",
+      "summary": "What's Changed\n\nfix(web-shell): scope workspace tools explicitly in Managed sessions by @yiliang114 in #23616\nfix(ci): include hidden staging directory in desktop runtime artifact upload by @yiliang114 in #23661\nfeat(scripts): add manual worker:preflight diagnostic command by @wenshao in #23621\nfix(serve): End a wake turn whose input the Store has lost by @doudouOUC in #23577\nfix(web-shell): preserve Managed draft targets, worktree isolation and first-turn choices by @wenshao in #23609\nfix(serve",
+      "published": "2027-01-02 00:05 UTC",
+      "pub_dt": "2027-01-02T00:05:09+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.27",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.27",
+      "summary": "OpenClaw v2026.12.27\n101 commits · 95 pull requests · 71 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nComplete contribution record\nUpcoming deprecations\n\nagent-list-runtime-projection (2027-01-02): Plugin authors using cfg.agents.list should switch to cfg.agents.entries, or use listAgentIds and resolveAgentConfig from ope",
+      "published": "2027-01-01 23:15 UTC",
+      "pub_dt": "2027-01-01T23:15:41+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [&#8230;]",
+      "published": "2027-01-01 21:08 UTC",
+      "pub_dt": "2027-01-01T21:08:31+00:00"
+    },
+    {
+      "source": "CNBC Tech",
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+      "published": "2027-01-01 17:22 UTC",
+      "pub_dt": "2027-01-01T17:22:10+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [&#8230;]",
+      "published": "2027-01-01 16:56 UTC",
+      "pub_dt": "2027-01-01T16:56:47+00:00"
+    },
+    {
       "source": "NYTimes Technology",
       "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
       "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
       "summary": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
-      "published": "2027-01-01 01:39 UTC",
-      "pub_dt": "2027-01-01T01:39:05+00:00"
+      "published": "2027-01-01 15:16 UTC",
+      "pub_dt": "2027-01-01T15:16:44+00:00"
+    },
+    {
+      "source": "Analytics Vidhya",
+      "title": "10 Popular Frontier AI Models of 2026 and Their Real-World Usage",
+      "url": "https://www.analyticsvidhya.com/blog/2027/01/popular-frontier-ai-models-2026/",
+      "summary": "GPT-6.3 Astra and Claude Fable 5.2 are among the leading contenders in the AI race. While Astra topped the text and web development leaderboards, Fable secured the top spot on Agent Arena. But does leading a benchmark also translate into higher usage? Interestingly, a single DeepSeek model handled nine times as many requests on OpenRouter [&#8230;]\nThe post 10 Popular Frontier AI Models of 2026 and Their Real-World Usage appeared first on Analytics Vidhya.",
+      "published": "2027-01-01 13:55 UTC",
+      "pub_dt": "2027-01-01T13:55:30+00:00"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI [&#8230;]",
+      "published": "2027-01-01 13:00 UTC",
+      "pub_dt": "2027-01-01T13:00:00+00:00"
     },
     {
       "source": "OpenClaw GitHub",
-      "title": "openclaw 2026.11.36",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.36",
-      "summary": "This is a gateway-only extended-stable release, which is our current equivalent to LTS. This release is OpenClaw from the end of November 2026, plus critical security updates, reliability and performance fixes, and features like new model support. The latest version of OpenClaw at the time of this release is 2026.12.25\n2026.11.36\nHighlights\n\nWhen several messages arrive as a chat starts or a reply finishes, OpenClaw keeps each turn instead of dropping a message or timing out. Related #231117. (#",
-      "published": "2026-12-31 22:33 UTC",
-      "pub_dt": "2026-12-31T22:33:07+00:00"
+      "title": "openclaw 2027.1.1-beta.1",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2027.1.1-beta.1",
+      "summary": "2027.1.1-beta.1\nHighlights\n\nPaired device defaults: Paired Macs and Linux machines now host chats by default, so set nodeHost.workerRuns.enabled to false on machines you want to keep command-only, including older pairings where that choice was not saved. (#236341) Thanks @obviyus.\nFree setup: Choose No, start free in terminal or web setup to sign in to OpenRouter without a card and test your first model reply. (#231947) Thanks @obviyus.\nInternet outages: If the Gateway loses internet access duri",
+      "published": "2027-01-01 12:19 UTC",
+      "pub_dt": "2027-01-01T12:19:28+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "2026 Was Unpredictable. 2027 Will Be Impossible.",
+      "url": "https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html",
+      "summary": "“Predictions are always wrong. Reality is always so much crazier and more surprising and creative than anything that we could imagine.”",
+      "published": "2027-01-01 11:00 UTC",
+      "pub_dt": "2027-01-01T11:00:19+00:00"
+    },
+    {
+      "source": "NYTimes Technology",
+      "title": "How AI is Changing Movies and TV, According to Christopher Nolan, the ‘South Park’ Creators and Others",
+      "url": "https://www.nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html",
+      "summary": "We asked filmmakers, stars and executives, including Christopher Nolan, Matt Stone and Trey Parker, and Brit Marling, about the changes overtaking their industry.",
+      "published": "2027-01-01 10:00 UTC",
+      "pub_dt": "2027-01-01T10:00:41+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "openclaw 2026.12.26",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.26",
+      "summary": "OpenClaw v2026.12.26\n106 commits · 98 pull requests · 73 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nComplete contribution record\nUpcoming deprecations\nPlugin authors: the dates below are compatibility deadlines, not a list of removals in this patch. Migrate affected integrations before upgrading to a release that remove",
+      "published": "2027-01-01 08:14 UTC",
+      "pub_dt": "2027-01-01T08:14:44+00:00"
+    },
+    {
+      "source": "OpenClaw GitHub",
+      "title": "release-publish/940539e25228-1798788419",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/release-publish%2F940539e25228-1798788419",
+      "summary": "fix(android): wait for new Wear replies before paging during release …",
+      "published": "2027-01-01 07:21 UTC",
+      "pub_dt": "2027-01-01T07:21:53+00:00"
+    },
+    {
+      "source": "Qwen GitHub",
+      "title": "Release v0.35.1-nightly.20270101.c0e750e1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1-nightly.20270101.c0e750e1",
+      "summary": "What's Changed\n\nfeat(managed): Show when a tool is waiting for workspace access by @wenshao in #23352\ndocs(managed): Clarify JVM report readiness and GC interpretation by @wenshao in #23396\ndocs(managed): Compare lazy launcher loading and control-plane heap limits by @wenshao in #23409\ndocs(cli): explain the default approval mode and external reads in help by @callmeYe in #23278\nfeat(managed-agent): Let a host disable Skills for a Session or one Turn by @doudouOUC in #23401\nfix(desktop): align r",
+      "published": "2027-01-01 04:17 UTC",
+      "pub_dt": "2027-01-01T04:17:23+00:00"
     },
     {
       "source": "OpenClaw GitHub",
       "title": "openclaw 2026.12.25",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.25",
-      "summary": "2026.12.25\nHighlights\n\nCompleted answers survive a Gateway restart during delivery or a failed summary after a CLI reply. (#235422) (#235367) (Related #235316) Thanks @daniel-lxs, @stealthybear, and @obviyus.\nCodex waits for a summary already in progress and no longer resends messages it saved before an interruption. (#235945) (#235463) Thanks @obviyus.\nA sandbox change no longer overwrites a newer host save, and a patch that tries to delete a directory leaves earlier files intact. (#230812) (#2",
-      "published": "2026-12-31 21:50 UTC",
-      "pub_dt": "2026-12-31T21:50:28+00:00"
-    },
-    {
-      "source": "Axios",
-      "title": "Virginia is the 5th state this month to declare a cyber emergency",
-      "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia",
-      "summary": "Virginia Gov. Abigail Spanberger declared a cyber emergency after a series of attacks on state agencies, making it the fifth state this month to invoke emergency powers as AI supercharges hacking around the world.Why it matters: State and federal agencies have found themselves on the front lines of a December surge in cyberattacks that experts warn could foreshadow an even more disruptive 2027.Spanberger's order cites a more than 30-fold jump in global incident-response calls since Dec. 1, an in",
-      "published": "2026-12-31 20:41 UTC",
-      "pub_dt": "2026-12-31T20:41:50+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "AI is coming up with math that even experts find strange",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "published": "2026-12-31 19:27 UTC",
-      "pub_dt": "2026-12-31T19:27:58+00:00"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "published": "2026-12-31 18:30 UTC",
-      "pub_dt": "2026-12-31T18:30:00+00:00"
-    },
-    {
-      "source": "ZDNet AI",
-      "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
-      "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
-      "summary": "The RAISE Act is similar to California’s SB 53 law, though it shortens incident report times and raises the fine ceiling considerably. It also comes with an AI testing center.",
-      "published": "2026-12-31 18:05 UTC",
-      "pub_dt": "2026-12-31T18:05:08+00:00"
-    },
-    {
-      "source": "CNBC Tech",
-      "title": "What to know before giving personal AI agents access to your data or money",
-      "url": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
-      "summary": "Personal AI agents are making consumers' and workers' lives easier — even as AI experts raise red flags over privacy, errors and accountability.",
-      "published": "2026-12-31 17:00 UTC",
-      "pub_dt": "2026-12-31T17:00:01+00:00"
-    },
-    {
-      "source": "InfoQ AI/ML",
-      "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
-      "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "summary": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool calls, and linked subagent histories. OpenTelemetry mapping is unfinished, and only three agents convert natively. Harbor plans to default to v2.0 from April 1, 2027. By Hien Luu",
-      "published": "2026-12-31 15:00 UTC",
-      "pub_dt": "2026-12-31T15:00:00+00:00"
-    },
-    {
-      "source": "NYTimes Technology",
-      "title": "Photography: An Obituary",
-      "url": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
-      "summary": "Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly, says Jason Farago: They are fueling the greatest rupture of our visual culture in 200 years.",
-      "published": "2026-12-31 14:00 UTC",
-      "pub_dt": "2026-12-31T14:00:23+00:00"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "2026’s biggest power play",
-      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more [&#8230;]",
-      "published": "2026-12-31 12:00 UTC",
-      "pub_dt": "2026-12-31T12:00:00+00:00"
-    },
-    {
-      "source": "InfoQ AI/ML",
-      "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
-      "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-      "summary": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops. By Craig Risi",
-      "published": "2026-12-31 12:00 UTC",
-      "pub_dt": "2026-12-31T12:00:00+00:00"
-    },
-    {
-      "source": "OpenClaw GitHub",
-      "title": "release-publish/1312ec2e35bf-1798717955",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/release-publish%2F1312ec2e35bf-1798717955",
-      "summary": "fix(release): verify the shipped Chrome DevTools MCP patch for 2026.1…",
-      "published": "2026-12-31 11:25 UTC",
-      "pub_dt": "2026-12-31T11:25:08+00:00"
-    },
-    {
-      "source": "OpenClaw GitHub",
-      "title": "openclaw 2026.12.24",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24",
-      "summary": "2026.12.24\nHighlights\n\nIf an upgrade fails, rolling back keeps your chats and restores HEARTBEAT.md. (#230670) (#214099) (Related #230341) Thanks @RomneyDa, @daniel-lxs, @BObereder, and @obviyus.\nKnowledge page owners can compare saved versions and restore an earlier title and text without losing the version they replace. (#231471) Thanks @daniel-lxs.\nWhen you ask for a plugin or skill, the agent shows an install card so you can review the installation before it starts. (#231503) Thanks @Patrick",
-      "published": "2026-12-31 11:19 UTC",
-      "pub_dt": "2026-12-31T11:19:07+00:00"
-    },
-    {
-      "source": "Wired",
-      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
-      "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
-      "published": "2026-12-31 10:30 UTC",
-      "pub_dt": "2026-12-31T10:30:00+00:00"
+      "summary": "OpenClaw v2026.12.25\n189 commits · 170 pull requests · 77 contributors\nChanges included in this release\nThe release notes and changelog contain the same content, presented in two formats:\n\nRelease notes — formatted for people.\nChangelog — plain Markdown for AI agents and tools.\n\nComplete contribution record\nUpcoming deprecations\nThese dates are review points, not removals in this release.\n\nacp-session-sync-read (removeAfter: 2026-12-31): Await readAcpSessionEntryAsync. Bundled consumers use the ",
+      "published": "2027-01-01 02:08 UTC",
+      "pub_dt": "2027-01-01T02:08:03+00:00"
     }
   ]
 }
